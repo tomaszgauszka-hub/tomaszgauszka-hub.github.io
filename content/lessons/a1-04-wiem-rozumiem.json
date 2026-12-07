@@ -1,0 +1,343 @@
+{
+  "id": "a1-04-wiem-rozumiem",
+  "level": "A1",
+  "order": 4,
+  "free": false,
+  "title_pl": "Wiem, nie wiem, rozumiem",
+  "title_en": "I know, I understand",
+  "situation": "Idziesz ulicą. Ktoś zagaduje Cię po angielsku. Powiedz, co wiesz i co rozumiesz.",
+  "scene": "scene.street",
+  "grammar": "g-present-simple",
+  "goals": [
+    "Umiem powiedzieć „wiem” i „nie wiem”.",
+    "Umiem powiedzieć, że rozumiem.",
+    "Umiem powiedzieć, że mówię trochę po angielsku.",
+    "Umiem zapytać, czy ktoś zna ulicę."
+  ],
+  "vocab": [
+    {
+      "id": "a1-04-wiem-rozumiem.w01",
+      "en": "know",
+      "pl": "wiedzieć, znać",
+      "phon": "noł",
+      "sprite": "obj.lightbulb",
+      "category": "podstawy",
+      "textHash": "cd1bb3012bcfaa0c"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.w02",
+      "en": "understand",
+      "pl": "rozumieć",
+      "phon": "an-de-stend",
+      "sprite": "obj.brain",
+      "category": "podstawy",
+      "textHash": "f9dc689e6d50ad6f"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.w03",
+      "en": "speak",
+      "pl": "mówić",
+      "phon": "spik",
+      "sprite": "obj.mouth",
+      "category": "podstawy",
+      "textHash": "21e5205f73d9edbf"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.w04",
+      "en": "English",
+      "pl": "angielski",
+      "phon": "yng-lysz",
+      "sprite": "obj.flag-uk",
+      "category": "podstawy",
+      "textHash": "ba118bf7fc9c1aed"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.w05",
+      "en": "Polish",
+      "pl": "polski",
+      "phon": "poł-lysz",
+      "sprite": "obj.flag-pl",
+      "category": "podstawy",
+      "textHash": "770341d6e89e04e8"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.w06",
+      "en": "word",
+      "pl": "słowo",
+      "phon": "łed",
+      "sprite": "obj.speech-bubble",
+      "category": "podstawy",
+      "textHash": "98c1eb4ee9347674"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-04-wiem-rozumiem.p01",
+      "en": "I know.",
+      "pl": "Wiem.",
+      "phon": "aj noł",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "know"
+      ],
+      "accept": [
+        "I know"
+      ],
+      "textHash": "45b3c6001b6b9556"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.p02",
+      "en": "I don't know.",
+      "pl": "Nie wiem.",
+      "phon": "aj dołnt noł",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "know"
+      ],
+      "accept": [
+        "I do not know",
+        "don't know"
+      ],
+      "textHash": "810d7c3ca6aa6411"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.p03",
+      "en": "I understand.",
+      "pl": "Rozumiem.",
+      "phon": "aj an-de-stend",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "understand"
+      ],
+      "accept": [
+        "understand"
+      ],
+      "textHash": "7f0271eac301ecc1"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.p04",
+      "en": "I speak a little English.",
+      "pl": "Mówię trochę po angielsku.",
+      "phon": "aj spik e ly-tl yng-lysz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "speak",
+        "english"
+      ],
+      "accept": [
+        "a little English",
+        "I speak English"
+      ],
+      "textHash": "45dada513a4c501d"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.p05",
+      "en": "Do you speak English?",
+      "pl": "Czy mówi Pan/Pani po angielsku?",
+      "phon": "du ju spik yng-lysz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "speak",
+        "english"
+      ],
+      "accept": [
+        "you speak English",
+        "speak English"
+      ],
+      "replies": [
+        {
+          "en": "Yes, a little.",
+          "pl": "Tak, trochę."
+        },
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Sorry, no.",
+          "pl": "Przepraszam, nie."
+        }
+      ],
+      "textHash": "1ff92a15a7d374ec"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.p06",
+      "en": "Do you know this street?",
+      "pl": "Czy zna Pan/Pani tę ulicę?",
+      "phon": "du ju noł dys strit",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "know",
+        "street"
+      ],
+      "accept": [
+        "know this street",
+        "you know street"
+      ],
+      "replies": [
+        {
+          "en": "Yes, it is over there.",
+          "pl": "Tak, jest tam."
+        },
+        {
+          "en": "Sorry, I don't know.",
+          "pl": "Przepraszam, nie wiem."
+        },
+        {
+          "en": "Yes, go straight.",
+          "pl": "Tak, proszę iść prosto."
+        }
+      ],
+      "textHash": "3470a1da0e50a1d2"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-04-wiem-rozumiem.g01",
+      "en": "I know the hotel.",
+      "pl": "Znam ten hotel.",
+      "phon": "aj noł de hoł-tel",
+      "textHash": "5ddc3add1a77bf0c"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.g02",
+      "en": "She knows the hotel.",
+      "pl": "Ona zna ten hotel.",
+      "phon": "szi nołz de hoł-tel",
+      "textHash": "d1b6850433c8adbb"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.g03",
+      "en": "Do you know the hotel?",
+      "pl": "Czy zna Pan/Pani ten hotel?",
+      "phon": "du ju noł de hoł-tel",
+      "textHash": "6cc37f37e609b96a"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-04-wiem-rozumiem.p04",
+      "hint": "I speak a little ..."
+    },
+    {
+      "item": "a1-04-wiem-rozumiem.p06",
+      "hint": "Do you know ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-04-wiem-rozumiem.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Excuse me. Do you speak English?",
+      "pl": "Przepraszam. Czy mówi Pan/Pani po angielsku?",
+      "textHash": "e73888695374188b"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.d02",
+      "who": "learner",
+      "expect": [
+        "a1-04-wiem-rozumiem.p04"
+      ],
+      "hint_pl": "Powiedz, że mówisz trochę po angielsku.",
+      "options": [
+        {
+          "item": "a1-04-wiem-rozumiem.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-04-wiem-rozumiem.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie, które Ty zadajesz innym. Tu masz odpowiedzieć."
+        },
+        {
+          "item": "a1-04-wiem-rozumiem.p02",
+          "ok": false,
+          "feedback_pl": "„Nie wiem” nie odpowiada na pytanie o język."
+        }
+      ]
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Do you know this street?",
+      "pl": "Czy zna Pan/Pani tę ulicę?",
+      "textHash": "3470a1da0e50a1d2"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.d04",
+      "who": "learner",
+      "expect": [
+        "a1-04-wiem-rozumiem.p02"
+      ],
+      "hint_pl": "Powiedz, że nie wiesz.",
+      "options": [
+        {
+          "item": "a1-04-wiem-rozumiem.p01",
+          "ok": false,
+          "feedback_pl": "„I know” znaczy „wiem”. Ty tej ulicy nie znasz."
+        },
+        {
+          "item": "a1-04-wiem-rozumiem.p03",
+          "ok": false,
+          "feedback_pl": "„Rozumiem” to co innego niż „wiem”. Tu pytają, czy znasz ulicę."
+        },
+        {
+          "item": "a1-04-wiem-rozumiem.p02",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Sorry. It is near the station. Do you understand?",
+      "pl": "Przepraszam. To blisko dworca. Czy Pan/Pani rozumie?",
+      "textHash": "f68fbb2da4cd2511"
+    },
+    {
+      "id": "a1-04-wiem-rozumiem.d06",
+      "who": "learner",
+      "expect": [
+        "a1-04-wiem-rozumiem.p03"
+      ],
+      "hint_pl": "Powiedz, że rozumiesz.",
+      "options": [
+        {
+          "item": "a1-04-wiem-rozumiem.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-04-wiem-rozumiem.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o ulicę, a Ty masz odpowiedzieć, czy rozumiesz."
+        },
+        {
+          "item": "a1-04-wiem-rozumiem.p02",
+          "ok": false,
+          "feedback_pl": "Pytają, czy rozumiesz, a nie czy wiesz."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-04-wiem-rozumiem.p01",
+      "a1-04-wiem-rozumiem.p02",
+      "a1-04-wiem-rozumiem.p03",
+      "a1-04-wiem-rozumiem.p04",
+      "a1-04-wiem-rozumiem.p05"
+    ],
+    "rescue": "a1-04-wiem-rozumiem.p06",
+    "tip_pl": "Zaczynaj od „Do you speak English?”. Miła osoba zwykle zwolni i będzie mówić prościej."
+  },
+  "external": {}
+}

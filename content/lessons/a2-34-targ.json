@@ -1,0 +1,391 @@
+{
+  "id": "a2-34-targ",
+  "level": "A2",
+  "order": 34,
+  "free": false,
+  "title_pl": "Na targu",
+  "title_en": "At the market",
+  "situation": "Jesteś na lokalnym targu z owocami i warzywami. Pytasz o ceny, kupujesz na wagę i na sztuki.",
+  "scene": "scene.market",
+  "grammar": "g-how-much-many",
+  "goals": [
+    "Umiem zapytać o cenę za kilogram.",
+    "Umiem powiedzieć, ile czego chcę kupić.",
+    "Umiem zapytać, czy owoce są świeże.",
+    "Umiem zapytać o cenę całości."
+  ],
+  "vocab": [
+    {
+      "id": "a2-34-targ.w01",
+      "en": "tomato",
+      "pl": "pomidor",
+      "phon": "te-ma-toł",
+      "sprite": "obj.tomato",
+      "category": "sklep",
+      "textHash": "5ed728c2fa5d767b"
+    },
+    {
+      "id": "a2-34-targ.w02",
+      "en": "strawberry",
+      "pl": "truskawka",
+      "phon": "stro-be-ri",
+      "sprite": "obj.strawberry",
+      "category": "sklep",
+      "textHash": "5e737f891db11754"
+    },
+    {
+      "id": "a2-34-targ.w03",
+      "en": "egg",
+      "pl": "jajko",
+      "phon": "eg",
+      "sprite": "obj.egg",
+      "category": "sklep",
+      "textHash": "34707c3f40dfa20c"
+    },
+    {
+      "id": "a2-34-targ.w04",
+      "en": "honey",
+      "pl": "miód",
+      "phon": "ha-ni",
+      "sprite": "obj.honey",
+      "category": "sklep",
+      "textHash": "a55e2e3846a51f6a"
+    },
+    {
+      "id": "a2-34-targ.w05",
+      "en": "kilo",
+      "pl": "kilogram",
+      "phon": "ki-loł",
+      "sprite": "obj.scales",
+      "category": "sklep",
+      "textHash": "54c5ccf0f305a9a1"
+    },
+    {
+      "id": "a2-34-targ.w06",
+      "en": "bag",
+      "pl": "torba, torebka",
+      "phon": "beg",
+      "sprite": "obj.bag",
+      "category": "sklep",
+      "textHash": "c018019b6a8b01ab"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-34-targ.p01",
+      "en": "How much is a kilo?",
+      "pl": "Ile kosztuje kilogram?",
+      "phon": "hał macz yz e ki-loł",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "much",
+        "kilo"
+      ],
+      "accept": [
+        "how much kilo",
+        "price kilo"
+      ],
+      "replies": [
+        {
+          "en": "Four pounds a kilo.",
+          "pl": "Cztery funty za kilogram."
+        },
+        {
+          "en": "Three pounds fifty.",
+          "pl": "Trzy funty pięćdziesiąt."
+        },
+        {
+          "en": "It's two pounds.",
+          "pl": "To dwa funty."
+        }
+      ],
+      "textHash": "fd87bb13a5ac3b34"
+    },
+    {
+      "id": "a2-34-targ.p02",
+      "en": "Half a kilo, please.",
+      "pl": "Pół kilo, proszę.",
+      "phon": "haf e ki-loł, pliz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "half",
+        "kilo"
+      ],
+      "accept": [
+        "half kilo",
+        "half a kilo"
+      ],
+      "textHash": "21e7984c2ae6cc56"
+    },
+    {
+      "id": "a2-34-targ.p03",
+      "en": "Six tomatoes, please.",
+      "pl": "Sześć pomidorów, proszę.",
+      "phon": "syks te-ma-tołz, pliz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "six",
+        "tomatoes"
+      ],
+      "accept": [
+        "six tomatoes",
+        "tomatoes please"
+      ],
+      "textHash": "79cb93c8f9d722fb"
+    },
+    {
+      "id": "a2-34-targ.p04",
+      "en": "Are these strawberries fresh?",
+      "pl": "Czy te truskawki są świeże?",
+      "phon": "a diz stro-be-riz fresz",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "strawberries"
+      ],
+      "accept": [
+        "strawberries fresh",
+        "are they fresh"
+      ],
+      "replies": [
+        {
+          "en": "Yes, picked this morning.",
+          "pl": "Tak, zerwane dziś rano."
+        },
+        {
+          "en": "Yes, from a farm near here.",
+          "pl": "Tak, z gospodarstwa niedaleko stąd."
+        }
+      ],
+      "textHash": "e53c1b63f1e9424d"
+    },
+    {
+      "id": "a2-34-targ.p05",
+      "en": "Is that your best price?",
+      "pl": "Czy to jest Pana/Pani najlepsza cena?",
+      "phon": "yz det jo best prajs",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "price"
+      ],
+      "accept": [
+        "best price",
+        "better price"
+      ],
+      "replies": [
+        {
+          "en": "Okay, for you, three pounds.",
+          "pl": "Dobrze, dla Pana/Pani trzy funty."
+        },
+        {
+          "en": "Sorry, that is the price.",
+          "pl": "Przepraszam, taka jest cena."
+        }
+      ],
+      "textHash": "f3593a44e2f195cc"
+    },
+    {
+      "id": "a2-34-targ.p06",
+      "en": "How much is that in total?",
+      "pl": "Ile to kosztuje razem?",
+      "phon": "hał macz yz det yn toł-tl",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "total"
+      ],
+      "accept": [
+        "how much total",
+        "how much in total"
+      ],
+      "textHash": "2b2f3625b5a39766"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-34-targ.g01",
+      "en": "How much is the honey?",
+      "pl": "Ile kosztuje miód?",
+      "phon": "hał macz yz de ha-ni",
+      "textHash": "fa2eeeea97d9e9c8"
+    },
+    {
+      "id": "a2-34-targ.g02",
+      "en": "How many eggs do you want?",
+      "pl": "Ile jajek Pan/Pani chce?",
+      "phon": "hał me-ny egz du ju łont",
+      "textHash": "9d1ac9466ed068f4"
+    },
+    {
+      "id": "a2-34-targ.g03",
+      "en": "How many kilos do you need?",
+      "pl": "Ile kilogramów Pan/Pani potrzebuje?",
+      "phon": "hał me-ny ki-łołz du ju nid",
+      "textHash": "3117540050b5917a"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-34-targ.p01",
+      "hint": "How much is ..."
+    },
+    {
+      "item": "a2-34-targ.p03",
+      "hint": "Six tomatoes, ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-34-targ.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning! Nice strawberries today.",
+      "pl": "Dzień dobry! Dziś piękne truskawki.",
+      "textHash": "07f5cb605e0d29c7"
+    },
+    {
+      "id": "a2-34-targ.d02",
+      "who": "learner",
+      "expect": [
+        "a2-34-targ.p04"
+      ],
+      "hint_pl": "Zapytaj, czy truskawki są świeże.",
+      "options": [
+        {
+          "item": "a2-34-targ.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-34-targ.p01",
+          "ok": false,
+          "feedback_pl": "O cenę zapytasz za chwilę. Najpierw sprawdź, czy są świeże."
+        },
+        {
+          "item": "a2-34-targ.p03",
+          "ok": false,
+          "feedback_pl": "Pomidory to nie truskawki. Najpierw zapytaj o świeżość."
+        }
+      ]
+    },
+    {
+      "id": "a2-34-targ.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, very fresh. How much do you want?",
+      "pl": "Tak, bardzo świeże. Ile Pan/Pani chce?",
+      "textHash": "415004c7d57fa6bc"
+    },
+    {
+      "id": "a2-34-targ.d04",
+      "who": "learner",
+      "expect": [
+        "a2-34-targ.p02"
+      ],
+      "hint_pl": "Powiedz, że chcesz pół kilo.",
+      "options": [
+        {
+          "item": "a2-34-targ.p03",
+          "ok": false,
+          "feedback_pl": "Sześć sztuk pasuje do pomidorów. Truskawki kupuje się na wagę."
+        },
+        {
+          "item": "a2-34-targ.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-34-targ.p01",
+          "ok": false,
+          "feedback_pl": "O cenę kilograma pytasz przed zakupem. Teraz mówisz, ile chcesz."
+        }
+      ]
+    },
+    {
+      "id": "a2-34-targ.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Anything else?",
+      "pl": "Coś jeszcze?",
+      "textHash": "554e6ec0bec97ecc"
+    },
+    {
+      "id": "a2-34-targ.d06",
+      "who": "learner",
+      "expect": [
+        "a2-34-targ.p03"
+      ],
+      "hint_pl": "Poproś o sześć pomidorów.",
+      "options": [
+        {
+          "item": "a2-34-targ.p02",
+          "ok": false,
+          "feedback_pl": "Pół kilo już zamówione. Teraz poproś o pomidory."
+        },
+        {
+          "item": "a2-34-targ.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-34-targ.p06",
+          "ok": false,
+          "feedback_pl": "Cenę całości zapytasz na końcu, gdy skończysz zakupy."
+        }
+      ]
+    },
+    {
+      "id": "a2-34-targ.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here you are. Half a kilo of strawberries and six tomatoes.",
+      "pl": "Proszę bardzo. Pół kilo truskawek i sześć pomidorów.",
+      "textHash": "e99cd04ad1f37764"
+    },
+    {
+      "id": "a2-34-targ.d08",
+      "who": "learner",
+      "expect": [
+        "a2-34-targ.p06"
+      ],
+      "hint_pl": "Zapytaj, ile to kosztuje razem.",
+      "options": [
+        {
+          "item": "a2-34-targ.p05",
+          "ok": false,
+          "feedback_pl": "Targowanie nie pasuje, bo cena całości jeszcze nie padła."
+        },
+        {
+          "item": "a2-34-targ.p01",
+          "ok": false,
+          "feedback_pl": "O cenę kilograma pytałeś wcześniej. Teraz pytaj o całość."
+        },
+        {
+          "item": "a2-34-targ.p06",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-34-targ.p01",
+      "a2-34-targ.p02",
+      "a2-34-targ.p04",
+      "a2-34-targ.p05",
+      "a2-34-targ.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Na targu ceny często podaje się za kilogram. Zapytaj \"How much is a kilo?\", zanim zamówisz."
+  },
+  "external": {
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

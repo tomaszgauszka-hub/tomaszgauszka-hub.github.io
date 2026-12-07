@@ -1,0 +1,394 @@
+{
+  "id": "b1-42-zgubione-dokumenty",
+  "level": "B1",
+  "order": 42,
+  "free": false,
+  "title_pl": "Zgubione dokumenty, policja",
+  "title_en": "Lost documents and the police",
+  "situation": "Zgubiłeś portfel z dokumentami. Idziesz na posterunek policji, żeby zgłosić zgubę i dostać zaświadczenie.",
+  "scene": "scene.police",
+  "grammar": "g-past-continuous",
+  "goals": [
+    "Umiem zgłosić, że zgubiłem portfel albo paszport.",
+    "Umiem powiedzieć, co robiłem, gdy to się stało.",
+    "Umiem poprosić o zaświadczenie z policji.",
+    "Umiem zapytać o drogę do ambasady."
+  ],
+  "vocab": [
+    {
+      "id": "b1-42-zgubione-dokumenty.w01",
+      "en": "police station",
+      "pl": "posterunek policji",
+      "phon": "pe-lis stej-szyn",
+      "sprite": "place.police-station",
+      "category": "pomoc",
+      "textHash": "df9d79f52caf03d4"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.w02",
+      "en": "wallet",
+      "pl": "portfel",
+      "phon": "ło-lyt",
+      "sprite": "obj.wallet",
+      "category": "pomoc",
+      "textHash": "e8d44050873dba86"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.w03",
+      "en": "passport",
+      "pl": "paszport",
+      "phon": "pas-pot",
+      "sprite": "obj.passport",
+      "category": "pomoc",
+      "textHash": "cbc471ca60092bbe"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.w04",
+      "en": "phone",
+      "pl": "telefon",
+      "phon": "fołn",
+      "sprite": "obj.phone",
+      "category": "pomoc",
+      "textHash": "45569da57f4b7bf4"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.w05",
+      "en": "report",
+      "pl": "zgłoszenie, zaświadczenie",
+      "phon": "ri-pot",
+      "sprite": "obj.report",
+      "category": "pomoc",
+      "textHash": "845e91831319e89c"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.w06",
+      "en": "ID card",
+      "pl": "dowód osobisty",
+      "phon": "aj-di kad",
+      "sprite": "obj.id-card",
+      "category": "pomoc",
+      "textHash": "a9b67b281d22cef0"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-42-zgubione-dokumenty.p01",
+      "en": "I have lost my wallet.",
+      "pl": "Zgubiłem portfel.",
+      "phon": "aj hew lost maj ło-lyt",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "lost",
+        "wallet"
+      ],
+      "accept": [
+        "lost wallet",
+        "I lost my wallet"
+      ],
+      "replies": [
+        {
+          "en": "What was in it?",
+          "pl": "Co w nim było?"
+        },
+        {
+          "en": "When did it happen?",
+          "pl": "Kiedy to się stało?"
+        },
+        {
+          "en": "Please sit down. I will write a report.",
+          "pl": "Proszę usiąść. Spiszę zgłoszenie."
+        }
+      ],
+      "textHash": "503c9816044c7fe4"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.p02",
+      "en": "I was waiting for a bus when it happened.",
+      "pl": "Czekałem na autobus, gdy to się stało.",
+      "phon": "aj łoz łej-ting fo e bas łen yt he-pend",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "waiting",
+        "bus"
+      ],
+      "accept": [
+        "waiting for a bus",
+        "I was waiting bus"
+      ],
+      "textHash": "b9ca166b8fc0a7a0"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.p03",
+      "en": "My passport was in my bag.",
+      "pl": "Mój paszport był w torbie.",
+      "phon": "maj pas-pot łoz yn maj beg",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "passport",
+        "bag"
+      ],
+      "accept": [
+        "passport in bag",
+        "my passport in my bag"
+      ],
+      "textHash": "afbc01e39347ac8b"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.p04",
+      "en": "I need a police report for my insurance.",
+      "pl": "Potrzebuję zaświadczenia z policji dla ubezpieczyciela.",
+      "phon": "aj nid e pe-lis ri-pot fo maj yn-szo-rens",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "police",
+        "report",
+        "insurance"
+      ],
+      "accept": [
+        "police report",
+        "report insurance"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course. Please wait here.",
+          "pl": "Tak, oczywiście. Proszę tu poczekać."
+        },
+        {
+          "en": "Can I see your ID?",
+          "pl": "Czy mogę zobaczyć Pana/Pani dokument?"
+        },
+        {
+          "en": "It will take about twenty minutes.",
+          "pl": "Zajmie to około dwudziestu minut."
+        }
+      ],
+      "textHash": "214634a8df825077"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.p05",
+      "en": "Where is the Polish embassy?",
+      "pl": "Gdzie jest ambasada polska?",
+      "phon": "łer yz de poł-lysz em-be-si",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "Polish",
+        "embassy"
+      ],
+      "accept": [
+        "Polish embassy",
+        "where embassy"
+      ],
+      "replies": [
+        {
+          "en": "It is in the city centre.",
+          "pl": "Jest w centrum miasta."
+        },
+        {
+          "en": "I will write the address for you.",
+          "pl": "Napiszę adres."
+        },
+        {
+          "en": "Take a taxi. It is not far.",
+          "pl": "Proszę wziąć taksówkę. To niedaleko."
+        }
+      ],
+      "textHash": "b6ed78cd042e9b77"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.p06",
+      "en": "Could you speak more slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik mo słoł-li, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "slowly"
+      ],
+      "accept": [
+        "speak slowly",
+        "slowly please"
+      ],
+      "textHash": "7c6fb865c4c8e9e3"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-42-zgubione-dokumenty.g01",
+      "en": "I was walking in the park.",
+      "pl": "Szedłem przez park.",
+      "phon": "aj łoz ło-king yn de pak",
+      "textHash": "879045555b3fa88e"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.g02",
+      "en": "She was waiting for a bus.",
+      "pl": "Ona czekała na autobus.",
+      "phon": "szi łoz łej-ting fo e bas",
+      "textHash": "47bace436e3fef10"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.g03",
+      "en": "They were not looking at the bag.",
+      "pl": "Oni nie patrzyli na torbę.",
+      "phon": "dej łe not luk-ing et de beg",
+      "textHash": "ba094c8dec1df0ef"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-42-zgubione-dokumenty.p01",
+      "hint": "I have lost ..."
+    },
+    {
+      "item": "b1-42-zgubione-dokumenty.p02",
+      "hint": "I was waiting for ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-42-zgubione-dokumenty.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good afternoon. What happened?",
+      "pl": "Dzień dobry. Co się stało?",
+      "textHash": "2700de37afa58c49"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.d02",
+      "who": "learner",
+      "expect": [
+        "b1-42-zgubione-dokumenty.p01"
+      ],
+      "hint_pl": "Powiedz, że zgubiłeś portfel.",
+      "options": [
+        {
+          "item": "b1-42-zgubione-dokumenty.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p05",
+          "ok": false,
+          "feedback_pl": "Ambasada przyda się później. Najpierw zgłoś zgubę."
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p04",
+          "ok": false,
+          "feedback_pl": "Zaświadczenie jest potem. Najpierw powiedz, co się stało."
+        }
+      ]
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am sorry. Where were you when you lost it?",
+      "pl": "Przykro mi. Gdzie Pan/Pani był/była, gdy to zgubił/zgubiła?",
+      "textHash": "daf75a42e3cfe2f5"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.d04",
+      "who": "learner",
+      "expect": [
+        "b1-42-zgubione-dokumenty.p02"
+      ],
+      "hint_pl": "Powiedz, że czekałeś na autobus.",
+      "options": [
+        {
+          "item": "b1-42-zgubione-dokumenty.p03",
+          "ok": false,
+          "feedback_pl": "To mówi, gdzie był paszport, a nie gdzie Ty byłeś."
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p06",
+          "ok": false,
+          "feedback_pl": "Ta prośba jest dobra, ale tu wystarczy odpowiedzieć, gdzie byłeś."
+        }
+      ]
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "I see. What was in the wallet?",
+      "pl": "Rozumiem. Co było w portfelu?",
+      "textHash": "4e554310983a6283"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.d06",
+      "who": "learner",
+      "expect": [
+        "b1-42-zgubione-dokumenty.p03"
+      ],
+      "hint_pl": "Powiedz, że w środku był paszport.",
+      "options": [
+        {
+          "item": "b1-42-zgubione-dokumenty.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p01",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz pytają, co było w portfelu."
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p05",
+          "ok": false,
+          "feedback_pl": "Pytanie o ambasadę pasuje, ale dopiero na końcu."
+        }
+      ]
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "We can make a report. Do you need it for insurance?",
+      "pl": "Możemy spisać zgłoszenie. Czy potrzebuje go Pan/Pani dla ubezpieczyciela?",
+      "textHash": "79936575306ef761"
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty.d08",
+      "who": "learner",
+      "expect": [
+        "b1-42-zgubione-dokumenty.p04"
+      ],
+      "hint_pl": "Powiedz, że potrzebujesz zaświadczenia dla ubezpieczyciela.",
+      "options": [
+        {
+          "item": "b1-42-zgubione-dokumenty.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p02",
+          "ok": false,
+          "feedback_pl": "To już opowiedziałeś. Teraz odpowiedz na pytanie o zaświadczenie."
+        },
+        {
+          "item": "b1-42-zgubione-dokumenty.p06",
+          "ok": false,
+          "feedback_pl": "Prośba o wolniejsze mówienie jest dobra, ale tu pytają o zaświadczenie."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-42-zgubione-dokumenty.p01",
+      "b1-42-zgubione-dokumenty.p02",
+      "b1-42-zgubione-dokumenty.p03",
+      "b1-42-zgubione-dokumenty.p04",
+      "b1-42-zgubione-dokumenty.p05"
+    ],
+    "rescue": "b1-42-zgubione-dokumenty.p06",
+    "tip_pl": "Zrób wcześniej zdjęcia paszportu i dowodu i zapisz numery kart. Zgłoś utratę karty w banku jak najszybciej."
+  },
+  "external": {}
+}

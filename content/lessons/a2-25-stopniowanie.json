@@ -1,0 +1,368 @@
+{
+  "id": "a2-25-stopniowanie",
+  "level": "A2",
+  "order": 25,
+  "free": false,
+  "title_pl": "Stopniowanie: good, better, best",
+  "title_en": "Good, better, best",
+  "situation": "W sklepie chcesz coś większego, tańszego albo lepszego. Po angielsku wystarczy zmienić końcówkę słowa.",
+  "scene": "scene.study-desk",
+  "grammar": "g-comparatives",
+  "goals": [
+    "Umiem poprosić o coś większego albo tańszego.",
+    "Umiem powiedzieć, że coś jest lepsze albo droższe.",
+    "Umiem zapytać, co jest najlepsze.",
+    "Umiem zrozumieć „good, better, best”."
+  ],
+  "vocab": [
+    {
+      "id": "a2-25-stopniowanie.w01",
+      "en": "good",
+      "pl": "dobry",
+      "phon": "gud",
+      "sprite": "obj.face-happy",
+      "category": "sklep",
+      "textHash": "770e607624d68926"
+    },
+    {
+      "id": "a2-25-stopniowanie.w02",
+      "en": "bad",
+      "pl": "zły",
+      "phon": "bed",
+      "sprite": "obj.face-sad",
+      "category": "sklep",
+      "textHash": "2f05d4b689d270ca"
+    },
+    {
+      "id": "a2-25-stopniowanie.w03",
+      "en": "big",
+      "pl": "duży",
+      "phon": "byg",
+      "sprite": "obj.size-big",
+      "category": "sklep",
+      "textHash": "2a21fe6d592a19b7"
+    },
+    {
+      "id": "a2-25-stopniowanie.w04",
+      "en": "small",
+      "pl": "mały",
+      "phon": "smol",
+      "sprite": "obj.size-small",
+      "category": "sklep",
+      "textHash": "81db8ebbbbc69c6c"
+    },
+    {
+      "id": "a2-25-stopniowanie.w05",
+      "en": "cheap",
+      "pl": "tani",
+      "phon": "czip",
+      "sprite": "obj.price-low",
+      "category": "sklep",
+      "textHash": "c6f556046e0c0046"
+    },
+    {
+      "id": "a2-25-stopniowanie.w06",
+      "en": "expensive",
+      "pl": "drogi",
+      "phon": "yk-spen-syw",
+      "sprite": "obj.price-high",
+      "category": "sklep",
+      "textHash": "f3cca575ff7e90bd"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-25-stopniowanie.p01",
+      "en": "Do you have a bigger one?",
+      "pl": "Czy macie większy?",
+      "phon": "du ju hew e by-ge łan",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "bigger",
+        "one"
+      ],
+      "accept": [
+        "bigger one",
+        "a bigger"
+      ],
+      "replies": [
+        {
+          "en": "Yes, here you are.",
+          "pl": "Tak, proszę."
+        },
+        {
+          "en": "Sorry, this is the biggest.",
+          "pl": "Przepraszam, to jest największy."
+        },
+        {
+          "en": "Yes, one moment.",
+          "pl": "Tak, chwileczkę."
+        }
+      ],
+      "textHash": "1fae0fd7d08767d2"
+    },
+    {
+      "id": "a2-25-stopniowanie.p02",
+      "en": "Do you have a cheaper one?",
+      "pl": "Czy macie tańszy?",
+      "phon": "du ju hew e czi-pe łan",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "cheaper",
+        "one"
+      ],
+      "accept": [
+        "cheaper one",
+        "a cheaper"
+      ],
+      "replies": [
+        {
+          "en": "Yes, this one is cheaper.",
+          "pl": "Tak, ten jest tańszy."
+        },
+        {
+          "en": "No, sorry. This is the cheapest.",
+          "pl": "Nie, przepraszam. To najtańszy."
+        }
+      ],
+      "textHash": "ea46be81409a7eb4"
+    },
+    {
+      "id": "a2-25-stopniowanie.p03",
+      "en": "This one is better.",
+      "pl": "Ten jest lepszy.",
+      "phon": "dys łan yz bet-e",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "better"
+      ],
+      "accept": [
+        "this better",
+        "better one"
+      ],
+      "textHash": "9a71d27a59967049"
+    },
+    {
+      "id": "a2-25-stopniowanie.p04",
+      "en": "It is more expensive than that one.",
+      "pl": "Jest droższy niż tamten.",
+      "phon": "yt yz mo yk-spen-syw den det łan",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "more",
+        "expensive"
+      ],
+      "accept": [
+        "more expensive",
+        "expensive than"
+      ],
+      "textHash": "0c0c74a18bb36cc2"
+    },
+    {
+      "id": "a2-25-stopniowanie.p05",
+      "en": "What is the best one?",
+      "pl": "Który jest najlepszy?",
+      "phon": "łot yz de best łan",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "best",
+        "one"
+      ],
+      "accept": [
+        "the best",
+        "best one"
+      ],
+      "replies": [
+        {
+          "en": "This one is very good.",
+          "pl": "Ten jest bardzo dobry."
+        },
+        {
+          "en": "This one is the most popular.",
+          "pl": "Ten jest najpopularniejszy."
+        }
+      ],
+      "textHash": "a60e07000fab4413"
+    },
+    {
+      "id": "a2-25-stopniowanie.p06",
+      "en": "Do you have a smaller size?",
+      "pl": "Czy macie mniejszy rozmiar?",
+      "phon": "du ju hew e smo-le sajz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "smaller",
+        "size"
+      ],
+      "accept": [
+        "smaller size",
+        "smaller"
+      ],
+      "textHash": "519793a4e35c341b"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-25-stopniowanie.g01",
+      "en": "This is good.",
+      "pl": "To jest dobre.",
+      "phon": "dys yz gud",
+      "textHash": "bc5bff84ea1a5c84"
+    },
+    {
+      "id": "a2-25-stopniowanie.g02",
+      "en": "That is better.",
+      "pl": "Tamto jest lepsze.",
+      "phon": "det yz bet-e",
+      "textHash": "e81b4e57feb2d055"
+    },
+    {
+      "id": "a2-25-stopniowanie.g03",
+      "en": "This is the best.",
+      "pl": "To jest najlepsze.",
+      "phon": "dys yz de best",
+      "textHash": "b6a7a35429cbe4c4"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-25-stopniowanie.p01",
+      "hint": "Do you have a ..."
+    },
+    {
+      "item": "a2-25-stopniowanie.p03",
+      "hint": "This one is ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-25-stopniowanie.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "cbaf61961567443e"
+    },
+    {
+      "id": "a2-25-stopniowanie.d02",
+      "who": "learner",
+      "expect": [
+        "a2-25-stopniowanie.p01"
+      ],
+      "hint_pl": "Zapytaj, czy jest większy.",
+      "options": [
+        {
+          "item": "a2-25-stopniowanie.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o mniejszy rozmiar. Ty chcesz większy."
+        },
+        {
+          "item": "a2-25-stopniowanie.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-11-pamiatki.p04",
+          "ok": false,
+          "feedback_pl": "Kartą zapłacisz później. Najpierw wybierz rzecz."
+        }
+      ]
+    },
+    {
+      "id": "a2-25-stopniowanie.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes. This one is bigger. It is forty pounds.",
+      "pl": "Tak. Ten jest większy. Kosztuje czterdzieści funtów.",
+      "textHash": "8165ebd6f81db19a"
+    },
+    {
+      "id": "a2-25-stopniowanie.d04",
+      "who": "learner",
+      "expect": [
+        "a2-25-stopniowanie.p02"
+      ],
+      "hint_pl": "Czterdzieści funtów to dużo. Zapytaj o tańszy.",
+      "options": [
+        {
+          "item": "a2-25-stopniowanie.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-25-stopniowanie.p01",
+          "ok": false,
+          "feedback_pl": "Większy już dostałeś. Teraz zależy Ci na niższej cenie."
+        },
+        {
+          "item": "a2-25-stopniowanie.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie mówi, że jest drożej. Ty szukasz taniej."
+        }
+      ]
+    },
+    {
+      "id": "a2-25-stopniowanie.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "This one is cheaper. It is thirty pounds.",
+      "pl": "Ten jest tańszy. Kosztuje trzydzieści funtów.",
+      "textHash": "79685f9c2367dc24"
+    },
+    {
+      "id": "a2-25-stopniowanie.d06",
+      "who": "learner",
+      "expect": [
+        "a2-25-stopniowanie.p03"
+      ],
+      "hint_pl": "Powiedz, że ten jest lepszy.",
+      "options": [
+        {
+          "item": "a2-25-stopniowanie.p06",
+          "ok": false,
+          "feedback_pl": "Rozmiar nie jest teraz problemem. Wybierasz, który jest lepszy."
+        },
+        {
+          "item": "a2-25-stopniowanie.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-11-pamiatki.p05",
+          "ok": false,
+          "feedback_pl": "Za gotówkę zapłacisz za chwilę, najpierw zdecyduj."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-25-stopniowanie.p01",
+      "a2-25-stopniowanie.p02",
+      "a2-25-stopniowanie.p03",
+      "a2-25-stopniowanie.p04",
+      "a2-25-stopniowanie.p06"
+    ],
+    "rescue": "a2-25-stopniowanie.p05",
+    "tip_pl": "Krótkie słowa dostają -er i -est (big, bigger, biggest). Długie dostają more i most. Jeśli powiesz „more good”, też Cię zrozumieją."
+  },
+  "external": {
+    "a2-11-pamiatki.p04": {
+      "id": "a2-11-pamiatki.p04",
+      "en": "Do you take cards?",
+      "pl": "Czy przyjmujecie karty?",
+      "phon": "du ju tejk kadz",
+      "textHash": "ffd58234922791c0"
+    },
+    "a2-11-pamiatki.p05": {
+      "id": "a2-11-pamiatki.p05",
+      "en": "Can I pay in cash?",
+      "pl": "Czy mogę zapłacić gotówką?",
+      "phon": "ken aj pej yn kesz",
+      "textHash": "6cfbe11e18ad1619"
+    }
+  }
+}

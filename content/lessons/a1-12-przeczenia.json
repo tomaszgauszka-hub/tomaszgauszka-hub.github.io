@@ -1,0 +1,350 @@
+{
+  "id": "a1-12-przeczenia",
+  "level": "A1",
+  "order": 12,
+  "free": false,
+  "title_pl": "Przeczenia: not, don't, never",
+  "title_en": "Saying no: not, don't, never",
+  "situation": "Naucz się mówić „nie” po angielsku na kilka sposobów. Dzięki temu powiesz, czego nie jesz, czego nie masz i czego nigdy nie robisz.",
+  "scene": "scene.study-desk",
+  "grammar": "g-negation",
+  "goals": [
+    "Umiem powiedzieć, że czegoś nie mam.",
+    "Umiem powiedzieć, że czegoś nie jem ani nie piję.",
+    "Umiem powiedzieć, że coś nie jest moje.",
+    "Umiem powiedzieć, że nie rozumiem."
+  ],
+  "vocab": [
+    {
+      "id": "a1-12-przeczenia.w01",
+      "en": "not",
+      "pl": "nie (jest)",
+      "phon": "not",
+      "sprite": "obj.cross",
+      "category": "podstawy",
+      "textHash": "254bb97b57f12e16"
+    },
+    {
+      "id": "a1-12-przeczenia.w02",
+      "en": "don't",
+      "pl": "nie (robię)",
+      "phon": "dołnt",
+      "sprite": "obj.stop",
+      "category": "podstawy",
+      "textHash": "df7682099c96e3f6"
+    },
+    {
+      "id": "a1-12-przeczenia.w03",
+      "en": "no",
+      "pl": "żaden, brak",
+      "phon": "noł",
+      "sprite": "obj.no-entry",
+      "category": "podstawy",
+      "textHash": "9390298f3fb0c5b1"
+    },
+    {
+      "id": "a1-12-przeczenia.w04",
+      "en": "never",
+      "pl": "nigdy",
+      "phon": "ne-we",
+      "sprite": "obj.calendar-cross",
+      "category": "podstawy",
+      "textHash": "6497e4b3d7bed169"
+    },
+    {
+      "id": "a1-12-przeczenia.w05",
+      "en": "nothing",
+      "pl": "nic",
+      "phon": "na-sing",
+      "sprite": "obj.empty-box",
+      "category": "podstawy",
+      "textHash": "1785cfc3bc6ac773"
+    },
+    {
+      "id": "a1-12-przeczenia.w06",
+      "en": "nobody",
+      "pl": "nikt",
+      "phon": "noł-bo-di",
+      "sprite": "obj.person-cross",
+      "category": "podstawy",
+      "textHash": "6382b3cc881412b7"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-12-przeczenia.p01",
+      "en": "I don't have a ticket.",
+      "pl": "Nie mam biletu.",
+      "phon": "aj dołnt hew e ty-kit",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "ticket"
+      ],
+      "accept": [
+        "no ticket",
+        "I have no ticket"
+      ],
+      "replies": [
+        {
+          "en": "You can buy one here.",
+          "pl": "Może Pan/Pani kupić tutaj."
+        },
+        {
+          "en": "Please buy a ticket.",
+          "pl": "Proszę kupić bilet."
+        }
+      ],
+      "textHash": "2f7626ac4358bc6f"
+    },
+    {
+      "id": "a1-12-przeczenia.p02",
+      "en": "It is not mine.",
+      "pl": "To nie jest moje.",
+      "phon": "yt yz not majn",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "not",
+        "mine"
+      ],
+      "accept": [
+        "not mine",
+        "it not mine"
+      ],
+      "replies": [
+        {
+          "en": "Sorry. Thank you.",
+          "pl": "Przepraszam. Dziękuję."
+        },
+        {
+          "en": "Is it your bag?",
+          "pl": "Czy to Pana/Pani torba?"
+        }
+      ],
+      "textHash": "0c62805d46ea2818"
+    },
+    {
+      "id": "a1-12-przeczenia.p03",
+      "en": "I don't eat meat.",
+      "pl": "Nie jem mięsa.",
+      "phon": "aj dołnt it mit",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "meat"
+      ],
+      "accept": [
+        "no meat",
+        "I no eat meat"
+      ],
+      "replies": [
+        {
+          "en": "No problem.",
+          "pl": "Nie ma problemu."
+        },
+        {
+          "en": "We have fish.",
+          "pl": "Mamy rybę."
+        },
+        {
+          "en": "We have salad.",
+          "pl": "Mamy sałatkę."
+        }
+      ],
+      "textHash": "d074dd3a05d971f5"
+    },
+    {
+      "id": "a1-12-przeczenia.p04",
+      "en": "I never drink coffee.",
+      "pl": "Nigdy nie piję kawy.",
+      "phon": "aj ne-we drynk ko-fi",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "never",
+        "coffee"
+      ],
+      "accept": [
+        "never coffee",
+        "I don't drink coffee"
+      ],
+      "textHash": "e45f096881c66a91"
+    },
+    {
+      "id": "a1-12-przeczenia.p05",
+      "en": "Nothing else, thank you.",
+      "pl": "Nic więcej, dziękuję.",
+      "phon": "na-sing els, senk ju",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "nothing"
+      ],
+      "accept": [
+        "nothing thank you",
+        "no thank you"
+      ],
+      "textHash": "67a8adf1b38d2d82"
+    },
+    {
+      "id": "a1-12-przeczenia.p06",
+      "en": "Sorry, I don't understand.",
+      "pl": "Przepraszam, nie rozumiem.",
+      "phon": "so-ri, aj dołnt an-de-stend",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "understand"
+      ],
+      "accept": [
+        "I don't understand",
+        "no understand"
+      ],
+      "textHash": "59aa74179114f417"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-12-przeczenia.g01",
+      "en": "I am not tired.",
+      "pl": "Nie jestem zmęczony.",
+      "phon": "aj em not tajed",
+      "textHash": "cbd81909b8f1c075"
+    },
+    {
+      "id": "a1-12-przeczenia.g02",
+      "en": "I don't like it.",
+      "pl": "Nie lubię tego.",
+      "phon": "aj dołnt lajk yt",
+      "textHash": "37bf9ceb3d0172bd"
+    },
+    {
+      "id": "a1-12-przeczenia.g03",
+      "en": "He never eats fish.",
+      "pl": "On nigdy nie je ryb.",
+      "phon": "hi ne-we itz fysz",
+      "textHash": "1471bbe364a4d7a9"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-12-przeczenia.p01",
+      "hint": "I don't have ..."
+    },
+    {
+      "item": "a1-12-przeczenia.p03",
+      "hint": "I don't eat ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-12-przeczenia.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Do you eat meat?",
+      "pl": "Dzień dobry. Czy je Pan/Pani mięso?",
+      "textHash": "fabdbd98bff5fd66"
+    },
+    {
+      "id": "a1-12-przeczenia.d02",
+      "who": "learner",
+      "expect": [
+        "a1-12-przeczenia.p03"
+      ],
+      "hint_pl": "Powiedz, że nie jesz mięsa.",
+      "options": [
+        {
+          "item": "a1-12-przeczenia.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-12-przeczenia.p04",
+          "ok": false,
+          "feedback_pl": "To o kawie. Pytają o mięso."
+        },
+        {
+          "item": "a1-12-przeczenia.p01",
+          "ok": false,
+          "feedback_pl": "Bilet nie ma tu nic do rzeczy. Pytają o jedzenie."
+        }
+      ]
+    },
+    {
+      "id": "a1-12-przeczenia.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "We have fish. Coffee or tea?",
+      "pl": "Mamy rybę. Kawa czy herbata?",
+      "textHash": "446538ded380b674"
+    },
+    {
+      "id": "a1-12-przeczenia.d04",
+      "who": "learner",
+      "expect": [
+        "a1-12-przeczenia.p04"
+      ],
+      "hint_pl": "Powiedz, że nigdy nie pijesz kawy.",
+      "options": [
+        {
+          "item": "a1-12-przeczenia.p02",
+          "ok": false,
+          "feedback_pl": "To zdanie służy do rzeczy, które nie są Twoje. Pytają o napój."
+        },
+        {
+          "item": "a1-12-przeczenia.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-12-przeczenia.p06",
+          "ok": false,
+          "feedback_pl": "Rozumiesz pytanie, więc możesz odpowiedzieć. Powiedz, że nie pijesz kawy."
+        }
+      ]
+    },
+    {
+      "id": "a1-12-przeczenia.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Tea, then. Anything else?",
+      "pl": "W takim razie herbata. Coś jeszcze?",
+      "textHash": "6ee91564959383fa"
+    },
+    {
+      "id": "a1-12-przeczenia.d06",
+      "who": "learner",
+      "expect": [
+        "a1-12-przeczenia.p05"
+      ],
+      "hint_pl": "Powiedz, że nic więcej nie potrzebujesz.",
+      "options": [
+        {
+          "item": "a1-12-przeczenia.p05",
+          "ok": true
+        },
+        {
+          "item": "a1-12-przeczenia.p03",
+          "ok": false,
+          "feedback_pl": "O mięsie już była mowa."
+        },
+        {
+          "item": "a1-12-przeczenia.p01",
+          "ok": false,
+          "feedback_pl": "Tu nikt nie pyta o bilet."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-12-przeczenia.p01",
+      "a1-12-przeczenia.p02",
+      "a1-12-przeczenia.p03",
+      "a1-12-przeczenia.p04",
+      "a1-12-przeczenia.p05"
+    ],
+    "rescue": "a1-12-przeczenia.p06",
+    "tip_pl": "Samo „No” bywa za ostre. Dodaj „thank you” albo „sorry”, a rozmówca odbierze to uprzejmie."
+  },
+  "external": {}
+}

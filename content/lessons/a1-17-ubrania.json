@@ -1,0 +1,384 @@
+{
+  "id": "a1-17-ubrania",
+  "level": "A1",
+  "order": 17,
+  "free": false,
+  "title_pl": "Ubrania: kolor i rozmiar",
+  "title_en": "Clothes: colour and size",
+  "situation": "Jesteś w sklepie z ubraniami. Wskażesz, co Ci się podoba, poprosisz o inny rozmiar i kolor, i powiesz, że to bierzesz.",
+  "scene": "scene.clothes-shop",
+  "grammar": "g-this-that",
+  "goals": [
+    "Umiem wskazać rzecz słowami this i that.",
+    "Umiem zapytać, czy mogę przymierzyć.",
+    "Umiem poprosić o większy rozmiar lub inny kolor.",
+    "Umiem powiedzieć, że coś biorę."
+  ],
+  "vocab": [
+    {
+      "id": "a1-17-ubrania.w01",
+      "en": "shirt",
+      "pl": "koszula",
+      "phon": "szyt",
+      "sprite": "obj.shirt",
+      "category": "sklep",
+      "textHash": "a52514252adf8606"
+    },
+    {
+      "id": "a1-17-ubrania.w02",
+      "en": "trousers",
+      "pl": "spodnie",
+      "phon": "traał-zez",
+      "sprite": "obj.trousers",
+      "category": "sklep",
+      "textHash": "1b5f82125c8e908a"
+    },
+    {
+      "id": "a1-17-ubrania.w03",
+      "en": "shoes",
+      "pl": "buty",
+      "phon": "szuz",
+      "sprite": "obj.shoes",
+      "category": "sklep",
+      "textHash": "01ea5ddd3be5477a"
+    },
+    {
+      "id": "a1-17-ubrania.w04",
+      "en": "jacket",
+      "pl": "kurtka",
+      "phon": "dże-kit",
+      "sprite": "obj.jacket",
+      "category": "sklep",
+      "textHash": "554f4d3dafc80844"
+    },
+    {
+      "id": "a1-17-ubrania.w05",
+      "en": "size",
+      "pl": "rozmiar",
+      "phon": "sajz",
+      "sprite": "obj.size-tag",
+      "category": "sklep",
+      "textHash": "ccdcbe846f3da4eb"
+    },
+    {
+      "id": "a1-17-ubrania.w06",
+      "en": "colour",
+      "pl": "kolor",
+      "phon": "ka-le",
+      "sprite": "obj.palette",
+      "category": "sklep",
+      "us_en": "color",
+      "textHash": "d6838c357444c5ad"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-17-ubrania.p01",
+      "en": "Can I try this?",
+      "pl": "Czy mogę to przymierzyć?",
+      "phon": "ken aj traj dys",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "try"
+      ],
+      "accept": [
+        "try this",
+        "I try this"
+      ],
+      "replies": [
+        {
+          "en": "Of course.",
+          "pl": "Oczywiście."
+        },
+        {
+          "en": "The fitting room is there.",
+          "pl": "Przymierzalnia jest tam."
+        },
+        {
+          "en": "What size?",
+          "pl": "Jaki rozmiar?"
+        }
+      ],
+      "textHash": "52a8ee6af14b76d5"
+    },
+    {
+      "id": "a1-17-ubrania.p02",
+      "en": "A bigger size, please.",
+      "pl": "Poproszę większy rozmiar.",
+      "phon": "e by-ge sajz, pliz",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "bigger",
+        "size"
+      ],
+      "accept": [
+        "bigger please",
+        "bigger size"
+      ],
+      "replies": [
+        {
+          "en": "Yes, one moment.",
+          "pl": "Tak, chwileczkę."
+        },
+        {
+          "en": "Sorry, this is the biggest.",
+          "pl": "Przepraszam, to największy."
+        }
+      ],
+      "textHash": "4a342f180d34d425"
+    },
+    {
+      "id": "a1-17-ubrania.p03",
+      "en": "I like that one.",
+      "pl": "Podoba mi się tamten.",
+      "phon": "aj lajk det łan",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "like",
+        "that"
+      ],
+      "accept": [
+        "like that",
+        "that one"
+      ],
+      "textHash": "07869db8f6b0f57b"
+    },
+    {
+      "id": "a1-17-ubrania.p04",
+      "en": "It is too small.",
+      "pl": "Jest za mały.",
+      "phon": "yt yz tu smol",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "small"
+      ],
+      "accept": [
+        "too small",
+        "it too small"
+      ],
+      "textHash": "2cccc331fa5be631"
+    },
+    {
+      "id": "a1-17-ubrania.p05",
+      "en": "Have you got blue?",
+      "pl": "Czy macie niebieski?",
+      "phon": "hew ju got blu",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "blue"
+      ],
+      "accept": [
+        "you got blue",
+        "have blue"
+      ],
+      "replies": [
+        {
+          "en": "Yes, here.",
+          "pl": "Tak, proszę."
+        },
+        {
+          "en": "No, only red and black.",
+          "pl": "Nie, tylko czerwony i czarny."
+        }
+      ],
+      "textHash": "3c2ff67faa566d6c"
+    },
+    {
+      "id": "a1-17-ubrania.p06",
+      "en": "I will take this one.",
+      "pl": "Biorę ten.",
+      "phon": "aj łyl tejk dys łan",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "take",
+        "this"
+      ],
+      "accept": [
+        "take this",
+        "I take this"
+      ],
+      "textHash": "65b46994858191b3"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-17-ubrania.g01",
+      "en": "This shirt is nice.",
+      "pl": "Ta koszula jest ładna.",
+      "phon": "dys szyt yz najs",
+      "textHash": "c6bea1cf98207dc9"
+    },
+    {
+      "id": "a1-17-ubrania.g02",
+      "en": "That jacket is too big.",
+      "pl": "Tamta kurtka jest za duża.",
+      "phon": "det dże-kit yz tu byg",
+      "textHash": "a2e40977fbe0cfba"
+    },
+    {
+      "id": "a1-17-ubrania.g03",
+      "en": "These shoes are small.",
+      "pl": "Te buty są małe.",
+      "phon": "diz szuz a smol",
+      "textHash": "4dffb6256bb2f894"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-17-ubrania.p01",
+      "hint": "Can I try ..."
+    },
+    {
+      "item": "a1-17-ubrania.p03",
+      "hint": "I like ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-17-ubrania.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "cbaf61961567443e"
+    },
+    {
+      "id": "a1-17-ubrania.d02",
+      "who": "learner",
+      "expect": [
+        "a1-17-ubrania.p03"
+      ],
+      "hint_pl": "Powiedz, że podoba Ci się tamten.",
+      "options": [
+        {
+          "item": "a1-17-ubrania.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-17-ubrania.p04",
+          "ok": false,
+          "feedback_pl": "Jeszcze nic nie przymierzyłeś. Najpierw powiedz, co Ci się podoba."
+        },
+        {
+          "item": "a1-17-ubrania.p06",
+          "ok": false,
+          "feedback_pl": "Za wcześnie na zakup. Najpierw wskaż, co Ci się podoba."
+        }
+      ]
+    },
+    {
+      "id": "a1-17-ubrania.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here you are.",
+      "pl": "Proszę bardzo.",
+      "textHash": "3f3d9f370444b482"
+    },
+    {
+      "id": "a1-17-ubrania.d04",
+      "who": "learner",
+      "expect": [
+        "a1-17-ubrania.p01"
+      ],
+      "hint_pl": "Zapytaj, czy możesz to przymierzyć.",
+      "options": [
+        {
+          "item": "a1-17-ubrania.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-17-ubrania.p05",
+          "ok": false,
+          "feedback_pl": "Pytanie o kolor przyda się za chwilę. Teraz przymierzasz."
+        },
+        {
+          "item": "a1-17-ubrania.p06",
+          "ok": false,
+          "feedback_pl": "Najpierw przymierz, potem decyduj."
+        }
+      ]
+    },
+    {
+      "id": "a1-17-ubrania.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "How is it?",
+      "pl": "Jak leży?",
+      "textHash": "2154e034ffceceac"
+    },
+    {
+      "id": "a1-17-ubrania.d06",
+      "who": "learner",
+      "expect": [
+        "a1-17-ubrania.p04"
+      ],
+      "hint_pl": "Powiedz, że jest za mały.",
+      "options": [
+        {
+          "item": "a1-17-ubrania.p03",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz ocena po przymierzeniu."
+        },
+        {
+          "item": "a1-17-ubrania.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-17-ubrania.p06",
+          "ok": false,
+          "feedback_pl": "Nie bierzesz, bo jest za mały. Powiedz o rozmiarze."
+        }
+      ]
+    },
+    {
+      "id": "a1-17-ubrania.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here is a bigger one.",
+      "pl": "Oto większy.",
+      "textHash": "9f0b2ae0f61c61cf"
+    },
+    {
+      "id": "a1-17-ubrania.d08",
+      "who": "learner",
+      "expect": [
+        "a1-17-ubrania.p06"
+      ],
+      "hint_pl": "Powiedz, że bierzesz ten.",
+      "options": [
+        {
+          "item": "a1-17-ubrania.p02",
+          "ok": false,
+          "feedback_pl": "Większy rozmiar już masz. Teraz decyzja."
+        },
+        {
+          "item": "a1-17-ubrania.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-17-ubrania.p04",
+          "ok": false,
+          "feedback_pl": "Teraz rozmiar jest dobry. Powiedz, że bierzesz."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-17-ubrania.p01",
+      "a1-17-ubrania.p02",
+      "a1-17-ubrania.p03",
+      "a1-17-ubrania.p05",
+      "a1-17-ubrania.p06"
+    ],
+    "rescue": "a1-17-ubrania.p04",
+    "tip_pl": "W sklepie wystarczy wskazać palcem i powiedzieć „this” albo „that”. Rozmiar pokaż na metce."
+  },
+  "external": {}
+}

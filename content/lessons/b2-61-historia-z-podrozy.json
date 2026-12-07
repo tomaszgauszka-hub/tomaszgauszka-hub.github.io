@@ -1,0 +1,388 @@
+{
+  "id": "b2-61-historia-z-podrozy",
+  "level": "B2",
+  "order": 61,
+  "free": false,
+  "title_pl": "Opowieść z podróży",
+  "title_en": "Telling a travel story",
+  "situation": "Wracasz ze zwiedzania starego miasta i opowiadasz miejscowemu, co Ci się przydarzyło. Opowiadasz, co już się stało, zanim coś innego nastąpiło.",
+  "scene": "scene.old-town",
+  "grammar": "g-past-perfect",
+  "goals": [
+    "Umiem opowiedzieć, co już się stało, zanim coś innego nastąpiło.",
+    "Umiem powiedzieć, że czegoś nigdy wcześniej nie widziałem.",
+    "Umiem zapytać, czy zamek jest jeszcze otwarty.",
+    "Umiem poprosić o zrobienie zdjęcia i o powtórzenie."
+  ],
+  "vocab": [
+    {
+      "id": "b2-61-historia-z-podrozy.w01",
+      "en": "castle",
+      "pl": "zamek",
+      "phon": "ka-sl",
+      "sprite": "place.castle",
+      "category": "miasto",
+      "textHash": "913a53d7df2fad65"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.w02",
+      "en": "church",
+      "pl": "kościół",
+      "phon": "czecz",
+      "sprite": "place.church",
+      "category": "miasto",
+      "textHash": "badb8f127e03a5f5"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.w03",
+      "en": "camera",
+      "pl": "aparat fotograficzny",
+      "phon": "ke-me-re",
+      "sprite": "obj.camera",
+      "category": "miasto",
+      "textHash": "89e8b9518d922794"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.w04",
+      "en": "photo",
+      "pl": "zdjęcie",
+      "phon": "foł-toł",
+      "sprite": "obj.photo",
+      "category": "miasto",
+      "textHash": "55c64d0fcd6f9d5f"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.w05",
+      "en": "map",
+      "pl": "mapa",
+      "phon": "mep",
+      "sprite": "obj.map",
+      "category": "miasto",
+      "textHash": "60be9861750facbf"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.w06",
+      "en": "rain",
+      "pl": "deszcz",
+      "phon": "rejn",
+      "sprite": "obj.rain",
+      "category": "miasto",
+      "textHash": "319b44c570a417ff"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-61-historia-z-podrozy.p01",
+      "en": "When we arrived, the castle had already closed.",
+      "pl": "Kiedy przyjechaliśmy, zamek był już zamknięty.",
+      "phon": "łen łi e-rajwd, de ka-sl hed ol-re-di klołzd",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "castle",
+        "closed"
+      ],
+      "accept": [
+        "the castle was closed",
+        "castle closed"
+      ],
+      "textHash": "111ce922a904d3bf"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.p02",
+      "en": "I had never seen such an old town.",
+      "pl": "Nigdy wcześniej nie widziałem tak starego miasta.",
+      "phon": "aj hed ne-we sin sacz en ołd tałn",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "never",
+        "town"
+      ],
+      "accept": [
+        "never seen old town",
+        "I never saw such an old town"
+      ],
+      "textHash": "62a6a363efd5e5c7"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.p03",
+      "en": "We had lost our map, so we asked for help.",
+      "pl": "Zgubiliśmy mapę, więc poprosiliśmy o pomoc.",
+      "phon": "łi hed lost ałe mep, soł łi askt fo help",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "lost",
+        "help"
+      ],
+      "accept": [
+        "we lost our map",
+        "lost map asked help"
+      ],
+      "textHash": "07031db50d518c6f"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.p04",
+      "en": "Could you take a photo of us, please?",
+      "pl": "Czy może Pan/Pani zrobić nam zdjęcie?",
+      "phon": "kud ju tejk e foł-toł ow as, pliz",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "take",
+        "photo"
+      ],
+      "accept": [
+        "take a photo",
+        "photo please"
+      ],
+      "replies": [
+        {
+          "en": "Of course.",
+          "pl": "Oczywiście."
+        },
+        {
+          "en": "Sure. Smile!",
+          "pl": "Jasne. Uśmiech!"
+        },
+        {
+          "en": "Which button do I press?",
+          "pl": "Który przycisk nacisnąć?"
+        }
+      ],
+      "textHash": "59bc5e6ca3bc79c2"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.p05",
+      "en": "Excuse me, is the castle still open?",
+      "pl": "Przepraszam, czy zamek jest jeszcze otwarty?",
+      "phon": "yk-skjuz mi, yz de ka-sl styl oł-pen",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "castle",
+        "open"
+      ],
+      "accept": [
+        "castle open",
+        "is castle open"
+      ],
+      "replies": [
+        {
+          "en": "Yes, until six.",
+          "pl": "Tak, do szóstej."
+        },
+        {
+          "en": "No, it closed an hour ago.",
+          "pl": "Nie, zamknęli godzinę temu."
+        },
+        {
+          "en": "It opens again tomorrow.",
+          "pl": "Jutro znów będzie otwarty."
+        }
+      ],
+      "textHash": "9f8e993113a75146"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.p06",
+      "en": "Sorry, I did not catch that.",
+      "pl": "Przepraszam, nie dosłyszałem.",
+      "phon": "so-ri, aj dyd not kecz det",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "catch"
+      ],
+      "accept": [
+        "I did not catch",
+        "did not catch that"
+      ],
+      "replies": [
+        {
+          "en": "Sorry, I will say it again.",
+          "pl": "Przepraszam, powtórzę."
+        },
+        {
+          "en": "Is that better?",
+          "pl": "Czy tak lepiej?"
+        }
+      ],
+      "textHash": "95041308f1b77a93"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-61-historia-z-podrozy.g01",
+      "en": "When we arrived, the shop had closed.",
+      "pl": "Kiedy przyjechaliśmy, sklep był już zamknięty.",
+      "phon": "łen łi e-rajwd, de szop hed klołzd",
+      "textHash": "a83525958cde1361"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.g02",
+      "en": "I had never seen a castle before.",
+      "pl": "Nigdy wcześniej nie widziałem zamku.",
+      "phon": "aj hed ne-we sin e ka-sl by-fo",
+      "textHash": "1845f19a0dfd6bf6"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.g03",
+      "en": "She had already left when I called.",
+      "pl": "Ona już wyszła, kiedy zadzwoniłem.",
+      "phon": "szi hed ol-re-di left łen aj kold",
+      "textHash": "1bed7db19a5b2b4a"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-61-historia-z-podrozy.p01",
+      "hint": "When we arrived, ..."
+    },
+    {
+      "item": "b2-61-historia-z-podrozy.p03",
+      "hint": "We had lost ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-61-historia-z-podrozy.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good afternoon. Did you visit the castle today?",
+      "pl": "Dzień dobry. Czy zwiedzał Pan/Pani dzisiaj zamek?",
+      "textHash": "c425c0e728b7d2b8"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.d02",
+      "who": "learner",
+      "expect": [
+        "b2-61-historia-z-podrozy.p01"
+      ],
+      "hint_pl": "Opowiedz, że gdy przyjechaliście, zamek był już zamknięty.",
+      "options": [
+        {
+          "item": "b2-61-historia-z-podrozy.p05",
+          "ok": false,
+          "feedback_pl": "Pytanie o godziny otwarcia przyda się innym razem. Tu opowiadasz, co się stało."
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p04",
+          "ok": false,
+          "feedback_pl": "Na zdjęcie przyjdzie czas później."
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p01",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "What a pity. And how did you find the way here?",
+      "pl": "Jaka szkoda. A jak znalazł Pan/Pani drogę tutaj?",
+      "textHash": "a0bb908d521a06e2"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.d04",
+      "who": "learner",
+      "expect": [
+        "b2-61-historia-z-podrozy.p03"
+      ],
+      "hint_pl": "Powiedz, że zgubiliście mapę i poprosiliście o pomoc.",
+      "options": [
+        {
+          "item": "b2-61-historia-z-podrozy.p02",
+          "ok": false,
+          "feedback_pl": "To zdanie mówi o wrażeniach. Pytają o drogę."
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p03",
+          "ok": true
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p01",
+          "ok": false,
+          "feedback_pl": "To już opowiedziałeś. Teraz opowiedz o drodze."
+        }
+      ]
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "I hope you liked our old town.",
+      "pl": "Mam nadzieję, że podoba się Panu/Pani nasze stare miasto.",
+      "textHash": "9cdebe640ae9df9a"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.d06",
+      "who": "learner",
+      "expect": [
+        "b2-61-historia-z-podrozy.p02"
+      ],
+      "hint_pl": "Powiedz, że nigdy nie widziałeś tak starego miasta.",
+      "options": [
+        {
+          "item": "b2-61-historia-z-podrozy.p05",
+          "ok": false,
+          "feedback_pl": "Godziny otwarcia zamku nie pasują do pytania o wrażenia."
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p04",
+          "ok": false,
+          "feedback_pl": "Na prośbę o zdjęcie przyjdzie czas za chwilę."
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p02",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Thank you. Do you want a photo here, in front of the church? I can take it.",
+      "pl": "Dziękuję. Chce Pan/Pani zdjęcie tutaj, przed kościołem? Mogę je zrobić.",
+      "textHash": "34fa2107f3b3b964"
+    },
+    {
+      "id": "b2-61-historia-z-podrozy.d08",
+      "who": "learner",
+      "expect": [
+        "b2-61-historia-z-podrozy.p04"
+      ],
+      "hint_pl": "Poproś, żeby zrobił Wam zdjęcie.",
+      "options": [
+        {
+          "item": "b2-61-historia-z-podrozy.p06",
+          "ok": false,
+          "feedback_pl": "Wszystko było zrozumiałe. Nie trzeba prosić o powtórzenie."
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p05",
+          "ok": false,
+          "feedback_pl": "Pytanie o zamek nie pasuje. Chcesz poprosić o zdjęcie."
+        },
+        {
+          "item": "b2-61-historia-z-podrozy.p04",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-61-historia-z-podrozy.p01",
+      "b2-61-historia-z-podrozy.p02",
+      "b2-61-historia-z-podrozy.p04",
+      "b2-61-historia-z-podrozy.p05"
+    ],
+    "rescue": "b2-61-historia-z-podrozy.p06",
+    "tip_pl": "Opowiadając, zacznij od „When...” albo „Then...”. Miejscowi chętnie robią zdjęcia, wystarczy uśmiechnąć się i zapytać."
+  },
+  "external": {}
+}

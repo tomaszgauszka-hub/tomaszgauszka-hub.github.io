@@ -1,0 +1,388 @@
+{
+  "id": "b2-63-odwolany-lot",
+  "level": "B2",
+  "order": 63,
+  "free": false,
+  "title_pl": "Odwołany lot i prawa pasażera",
+  "title_en": "A cancelled flight and your rights",
+  "situation": "Twój lot został odwołany. Idziesz do okienka linii lotniczych i prosisz o inny lot, zwrot pieniędzy albo nocleg.",
+  "scene": "scene.airport",
+  "grammar": "g-second-conditional",
+  "goals": [
+    "Umiem powiedzieć, że mój lot został odwołany.",
+    "Umiem grzecznie poprosić o inny lot albo zwrot pieniędzy.",
+    "Umiem powiedzieć, co wybrałbym, gdybym miał wybór.",
+    "Umiem poprosić o hotel i posiłek oraz o zapisanie informacji."
+  ],
+  "vocab": [
+    {
+      "id": "b2-63-odwolany-lot.w01",
+      "en": "flight",
+      "pl": "lot",
+      "phon": "flajt",
+      "sprite": "obj.plane",
+      "category": "lotnisko",
+      "textHash": "03b6b3e9163de296"
+    },
+    {
+      "id": "b2-63-odwolany-lot.w02",
+      "en": "refund",
+      "pl": "zwrot pieniędzy",
+      "phon": "ri-fand",
+      "sprite": "obj.cash",
+      "category": "lotnisko",
+      "textHash": "1d630127108f1fea"
+    },
+    {
+      "id": "b2-63-odwolany-lot.w03",
+      "en": "suitcase",
+      "pl": "walizka",
+      "phon": "sut-kejs",
+      "sprite": "obj.suitcase",
+      "category": "lotnisko",
+      "textHash": "9817a64167e5ea6c"
+    },
+    {
+      "id": "b2-63-odwolany-lot.w04",
+      "en": "boarding pass",
+      "pl": "karta pokładowa",
+      "phon": "bo-ding pas",
+      "sprite": "obj.boarding-pass",
+      "category": "lotnisko",
+      "textHash": "cb5cb6d2cd8500c9"
+    },
+    {
+      "id": "b2-63-odwolany-lot.w05",
+      "en": "desk",
+      "pl": "okienko obsługi",
+      "phon": "desk",
+      "sprite": "place.info-desk",
+      "category": "lotnisko",
+      "textHash": "49be417ad74080a0"
+    },
+    {
+      "id": "b2-63-odwolany-lot.w06",
+      "en": "voucher",
+      "pl": "bon",
+      "phon": "wał-cze",
+      "sprite": "obj.voucher",
+      "category": "lotnisko",
+      "textHash": "8923fedfd16a77b1"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-63-odwolany-lot.p01",
+      "en": "My flight has been cancelled.",
+      "pl": "Mój lot został odwołany.",
+      "phon": "maj flajt hez bin ken-sld",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "flight",
+        "cancelled"
+      ],
+      "accept": [
+        "flight cancelled",
+        "my flight is cancelled"
+      ],
+      "textHash": "be8114c496487c87"
+    },
+    {
+      "id": "b2-63-odwolany-lot.p02",
+      "en": "If you could offer me another flight, I would be very grateful.",
+      "pl": "Gdyby mógł Pan/mogła Pani zaproponować mi inny lot, byłbym bardzo wdzięczny.",
+      "phon": "yf ju kud o-fe mi e-na-de flajt, aj ud bi we-ri grejt-ful",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "another",
+        "flight"
+      ],
+      "accept": [
+        "another flight please",
+        "can I have another flight"
+      ],
+      "replies": [
+        {
+          "en": "I will check for you.",
+          "pl": "Sprawdzę to dla Pana/Pani."
+        },
+        {
+          "en": "The next flight is tomorrow morning.",
+          "pl": "Następny lot jest jutro rano."
+        },
+        {
+          "en": "I am sorry, it is full.",
+          "pl": "Przykro mi, jest pełny."
+        }
+      ],
+      "textHash": "aa678d711f80eae9"
+    },
+    {
+      "id": "b2-63-odwolany-lot.p03",
+      "en": "If I had a choice, I would take the earliest flight.",
+      "pl": "Gdybym miał wybór, wybrałbym najwcześniejszy lot.",
+      "phon": "yf aj hed e czojs, aj ud tejk de e-li-yst flajt",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "choice",
+        "earliest"
+      ],
+      "accept": [
+        "earliest flight",
+        "I take the earliest flight"
+      ],
+      "textHash": "bf6c6a56fdc6a019"
+    },
+    {
+      "id": "b2-63-odwolany-lot.p04",
+      "en": "I would like a refund, please.",
+      "pl": "Poproszę o zwrot pieniędzy.",
+      "phon": "aj ud lajk e ri-fand, pliz",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "refund"
+      ],
+      "accept": [
+        "refund please",
+        "I want a refund"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Please fill in this form.",
+          "pl": "Proszę wypełnić ten formularz."
+        },
+        {
+          "en": "You need to talk to the airline.",
+          "pl": "Musi się Pan/Pani zwrócić do linii lotniczej."
+        }
+      ],
+      "textHash": "c7808d6c3187d3e5"
+    },
+    {
+      "id": "b2-63-odwolany-lot.p05",
+      "en": "Could you give me a voucher for a hotel and a meal?",
+      "pl": "Czy może Pan/Pani dać mi bon na hotel i posiłek?",
+      "phon": "kud ju gyw mi e wał-cze fo e hoł-tel end e mil",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "voucher",
+        "hotel"
+      ],
+      "accept": [
+        "hotel voucher",
+        "a hotel and a meal"
+      ],
+      "textHash": "528c533d46acacce"
+    },
+    {
+      "id": "b2-63-odwolany-lot.p06",
+      "en": "Could you write that down, please?",
+      "pl": "Czy może Pan/Pani to zapisać?",
+      "phon": "kud ju rajt det dałn, pliz",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "write",
+        "down"
+      ],
+      "accept": [
+        "write it down",
+        "write down please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        }
+      ],
+      "textHash": "57c006b4ccfed416"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-63-odwolany-lot.g01",
+      "en": "If we had more time, we would wait.",
+      "pl": "Gdybyśmy mieli więcej czasu, poczekalibyśmy.",
+      "phon": "yf łi hed mo tajm, łi ud łejt",
+      "textHash": "6f0efdc9a7c2500b"
+    },
+    {
+      "id": "b2-63-odwolany-lot.g02",
+      "en": "If I were you, I would call the airline.",
+      "pl": "Na Pana/Pani miejscu zadzwoniłbym do linii lotniczej.",
+      "phon": "yf aj łe ju, aj ud kol de e-lajn",
+      "textHash": "40af3f85ed9ba5d9"
+    },
+    {
+      "id": "b2-63-odwolany-lot.g03",
+      "en": "If she had a car, she would drive to Warsaw.",
+      "pl": "Gdyby miała samochód, pojechałaby do Warszawy.",
+      "phon": "yf szi hed e ka, szi ud drajw tu ło-so",
+      "textHash": "fa6bdffb1426d3c0"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-63-odwolany-lot.p01",
+      "hint": "My flight has ..."
+    },
+    {
+      "item": "b2-63-odwolany-lot.p04",
+      "hint": "I would like ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-63-odwolany-lot.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. How can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "021de5c1f16f59f0"
+    },
+    {
+      "id": "b2-63-odwolany-lot.d02",
+      "who": "learner",
+      "expect": [
+        "b2-63-odwolany-lot.p01"
+      ],
+      "hint_pl": "Powiedz, że Twój lot został odwołany.",
+      "options": [
+        {
+          "item": "b2-63-odwolany-lot.p04",
+          "ok": false,
+          "feedback_pl": "O zwrot pieniędzy poprosisz za chwilę. Najpierw wyjaśnij problem."
+        },
+        {
+          "item": "b2-63-odwolany-lot.p01",
+          "ok": true
+        },
+        {
+          "item": "b2-63-odwolany-lot.p06",
+          "ok": false,
+          "feedback_pl": "Na prośbę o zapisanie przyjdzie czas, gdy dostaniesz informacje."
+        }
+      ]
+    },
+    {
+      "id": "b2-63-odwolany-lot.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am very sorry. The flight to Warsaw has been cancelled because of the weather. Would you like another flight or your money back?",
+      "pl": "Bardzo przepraszam. Lot do Warszawy został odwołany z powodu pogody. Czy woli Pan/Pani inny lot, czy zwrot pieniędzy?",
+      "textHash": "1c0b20bcad7c6f82"
+    },
+    {
+      "id": "b2-63-odwolany-lot.d04",
+      "who": "learner",
+      "expect": [
+        "b2-63-odwolany-lot.p02"
+      ],
+      "hint_pl": "Grzecznie poproś o inny lot.",
+      "options": [
+        {
+          "item": "b2-63-odwolany-lot.p04",
+          "ok": false,
+          "feedback_pl": "To prośba o zwrot pieniędzy. Chcesz inny lot."
+        },
+        {
+          "item": "b2-63-odwolany-lot.p05",
+          "ok": false,
+          "feedback_pl": "Nocleg przyda się później. Najpierw wybierz lot."
+        },
+        {
+          "item": "b2-63-odwolany-lot.p02",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "b2-63-odwolany-lot.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "The next flight leaves tomorrow at nine. There is nothing earlier. Which would you prefer?",
+      "pl": "Następny lot jest jutro o dziewiątej. Nie ma nic wcześniejszego. Który Pan/Pani woli?",
+      "textHash": "e838687bf9adebdc"
+    },
+    {
+      "id": "b2-63-odwolany-lot.d06",
+      "who": "learner",
+      "expect": [
+        "b2-63-odwolany-lot.p03"
+      ],
+      "hint_pl": "Powiedz, że gdybyś mógł wybrać, wziąłbyś najwcześniejszy lot.",
+      "options": [
+        {
+          "item": "b2-63-odwolany-lot.p01",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz wybierz lot."
+        },
+        {
+          "item": "b2-63-odwolany-lot.p03",
+          "ok": true
+        },
+        {
+          "item": "b2-63-odwolany-lot.p04",
+          "ok": false,
+          "feedback_pl": "Pytają o wybór lotu, nie o zwrot pieniędzy."
+        }
+      ]
+    },
+    {
+      "id": "b2-63-odwolany-lot.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Fine. I will book it. You will have to stay overnight. What else do you need?",
+      "pl": "Dobrze. Zarezerwuję go. Będzie Pan/Pani musiał/musiała zostać na noc. Czego jeszcze potrzeba?",
+      "textHash": "a8979b5e8a874f45"
+    },
+    {
+      "id": "b2-63-odwolany-lot.d08",
+      "who": "learner",
+      "expect": [
+        "b2-63-odwolany-lot.p05"
+      ],
+      "hint_pl": "Poproś o bon na hotel i posiłek.",
+      "options": [
+        {
+          "item": "b2-63-odwolany-lot.p06",
+          "ok": false,
+          "feedback_pl": "Notatka przyda się za chwilę. Najpierw poproś o hotel i posiłek."
+        },
+        {
+          "item": "b2-63-odwolany-lot.p05",
+          "ok": true
+        },
+        {
+          "item": "b2-63-odwolany-lot.p02",
+          "ok": false,
+          "feedback_pl": "Lot już wybrany. Teraz potrzebny jest nocleg."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-63-odwolany-lot.p01",
+      "b2-63-odwolany-lot.p02",
+      "b2-63-odwolany-lot.p04",
+      "b2-63-odwolany-lot.p05"
+    ],
+    "rescue": "b2-63-odwolany-lot.p06",
+    "tip_pl": "Przy odwołanym locie w Unii Europejskiej masz prawo do opieki, a często do zwrotu pieniędzy. Zrób zdjęcie tablicy odlotów i zachowaj kartę pokładową."
+  },
+  "external": {}
+}

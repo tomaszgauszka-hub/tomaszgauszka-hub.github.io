@@ -1,0 +1,352 @@
+{
+  "id": "a1-16-jeden-wiele",
+  "level": "A1",
+  "order": 16,
+  "free": false,
+  "title_pl": "Jeden i wiele: liczba mnoga",
+  "title_en": "One and many: plurals",
+  "situation": "Kupujesz bilety i drobiazgi. Po angielsku jeden bilet to ticket, a dwa to tickets. Wystarczy dodać -s.",
+  "scene": "scene.study-desk",
+  "grammar": "g-plural",
+  "goals": [
+    "Umiem poprosić o dwa bilety.",
+    "Umiem powiedzieć, ile osób dorosłych i dzieci jedzie.",
+    "Umiem powiedzieć, ile mam toreb.",
+    "Umiem poprosić o kilka rzeczy naraz."
+  ],
+  "vocab": [
+    {
+      "id": "a1-16-jeden-wiele.w01",
+      "en": "ticket",
+      "pl": "bilet",
+      "phon": "ty-kit",
+      "sprite": "obj.ticket",
+      "category": "sklep",
+      "textHash": "14069429150abcbf"
+    },
+    {
+      "id": "a1-16-jeden-wiele.w02",
+      "en": "tickets",
+      "pl": "bilety",
+      "phon": "ty-kyts",
+      "sprite": "obj.tickets",
+      "category": "sklep",
+      "textHash": "45a5c62241eec841"
+    },
+    {
+      "id": "a1-16-jeden-wiele.w03",
+      "en": "bag",
+      "pl": "torba",
+      "phon": "beg",
+      "sprite": "obj.bag",
+      "category": "sklep",
+      "textHash": "c018019b6a8b01ab"
+    },
+    {
+      "id": "a1-16-jeden-wiele.w04",
+      "en": "bags",
+      "pl": "torby",
+      "phon": "begz",
+      "sprite": "obj.bags",
+      "category": "sklep",
+      "textHash": "8ecbaf607e96e7fb"
+    },
+    {
+      "id": "a1-16-jeden-wiele.w05",
+      "en": "child",
+      "pl": "dziecko",
+      "phon": "czajld",
+      "sprite": "obj.child",
+      "category": "sklep",
+      "textHash": "ddc9e669194254ce"
+    },
+    {
+      "id": "a1-16-jeden-wiele.w06",
+      "en": "children",
+      "pl": "dzieci",
+      "phon": "czyl-dren",
+      "sprite": "obj.children",
+      "category": "sklep",
+      "textHash": "10910087de24bfca"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-16-jeden-wiele.p01",
+      "en": "Two tickets, please.",
+      "pl": "Poproszę dwa bilety.",
+      "phon": "tu ty-kits, pliz",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "two",
+        "tickets"
+      ],
+      "accept": [
+        "two ticket",
+        "tickets please"
+      ],
+      "replies": [
+        {
+          "en": "Which day?",
+          "pl": "Na który dzień?"
+        },
+        {
+          "en": "Adult or child?",
+          "pl": "Normalny czy dla dziecka?"
+        },
+        {
+          "en": "Twenty pounds, please.",
+          "pl": "Dwadzieścia funtów, proszę."
+        }
+      ],
+      "textHash": "edf9e9dd175b3d7b"
+    },
+    {
+      "id": "a1-16-jeden-wiele.p02",
+      "en": "One adult, one child.",
+      "pl": "Jeden dorosły, jedno dziecko.",
+      "phon": "łan e-dalt, łan czajld",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "adult",
+        "child"
+      ],
+      "accept": [
+        "one adult one child",
+        "adult and child"
+      ],
+      "replies": [
+        {
+          "en": "OK.",
+          "pl": "Dobrze."
+        },
+        {
+          "en": "That is twelve pounds.",
+          "pl": "To będzie dwanaście funtów."
+        }
+      ],
+      "textHash": "03e1cd690016ef05"
+    },
+    {
+      "id": "a1-16-jeden-wiele.p03",
+      "en": "I have two bags.",
+      "pl": "Mam dwie torby.",
+      "phon": "aj hew tu begz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "two",
+        "bags"
+      ],
+      "accept": [
+        "two bags",
+        "I have two bag"
+      ],
+      "textHash": "ea00b4d6b69dc05e"
+    },
+    {
+      "id": "a1-16-jeden-wiele.p04",
+      "en": "Do you have any tickets?",
+      "pl": "Czy są jeszcze bilety?",
+      "phon": "du ju hew e-ni ty-kits",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "tickets"
+      ],
+      "accept": [
+        "any tickets",
+        "have tickets"
+      ],
+      "replies": [
+        {
+          "en": "Yes, we do.",
+          "pl": "Tak, są."
+        },
+        {
+          "en": "Sorry, no tickets.",
+          "pl": "Przepraszam, nie ma biletów."
+        }
+      ],
+      "textHash": "8764fbbe94bb44d0"
+    },
+    {
+      "id": "a1-16-jeden-wiele.p05",
+      "en": "Some water, please.",
+      "pl": "Poproszę trochę wody.",
+      "phon": "sam ło-te, pliz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "water"
+      ],
+      "accept": [
+        "water please",
+        "some water"
+      ],
+      "textHash": "d9fe10bb05d1c835"
+    },
+    {
+      "id": "a1-16-jeden-wiele.p06",
+      "en": "Two postcards, please.",
+      "pl": "Poproszę dwie pocztówki.",
+      "phon": "tu połst-kadz, pliz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "two",
+        "postcards"
+      ],
+      "accept": [
+        "two postcard",
+        "postcards please"
+      ],
+      "textHash": "7e41e360e22e086f"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-16-jeden-wiele.g01",
+      "en": "One ticket, two tickets.",
+      "pl": "Jeden bilet, dwa bilety.",
+      "phon": "łan ty-kit, tu ty-kits",
+      "textHash": "b630ee8d10bfdd8e"
+    },
+    {
+      "id": "a1-16-jeden-wiele.g02",
+      "en": "I have one bag.",
+      "pl": "Mam jedną torbę.",
+      "phon": "aj hew łan beg",
+      "textHash": "ed6c235b416e7f62"
+    },
+    {
+      "id": "a1-16-jeden-wiele.g03",
+      "en": "One child, two children.",
+      "pl": "Jedno dziecko, dwoje dzieci.",
+      "phon": "łan czajld, tu czyl-dren",
+      "textHash": "35311cd494d10f1f"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-16-jeden-wiele.p01",
+      "hint": "Two ..."
+    },
+    {
+      "item": "a1-16-jeden-wiele.p03",
+      "hint": "I have two ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-16-jeden-wiele.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. How many tickets?",
+      "pl": "Dzień dobry. Ile biletów?",
+      "textHash": "66494f79dc9abcf1"
+    },
+    {
+      "id": "a1-16-jeden-wiele.d02",
+      "who": "learner",
+      "expect": [
+        "a1-16-jeden-wiele.p01"
+      ],
+      "hint_pl": "Poproś o dwa bilety.",
+      "options": [
+        {
+          "item": "a1-16-jeden-wiele.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-16-jeden-wiele.p03",
+          "ok": false,
+          "feedback_pl": "To o bagażu. Tu pytają o bilety."
+        },
+        {
+          "item": "a1-16-jeden-wiele.p05",
+          "ok": false,
+          "feedback_pl": "Woda to inny zakup. Tu kupujesz bilety."
+        }
+      ]
+    },
+    {
+      "id": "a1-16-jeden-wiele.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Adults or children?",
+      "pl": "Dorośli czy dzieci?",
+      "textHash": "a30667e19e0f87e2"
+    },
+    {
+      "id": "a1-16-jeden-wiele.d04",
+      "who": "learner",
+      "expect": [
+        "a1-16-jeden-wiele.p02"
+      ],
+      "hint_pl": "Powiedz, że jeden dorosły i jedno dziecko.",
+      "options": [
+        {
+          "item": "a1-16-jeden-wiele.p04",
+          "ok": false,
+          "feedback_pl": "To pytanie do kasjera. Tu odpowiadasz, kto jedzie."
+        },
+        {
+          "item": "a1-16-jeden-wiele.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-16-jeden-wiele.p06",
+          "ok": false,
+          "feedback_pl": "Pocztówki kupisz później. Teraz powiedz, kto jedzie."
+        }
+      ]
+    },
+    {
+      "id": "a1-16-jeden-wiele.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Anything else?",
+      "pl": "Coś jeszcze?",
+      "textHash": "554e6ec0bec97ecc"
+    },
+    {
+      "id": "a1-16-jeden-wiele.d06",
+      "who": "learner",
+      "expect": [
+        "a1-16-jeden-wiele.p06"
+      ],
+      "hint_pl": "Poproś o dwie pocztówki.",
+      "options": [
+        {
+          "item": "a1-16-jeden-wiele.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-16-jeden-wiele.p01",
+          "ok": false,
+          "feedback_pl": "Bilety już masz. Poproś o coś jeszcze."
+        },
+        {
+          "item": "a1-16-jeden-wiele.p03",
+          "ok": false,
+          "feedback_pl": "Nikt nie pyta o torby. Poproś o dodatkowy zakup."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-16-jeden-wiele.p01",
+      "a1-16-jeden-wiele.p02",
+      "a1-16-jeden-wiele.p03",
+      "a1-16-jeden-wiele.p04",
+      "a1-16-jeden-wiele.p06"
+    ],
+    "rescue": "a1-16-jeden-wiele.p05",
+    "tip_pl": "Przy liczbie dwa i więcej dodaj -s: ticket, tickets. Dzieci to wyjątek: child, children. Samo „two ticket” też zostanie zrozumiane."
+  },
+  "external": {}
+}

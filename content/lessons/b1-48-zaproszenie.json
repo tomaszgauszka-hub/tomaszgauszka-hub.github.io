@@ -1,0 +1,383 @@
+{
+  "id": "b1-48-zaproszenie",
+  "level": "B1",
+  "order": 48,
+  "free": false,
+  "title_pl": "Zaproszenie i rozmowa przy stole",
+  "title_en": "An invitation and talk at the table",
+  "situation": "Angielscy znajomi zaprosili Cię na obiad do domu. Przynosisz podarunek, dziękujesz i grzecznie rozmawiasz przy stole.",
+  "scene": "scene.dinner-table",
+  "grammar": "g-would-like",
+  "goals": [
+    "Umiem podziękować za zaproszenie i wręczyć prezent.",
+    "Umiem pochwalić jedzenie.",
+    "Umiem grzecznie poprosić o dokładkę albo odmówić.",
+    "Umiem zaprosić gospodarzy do Polski."
+  ],
+  "vocab": [
+    {
+      "id": "b1-48-zaproszenie.w01",
+      "en": "invitation",
+      "pl": "zaproszenie",
+      "phon": "yn-wy-tej-szyn",
+      "sprite": "obj.invitation",
+      "category": "restauracja",
+      "textHash": "a3013c082c75edc9"
+    },
+    {
+      "id": "b1-48-zaproszenie.w02",
+      "en": "gift",
+      "pl": "prezent",
+      "phon": "gyft",
+      "sprite": "obj.gift",
+      "category": "restauracja",
+      "textHash": "a1954b15a7459a2f"
+    },
+    {
+      "id": "b1-48-zaproszenie.w03",
+      "en": "flowers",
+      "pl": "kwiaty",
+      "phon": "flał-ez",
+      "sprite": "obj.flowers",
+      "category": "restauracja",
+      "textHash": "846d124b6785689c"
+    },
+    {
+      "id": "b1-48-zaproszenie.w04",
+      "en": "plate",
+      "pl": "talerz",
+      "phon": "plejt",
+      "sprite": "obj.plate",
+      "category": "restauracja",
+      "textHash": "3b56c3520006aaeb"
+    },
+    {
+      "id": "b1-48-zaproszenie.w05",
+      "en": "dessert",
+      "pl": "deser",
+      "phon": "dy-zet",
+      "sprite": "obj.cake",
+      "category": "restauracja",
+      "textHash": "6084392347f92be9"
+    },
+    {
+      "id": "b1-48-zaproszenie.w06",
+      "en": "tea",
+      "pl": "herbata",
+      "phon": "ti",
+      "sprite": "obj.tea",
+      "category": "restauracja",
+      "textHash": "a9f74d1ec36ebdeb"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-48-zaproszenie.p01",
+      "en": "Thank you for the invitation.",
+      "pl": "Dziękuję za zaproszenie.",
+      "phon": "senk ju fo di yn-wy-tej-szyn",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "thank",
+        "invitation"
+      ],
+      "accept": [
+        "thanks for invitation",
+        "thank you invitation"
+      ],
+      "replies": [
+        {
+          "en": "You are welcome. Come in.",
+          "pl": "Nie ma za co. Proszę wejść."
+        },
+        {
+          "en": "We are happy you came.",
+          "pl": "Cieszymy się, że Pan/Pani przyszedł/przyszła."
+        }
+      ],
+      "textHash": "babd7af9511013e1"
+    },
+    {
+      "id": "b1-48-zaproszenie.p02",
+      "en": "I would like some more, please.",
+      "pl": "Poproszę jeszcze trochę.",
+      "phon": "aj łud lajk sam mo, pliz",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "would",
+        "more"
+      ],
+      "accept": [
+        "some more please",
+        "I want some more"
+      ],
+      "textHash": "69b22a0a29728e21"
+    },
+    {
+      "id": "b1-48-zaproszenie.p03",
+      "en": "It is delicious. What is it called?",
+      "pl": "To pyszne. Jak to się nazywa?",
+      "phon": "yt yz dy-ly-szes. łot yz yt kold",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "delicious",
+        "called"
+      ],
+      "accept": [
+        "it is delicious",
+        "what is it called"
+      ],
+      "textHash": "9eef2f43dee5bf89"
+    },
+    {
+      "id": "b1-48-zaproszenie.p04",
+      "en": "No more for me, thank you. I am full.",
+      "pl": "Dziękuję, więcej nie. Jestem najedzony.",
+      "phon": "noł mo fo mi, senk ju. aj em ful",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "more",
+        "full"
+      ],
+      "accept": [
+        "no more thank you",
+        "I am full"
+      ],
+      "replies": [
+        {
+          "en": "Are you sure?",
+          "pl": "Czy na pewno?"
+        },
+        {
+          "en": "No problem. Would you like some tea?",
+          "pl": "Nie ma problemu. Czy chce Pan/Pani herbaty?"
+        }
+      ],
+      "textHash": "4dc271aff072e160"
+    },
+    {
+      "id": "b1-48-zaproszenie.p05",
+      "en": "Would you like to visit us in Poland?",
+      "pl": "Czy chcielibyście nas odwiedzić w Polsce?",
+      "phon": "łud ju lajk tu wy-zyt as yn poł-lend",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "visit",
+        "Poland"
+      ],
+      "accept": [
+        "visit us Poland",
+        "would you like visit Poland"
+      ],
+      "textHash": "0df0af4c5459560c"
+    },
+    {
+      "id": "b1-48-zaproszenie.p06",
+      "en": "This is a small gift from Poland.",
+      "pl": "To mały prezent z Polski.",
+      "phon": "dys yz e smol gyft from poł-lend",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "small",
+        "gift",
+        "Poland"
+      ],
+      "accept": [
+        "a gift from Poland",
+        "small gift"
+      ],
+      "replies": [
+        {
+          "en": "Oh, thank you! How kind of you.",
+          "pl": "Dziękuję! Jak miło."
+        },
+        {
+          "en": "That is so nice. Thank you.",
+          "pl": "To bardzo miłe. Dziękuję."
+        }
+      ],
+      "textHash": "173e3b2d83926422"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-48-zaproszenie.g01",
+      "en": "I would like some tea.",
+      "pl": "Poproszę herbatę.",
+      "phon": "aj łud lajk sam ti",
+      "textHash": "80c1d7f1b773d9d9"
+    },
+    {
+      "id": "b1-48-zaproszenie.g02",
+      "en": "Would you like more soup?",
+      "pl": "Czy chce Pan/Pani więcej zupy?",
+      "phon": "łud ju lajk mo sup",
+      "textHash": "221aaa9970d5ec02"
+    },
+    {
+      "id": "b1-48-zaproszenie.g03",
+      "en": "We would like to thank you.",
+      "pl": "Chcielibyśmy Państwu podziękować.",
+      "phon": "łi łud lajk tu senk ju",
+      "textHash": "d1cb867df552c4cb"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-48-zaproszenie.p01",
+      "hint": "Thank you for ..."
+    },
+    {
+      "item": "b1-48-zaproszenie.p04",
+      "hint": "No more for ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-48-zaproszenie.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Welcome! Please come in. We are so happy to see you.",
+      "pl": "Witamy! Proszę wejść. Bardzo się cieszymy.",
+      "textHash": "b15b0a105a41b0a3"
+    },
+    {
+      "id": "b1-48-zaproszenie.d02",
+      "who": "learner",
+      "expect": [
+        "b1-48-zaproszenie.p06"
+      ],
+      "hint_pl": "Wręcz prezent z Polski.",
+      "options": [
+        {
+          "item": "b1-48-zaproszenie.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie pasuje przy stole, a teraz wchodzisz do domu."
+        },
+        {
+          "item": "b1-48-zaproszenie.p06",
+          "ok": true
+        },
+        {
+          "item": "b1-48-zaproszenie.p03",
+          "ok": false,
+          "feedback_pl": "Nic jeszcze nie jadłeś. Teraz wręcz prezent."
+        }
+      ]
+    },
+    {
+      "id": "b1-48-zaproszenie.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Oh, how kind! Please sit down.",
+      "pl": "Jak miło! Proszę usiąść.",
+      "textHash": "94808fd06d092863"
+    },
+    {
+      "id": "b1-48-zaproszenie.d04",
+      "who": "learner",
+      "expect": [
+        "b1-48-zaproszenie.p01"
+      ],
+      "hint_pl": "Podziękuj za zaproszenie.",
+      "options": [
+        {
+          "item": "b1-48-zaproszenie.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-48-zaproszenie.p02",
+          "ok": false,
+          "feedback_pl": "Dokładka jest później. Teraz podziękuj."
+        },
+        {
+          "item": "b1-48-zaproszenie.p05",
+          "ok": false,
+          "feedback_pl": "Zaproszenie do Polski pasuje na koniec wizyty."
+        }
+      ]
+    },
+    {
+      "id": "b1-48-zaproszenie.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Our pleasure. Please, help yourself. Is it good?",
+      "pl": "To dla nas przyjemność. Proszę się częstować. Czy smakuje?",
+      "textHash": "c5a4d1673647f375"
+    },
+    {
+      "id": "b1-48-zaproszenie.d06",
+      "who": "learner",
+      "expect": [
+        "b1-48-zaproszenie.p03"
+      ],
+      "hint_pl": "Pochwal jedzenie i zapytaj, jak się nazywa.",
+      "options": [
+        {
+          "item": "b1-48-zaproszenie.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-48-zaproszenie.p04",
+          "ok": false,
+          "feedback_pl": "Jeszcze nie jesteś najedzony. Najpierw pochwal jedzenie."
+        },
+        {
+          "item": "b1-48-zaproszenie.p01",
+          "ok": false,
+          "feedback_pl": "Za zaproszenie już podziękowałeś. Teraz pochwal danie."
+        }
+      ]
+    },
+    {
+      "id": "b1-48-zaproszenie.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "It is shepherd's pie. Would you like some more?",
+      "pl": "To zapiekanka pasterska. Czy chce Pan/Pani jeszcze?",
+      "textHash": "e1d6000c4f75cdcf"
+    },
+    {
+      "id": "b1-48-zaproszenie.d08",
+      "who": "learner",
+      "expect": [
+        "b1-48-zaproszenie.p04"
+      ],
+      "hint_pl": "Grzecznie odmów, bo jesteś najedzony.",
+      "options": [
+        {
+          "item": "b1-48-zaproszenie.p02",
+          "ok": false,
+          "feedback_pl": "To prośba o dokładkę. Chcesz grzecznie odmówić."
+        },
+        {
+          "item": "b1-48-zaproszenie.p05",
+          "ok": false,
+          "feedback_pl": "Zaproszenie do Polski jest dobre, ale tu odpowiedz na pytanie o dokładkę."
+        },
+        {
+          "item": "b1-48-zaproszenie.p04",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-48-zaproszenie.p01",
+      "b1-48-zaproszenie.p02",
+      "b1-48-zaproszenie.p03",
+      "b1-48-zaproszenie.p05",
+      "b1-48-zaproszenie.p06"
+    ],
+    "rescue": "b1-48-zaproszenie.p04",
+    "tip_pl": "Na obiad do domu przynieś drobny upominek, na przykład kwiaty albo słodycze. Powiedz coś miłego o jedzeniu."
+  },
+  "external": {}
+}

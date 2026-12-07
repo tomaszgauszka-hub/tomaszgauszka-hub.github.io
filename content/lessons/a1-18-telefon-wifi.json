@@ -1,0 +1,356 @@
+{
+  "id": "a1-18-telefon-wifi",
+  "level": "A1",
+  "order": 18,
+  "free": false,
+  "title_pl": "Telefon, karta SIM, Wi-Fi",
+  "title_en": "Phone, SIM card, Wi-Fi",
+  "situation": "Chcesz mieć internet w telefonie za granicą. Kupisz kartę SIM, zapytasz o Wi-Fi i o hasło, a w razie potrzeby naładujesz telefon.",
+  "scene": "scene.phone-shop",
+  "grammar": "g-can",
+  "goals": [
+    "Umiem poprosić o kartę SIM.",
+    "Umiem zapytać, czy jest Wi-Fi i jakie jest hasło.",
+    "Umiem poprosić o pomoc z telefonem.",
+    "Umiem zapytać, czy mogę naładować telefon."
+  ],
+  "vocab": [
+    {
+      "id": "a1-18-telefon-wifi.w01",
+      "en": "phone",
+      "pl": "telefon",
+      "phon": "fołn",
+      "sprite": "obj.phone",
+      "category": "pomoc",
+      "textHash": "45569da57f4b7bf4"
+    },
+    {
+      "id": "a1-18-telefon-wifi.w02",
+      "en": "SIM card",
+      "pl": "karta SIM",
+      "phon": "sym kad",
+      "sprite": "obj.sim-card",
+      "category": "pomoc",
+      "textHash": "14403b624570b27d"
+    },
+    {
+      "id": "a1-18-telefon-wifi.w03",
+      "en": "Wi-Fi",
+      "pl": "Wi-Fi",
+      "phon": "łaj-faj",
+      "sprite": "obj.wifi",
+      "category": "pomoc",
+      "textHash": "337253f2e8d4d14a"
+    },
+    {
+      "id": "a1-18-telefon-wifi.w04",
+      "en": "password",
+      "pl": "hasło",
+      "phon": "pas-łed",
+      "sprite": "obj.password",
+      "category": "pomoc",
+      "textHash": "5e884898da280471"
+    },
+    {
+      "id": "a1-18-telefon-wifi.w05",
+      "en": "charger",
+      "pl": "ładowarka",
+      "phon": "cza-dże",
+      "sprite": "obj.charger",
+      "category": "pomoc",
+      "textHash": "38102b4b8d453fba"
+    },
+    {
+      "id": "a1-18-telefon-wifi.w06",
+      "en": "battery",
+      "pl": "bateria",
+      "phon": "be-te-ri",
+      "sprite": "obj.battery",
+      "category": "pomoc",
+      "textHash": "f3d1701e1d575e12"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-18-telefon-wifi.p01",
+      "en": "I need a SIM card.",
+      "pl": "Potrzebuję karty SIM.",
+      "phon": "aj nid e sym kad",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "sim",
+        "card"
+      ],
+      "accept": [
+        "SIM card",
+        "a SIM card"
+      ],
+      "replies": [
+        {
+          "en": "For how many days?",
+          "pl": "Na ile dni?"
+        },
+        {
+          "en": "Ten pounds, please.",
+          "pl": "Dziesięć funtów, proszę."
+        }
+      ],
+      "textHash": "fb4f86e701386088"
+    },
+    {
+      "id": "a1-18-telefon-wifi.p02",
+      "en": "Is there Wi-Fi here?",
+      "pl": "Czy jest tu Wi-Fi?",
+      "phon": "yz der łaj-faj hije",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "wi-fi"
+      ],
+      "accept": [
+        "wifi here",
+        "Wi-Fi here"
+      ],
+      "replies": [
+        {
+          "en": "Yes, there is.",
+          "pl": "Tak, jest."
+        },
+        {
+          "en": "Ask at the desk.",
+          "pl": "Proszę zapytać w recepcji."
+        }
+      ],
+      "textHash": "ce5fe6cef4625dd5"
+    },
+    {
+      "id": "a1-18-telefon-wifi.p03",
+      "en": "What is the password?",
+      "pl": "Jakie jest hasło?",
+      "phon": "łot yz de pas-łed",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "password"
+      ],
+      "accept": [
+        "the password",
+        "what password"
+      ],
+      "replies": [
+        {
+          "en": "It is on the paper.",
+          "pl": "Jest na kartce."
+        },
+        {
+          "en": "It is on the wall.",
+          "pl": "Jest na ścianie."
+        }
+      ],
+      "textHash": "1358009251fbb1e3"
+    },
+    {
+      "id": "a1-18-telefon-wifi.p04",
+      "en": "Can you help me?",
+      "pl": "Czy może mi Pan/Pani pomóc?",
+      "phon": "ken ju help mi",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "help"
+      ],
+      "accept": [
+        "help me",
+        "you help me"
+      ],
+      "textHash": "f34917cdc9849d93"
+    },
+    {
+      "id": "a1-18-telefon-wifi.p05",
+      "en": "My battery is low.",
+      "pl": "Mam słabą baterię.",
+      "phon": "maj be-te-ri yz loł",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "battery"
+      ],
+      "accept": [
+        "battery low",
+        "my battery"
+      ],
+      "textHash": "f1429dcfaf45ca0e"
+    },
+    {
+      "id": "a1-18-telefon-wifi.p06",
+      "en": "Can I charge my phone?",
+      "pl": "Czy mogę naładować telefon?",
+      "phon": "ken aj czadż maj fołn",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "charge",
+        "phone"
+      ],
+      "accept": [
+        "charge phone",
+        "I charge my phone"
+      ],
+      "replies": [
+        {
+          "en": "Yes, sure.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "The socket is over there.",
+          "pl": "Gniazdko jest tam."
+        }
+      ],
+      "textHash": "07189536ef3e1de2"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-18-telefon-wifi.g01",
+      "en": "I can call you.",
+      "pl": "Mogę do Pana/Pani zadzwonić.",
+      "phon": "aj ken kol ju",
+      "textHash": "551386c8c410e850"
+    },
+    {
+      "id": "a1-18-telefon-wifi.g02",
+      "en": "Can I use your phone?",
+      "pl": "Czy mogę użyć Pana/Pani telefonu?",
+      "phon": "ken aj juz jo fołn",
+      "textHash": "d2035ac31c4f3af4"
+    },
+    {
+      "id": "a1-18-telefon-wifi.g03",
+      "en": "I can't find it.",
+      "pl": "Nie mogę tego znaleźć.",
+      "phon": "aj kant fajnd yt",
+      "textHash": "98e458912ad726a1"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-18-telefon-wifi.p01",
+      "hint": "I need a ..."
+    },
+    {
+      "item": "a1-18-telefon-wifi.p06",
+      "hint": "Can I charge ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-18-telefon-wifi.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "cbaf61961567443e"
+    },
+    {
+      "id": "a1-18-telefon-wifi.d02",
+      "who": "learner",
+      "expect": [
+        "a1-18-telefon-wifi.p01"
+      ],
+      "hint_pl": "Powiedz, że potrzebujesz karty SIM.",
+      "options": [
+        {
+          "item": "a1-18-telefon-wifi.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-18-telefon-wifi.p06",
+          "ok": false,
+          "feedback_pl": "Ładowanie telefonu to inna sprawa. Teraz kupujesz kartę SIM."
+        },
+        {
+          "item": "a1-18-telefon-wifi.p03",
+          "ok": false,
+          "feedback_pl": "Hasło do Wi-Fi przyda się później."
+        }
+      ]
+    },
+    {
+      "id": "a1-18-telefon-wifi.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here is your SIM card. Ten pounds.",
+      "pl": "Oto Pana/Pani karta SIM. Dziesięć funtów.",
+      "textHash": "0a18205091617c18"
+    },
+    {
+      "id": "a1-18-telefon-wifi.d04",
+      "who": "learner",
+      "expect": [
+        "a1-18-telefon-wifi.p04"
+      ],
+      "hint_pl": "Poproś o pomoc z włożeniem karty.",
+      "options": [
+        {
+          "item": "a1-18-telefon-wifi.p02",
+          "ok": false,
+          "feedback_pl": "Pytanie o Wi-Fi przyda się za chwilę. Teraz potrzebujesz pomocy z kartą."
+        },
+        {
+          "item": "a1-18-telefon-wifi.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-18-telefon-wifi.p05",
+          "ok": false,
+          "feedback_pl": "Bateria nie jest teraz problemem. Poproś o pomoc."
+        }
+      ]
+    },
+    {
+      "id": "a1-18-telefon-wifi.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Done. Anything else?",
+      "pl": "Gotowe. Coś jeszcze?",
+      "textHash": "a4c2ea2c9813dd01"
+    },
+    {
+      "id": "a1-18-telefon-wifi.d06",
+      "who": "learner",
+      "expect": [
+        "a1-18-telefon-wifi.p02"
+      ],
+      "hint_pl": "Zapytaj, czy jest tu Wi-Fi.",
+      "options": [
+        {
+          "item": "a1-18-telefon-wifi.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-18-telefon-wifi.p01",
+          "ok": false,
+          "feedback_pl": "Kartę SIM już masz. Zapytaj o coś innego."
+        },
+        {
+          "item": "a1-18-telefon-wifi.p04",
+          "ok": false,
+          "feedback_pl": "Pomoc już dostałeś. Teraz zapytaj o Wi-Fi."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-18-telefon-wifi.p01",
+      "a1-18-telefon-wifi.p02",
+      "a1-18-telefon-wifi.p03",
+      "a1-18-telefon-wifi.p05",
+      "a1-18-telefon-wifi.p06"
+    ],
+    "rescue": "a1-18-telefon-wifi.p04",
+    "tip_pl": "Do zakupu karty SIM weź paszport. W wielu krajach sprzedawca poprosi o dokument."
+  },
+  "external": {}
+}

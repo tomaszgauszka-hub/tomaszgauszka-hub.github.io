@@ -1,0 +1,406 @@
+{
+  "id": "a2-23-hotel",
+  "level": "A2",
+  "order": 23,
+  "free": true,
+  "title_pl": "Zameldowanie w hotelu",
+  "title_en": "Checking in at the hotel",
+  "situation": "Docierasz do hotelu po podróży. Przy recepcji podajesz nazwisko i paszport.",
+  "scene": "scene.hotel-lobby",
+  "grammar": "g-past-simple",
+  "goals": [
+    "Umiem powiedzieć, że zarezerwowałem pokój.",
+    "Umiem podać nazwisko z rezerwacji i paszport.",
+    "Umiem zapytać o godzinę śniadania.",
+    "Umiem zapytać, gdzie jest winda."
+  ],
+  "vocab": [
+    {
+      "id": "a2-23-hotel.w01",
+      "en": "reservation",
+      "pl": "rezerwacja",
+      "phon": "re-ze-wej-szn",
+      "sprite": "obj.reservation",
+      "category": "hotel",
+      "textHash": "9efa077f044e7a77"
+    },
+    {
+      "id": "a2-23-hotel.w02",
+      "en": "key",
+      "pl": "klucz",
+      "phon": "ki",
+      "sprite": "obj.key",
+      "category": "hotel",
+      "textHash": "2c70e12b7a0646f9"
+    },
+    {
+      "id": "a2-23-hotel.w03",
+      "en": "room",
+      "pl": "pokój",
+      "phon": "rum",
+      "sprite": "place.hotel-room",
+      "category": "hotel",
+      "textHash": "1f1c5b2fad778434"
+    },
+    {
+      "id": "a2-23-hotel.w04",
+      "en": "breakfast",
+      "pl": "śniadanie",
+      "phon": "brek-fest",
+      "sprite": "obj.breakfast",
+      "category": "hotel",
+      "textHash": "7c58ea253628feed"
+    },
+    {
+      "id": "a2-23-hotel.w05",
+      "en": "passport",
+      "pl": "paszport",
+      "phon": "pas-pot",
+      "sprite": "obj.passport",
+      "category": "hotel",
+      "textHash": "cbc471ca60092bbe"
+    },
+    {
+      "id": "a2-23-hotel.w06",
+      "en": "lift",
+      "pl": "winda",
+      "phon": "lyft",
+      "sprite": "obj.lift",
+      "category": "hotel",
+      "us_en": "elevator",
+      "textHash": "5364b92e50b1944f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-23-hotel.p01",
+      "en": "I booked a room for two nights.",
+      "pl": "Zarezerwowałem pokój na dwie noce.",
+      "phon": "aj bukt e rum fo tu najts",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "booked",
+        "room"
+      ],
+      "accept": [
+        "book room",
+        "I book a room",
+        "room two nights"
+      ],
+      "replies": [
+        {
+          "en": "What is your name?",
+          "pl": "Jak się Pan/Pani nazywa?"
+        },
+        {
+          "en": "Yes, one moment.",
+          "pl": "Tak, chwileczkę."
+        },
+        {
+          "en": "Welcome to our hotel.",
+          "pl": "Witamy w naszym hotelu."
+        }
+      ],
+      "textHash": "a47f9afdb51e3802"
+    },
+    {
+      "id": "a2-23-hotel.p02",
+      "en": "It is under the name Nowak.",
+      "pl": "Rezerwacja jest na nazwisko Nowak.",
+      "phon": "yt yz an-de de nejm no-wak",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "name",
+        "Nowak"
+      ],
+      "accept": [
+        "name Nowak",
+        "Nowak"
+      ],
+      "textHash": "39fae7405ad29e93"
+    },
+    {
+      "id": "a2-23-hotel.p03",
+      "en": "Here is my passport.",
+      "pl": "Oto mój paszport.",
+      "phon": "hijer yz maj pas-pot",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "passport"
+      ],
+      "accept": [
+        "my passport",
+        "here my passport"
+      ],
+      "textHash": "f1eb28a1f8a8851f"
+    },
+    {
+      "id": "a2-23-hotel.p04",
+      "en": "Where is the lift?",
+      "pl": "Gdzie jest winda?",
+      "phon": "łer yz de lyft",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "where",
+        "lift"
+      ],
+      "accept": [
+        "where lift",
+        "lift please"
+      ],
+      "textHash": "bcd17164dd31a639"
+    },
+    {
+      "id": "a2-23-hotel.p05",
+      "en": "What time is breakfast?",
+      "pl": "O której jest śniadanie?",
+      "phon": "łot tajm yz brek-fest",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "time",
+        "breakfast"
+      ],
+      "accept": [
+        "breakfast time",
+        "what time breakfast"
+      ],
+      "replies": [
+        {
+          "en": "From seven to ten.",
+          "pl": "Od siódmej do dziesiątej."
+        },
+        {
+          "en": "Breakfast is at seven.",
+          "pl": "Śniadanie jest o siódmej."
+        },
+        {
+          "en": "It is in the restaurant.",
+          "pl": "Jest w restauracji."
+        }
+      ],
+      "textHash": "75e5baf2645ab18d"
+    },
+    {
+      "id": "a2-23-hotel.p06",
+      "en": "Could you write it down, please?",
+      "pl": "Czy może Pan/Pani to zapisać?",
+      "phon": "kud ju rajt yt dałn, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "write",
+        "down"
+      ],
+      "accept": [
+        "write it down",
+        "write down please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "One moment, please.",
+          "pl": "Chwileczkę, proszę."
+        }
+      ],
+      "textHash": "ae69e7218b3ad4b8"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-23-hotel.g01",
+      "en": "I booked a room.",
+      "pl": "Zarezerwowałem pokój.",
+      "phon": "aj bukt e rum",
+      "textHash": "3db052ded2af52d8"
+    },
+    {
+      "id": "a2-23-hotel.g02",
+      "en": "We arrived yesterday.",
+      "pl": "Przyjechaliśmy wczoraj.",
+      "phon": "łi e-rajwd jes-te-dej",
+      "textHash": "d315d71f812522bf"
+    },
+    {
+      "id": "a2-23-hotel.g03",
+      "en": "She stayed two nights.",
+      "pl": "Ona została dwie noce.",
+      "phon": "szi stejd tu najts",
+      "textHash": "0d6364adbb587ed1"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-23-hotel.p01",
+      "hint": "I booked a ..."
+    },
+    {
+      "item": "a2-23-hotel.p04",
+      "hint": "Where is the ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-23-hotel.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good evening. Can I help you?",
+      "pl": "Dobry wieczór. Czy mogę pomóc?",
+      "textHash": "3077cf5c57f11753"
+    },
+    {
+      "id": "a2-23-hotel.d02",
+      "who": "learner",
+      "expect": [
+        "a2-23-hotel.p01"
+      ],
+      "hint_pl": "Powiedz, że zarezerwowałeś pokój na dwie noce.",
+      "options": [
+        {
+          "item": "a2-23-hotel.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-23-hotel.p04",
+          "ok": false,
+          "feedback_pl": "Winda przyda się później. Najpierw powiedz o rezerwacji."
+        },
+        {
+          "item": "a2-05-lotnisko.p02",
+          "ok": false,
+          "feedback_pl": "To zdanie o walizce jest z lotniska."
+        }
+      ]
+    },
+    {
+      "id": "a2-23-hotel.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "What is the name, please?",
+      "pl": "Jakie jest nazwisko, proszę?",
+      "textHash": "e8f9b744f2aa3eb4"
+    },
+    {
+      "id": "a2-23-hotel.d04",
+      "who": "learner",
+      "expect": [
+        "a2-23-hotel.p02"
+      ],
+      "hint_pl": "Podaj nazwisko, na które jest rezerwacja.",
+      "options": [
+        {
+          "item": "a2-23-hotel.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-23-hotel.p05",
+          "ok": false,
+          "feedback_pl": "Śniadanie jest ważne, ale teraz recepcjonista pyta o nazwisko."
+        },
+        {
+          "item": "a2-23-hotel.p03",
+          "ok": false,
+          "feedback_pl": "Paszport jeszcze nie. Najpierw nazwisko."
+        }
+      ]
+    },
+    {
+      "id": "a2-23-hotel.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Thank you. Your passport, please.",
+      "pl": "Dziękuję. Paszport, proszę.",
+      "textHash": "de2e755866b458e6"
+    },
+    {
+      "id": "a2-23-hotel.d06",
+      "who": "learner",
+      "expect": [
+        "a2-23-hotel.p03"
+      ],
+      "hint_pl": "Podaj paszport.",
+      "options": [
+        {
+          "item": "a2-23-hotel.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-23-hotel.p01",
+          "ok": false,
+          "feedback_pl": "Rezerwację już podałeś. Teraz poproszono o paszport."
+        },
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "Rachunek jest w restauracji."
+        }
+      ]
+    },
+    {
+      "id": "a2-23-hotel.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Room twelve, on the third floor.",
+      "pl": "Pokój dwanaście, na trzecim piętrze.",
+      "textHash": "71532e2b2eb93908"
+    },
+    {
+      "id": "a2-23-hotel.d08",
+      "who": "learner",
+      "expect": [
+        "a2-23-hotel.p04"
+      ],
+      "hint_pl": "Zapytaj, gdzie jest winda.",
+      "options": [
+        {
+          "item": "a2-23-hotel.p05",
+          "ok": false,
+          "feedback_pl": "O śniadanie zapytasz za chwilę. Teraz szukasz windy."
+        },
+        {
+          "item": "a2-23-hotel.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-23-hotel.p06",
+          "ok": false,
+          "feedback_pl": "Zapisanie przyda się, gdy czegoś nie zapamiętasz. Tu pytasz o windę."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-23-hotel.p01",
+      "a2-23-hotel.p02",
+      "a2-23-hotel.p03",
+      "a2-23-hotel.p04",
+      "a2-23-hotel.p05"
+    ],
+    "rescue": "a2-23-hotel.p06",
+    "tip_pl": "Miej pod ręką paszport i potwierdzenie rezerwacji w telefonie. Nazwisko w razie potrzeby przeliterujesz."
+  },
+  "external": {
+    "a2-05-lotnisko.p02": {
+      "id": "a2-05-lotnisko.p02",
+      "en": "I have one suitcase.",
+      "pl": "Mam jedną walizkę.",
+      "phon": "aj hew łan sut-kejs",
+      "textHash": "6d0590e9f36d7f8e"
+    },
+    "a2-09-restauracja.p05": {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "textHash": "31b7ae75f7c30a86"
+    }
+  }
+}

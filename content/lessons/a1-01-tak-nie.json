@@ -1,0 +1,336 @@
+{
+  "id": "a1-01-tak-nie",
+  "level": "A1",
+  "order": 1,
+  "free": true,
+  "title_pl": "Tak, nie, proszę, dziękuję",
+  "title_en": "Yes, no, please, thank you",
+  "situation": "Siedzisz w kawiarni na ulicy. Kelner pyta, co podać. Wystarczy kilka krótkich słów.",
+  "scene": "scene.street-cafe",
+  "grammar": "g-short-answers",
+  "goals": [
+    "Umiem powiedzieć „tak” i „nie” grzecznie.",
+    "Umiem poprosić o wodę albo kawę.",
+    "Umiem podziękować.",
+    "Umiem odpowiedzieć krótko na pytanie „Do you...?”."
+  ],
+  "vocab": [
+    {
+      "id": "a1-01-tak-nie.w01",
+      "en": "yes",
+      "pl": "tak",
+      "phon": "jes",
+      "sprite": "obj.yes",
+      "category": "podstawy",
+      "textHash": "8a798890fe938171"
+    },
+    {
+      "id": "a1-01-tak-nie.w02",
+      "en": "no",
+      "pl": "nie",
+      "phon": "noł",
+      "sprite": "obj.no",
+      "category": "podstawy",
+      "textHash": "9390298f3fb0c5b1"
+    },
+    {
+      "id": "a1-01-tak-nie.w03",
+      "en": "please",
+      "pl": "proszę",
+      "phon": "pliz",
+      "sprite": "obj.please",
+      "category": "podstawy",
+      "textHash": "56ccc4dcfc96534b"
+    },
+    {
+      "id": "a1-01-tak-nie.w04",
+      "en": "thank you",
+      "pl": "dziękuję",
+      "phon": "senk ju",
+      "sprite": "obj.thank-you",
+      "category": "podstawy",
+      "textHash": "844347e54f00c4b9"
+    },
+    {
+      "id": "a1-01-tak-nie.w05",
+      "en": "water",
+      "pl": "woda",
+      "phon": "ło-te",
+      "sprite": "obj.water",
+      "category": "podstawy",
+      "textHash": "0f4168490e38b844"
+    },
+    {
+      "id": "a1-01-tak-nie.w06",
+      "en": "coffee",
+      "pl": "kawa",
+      "phon": "ko-fi",
+      "sprite": "obj.coffee",
+      "category": "podstawy",
+      "textHash": "37290d74ac4d186e"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-01-tak-nie.p01",
+      "en": "Yes, please.",
+      "pl": "Tak, poproszę.",
+      "phon": "jes, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "yes",
+        "please"
+      ],
+      "accept": [
+        "yes please"
+      ],
+      "textHash": "2fa98e4d3bdb2c5d"
+    },
+    {
+      "id": "a1-01-tak-nie.p02",
+      "en": "No, thank you.",
+      "pl": "Nie, dziękuję.",
+      "phon": "noł, senk ju",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "no",
+        "thank"
+      ],
+      "accept": [
+        "no thanks",
+        "no thank you"
+      ],
+      "replies": [
+        {
+          "en": "OK, no problem.",
+          "pl": "Dobrze, nie ma problemu."
+        },
+        {
+          "en": "Have a nice day.",
+          "pl": "Miłego dnia."
+        }
+      ],
+      "textHash": "428c7f109e54dac6"
+    },
+    {
+      "id": "a1-01-tak-nie.p03",
+      "en": "Water, please.",
+      "pl": "Wodę, proszę.",
+      "phon": "ło-te, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "water"
+      ],
+      "accept": [
+        "water please",
+        "a water please"
+      ],
+      "replies": [
+        {
+          "en": "Still or sparkling?",
+          "pl": "Niegazowana czy gazowana?"
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        }
+      ],
+      "textHash": "f5f1b86cf34f7e09"
+    },
+    {
+      "id": "a1-01-tak-nie.p04",
+      "en": "Coffee, please.",
+      "pl": "Kawę, proszę.",
+      "phon": "ko-fi, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "coffee"
+      ],
+      "accept": [
+        "coffee please",
+        "a coffee please"
+      ],
+      "textHash": "8d8b78a38614c451"
+    },
+    {
+      "id": "a1-01-tak-nie.p05",
+      "en": "Yes, I do.",
+      "pl": "Tak, chcę.",
+      "phon": "jes, aj du",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "yes",
+        "do"
+      ],
+      "accept": [
+        "yes I do",
+        "yes do"
+      ],
+      "textHash": "27282b999a04ddc6"
+    },
+    {
+      "id": "a1-01-tak-nie.p06",
+      "en": "No, I don't.",
+      "pl": "Nie, nie chcę.",
+      "phon": "noł, aj dołnt",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "no"
+      ],
+      "accept": [
+        "no I don't",
+        "no I do not",
+        "no don't"
+      ],
+      "textHash": "675d13c2dc0bf946"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-01-tak-nie.g01",
+      "en": "Do you want tea?",
+      "pl": "Czy chce Pan/Pani herbatę?",
+      "phon": "du ju łont ti",
+      "textHash": "373054fc2a78af77"
+    },
+    {
+      "id": "a1-01-tak-nie.g02",
+      "en": "Yes, I do, please.",
+      "pl": "Tak, chcę, poproszę.",
+      "phon": "jes, aj du, pliz",
+      "textHash": "e4a6c07e9e4994cb"
+    },
+    {
+      "id": "a1-01-tak-nie.g03",
+      "en": "No, I don't, thank you.",
+      "pl": "Nie, nie chcę, dziękuję.",
+      "phon": "noł, aj dołnt, senk ju",
+      "textHash": "67ec2c02ae577b6c"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-01-tak-nie.p03",
+      "hint": "Water ..."
+    },
+    {
+      "item": "a1-01-tak-nie.p05",
+      "hint": "Yes, I ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-01-tak-nie.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Coffee or tea?",
+      "pl": "Dzień dobry. Kawa czy herbata?",
+      "textHash": "2cebd719aa64ac7e"
+    },
+    {
+      "id": "a1-01-tak-nie.d02",
+      "who": "learner",
+      "expect": [
+        "a1-01-tak-nie.p04"
+      ],
+      "hint_pl": "Wybierz kawę.",
+      "options": [
+        {
+          "item": "a1-01-tak-nie.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-01-tak-nie.p01",
+          "ok": false,
+          "feedback_pl": "„Yes” nie wybiera. Kelner pyta „kawa czy herbata”, więc trzeba nazwać napój."
+        },
+        {
+          "item": "a1-01-tak-nie.p02",
+          "ok": false,
+          "feedback_pl": "„Nie, dziękuję” znaczy, że niczego nie chcesz. Ty chcesz kawę."
+        }
+      ]
+    },
+    {
+      "id": "a1-01-tak-nie.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Do you want water?",
+      "pl": "Czy chce Pan/Pani wodę?",
+      "textHash": "15b5bb2b920f9ca9"
+    },
+    {
+      "id": "a1-01-tak-nie.d04",
+      "who": "learner",
+      "expect": [
+        "a1-01-tak-nie.p05"
+      ],
+      "hint_pl": "Odpowiedz krótko „tak”.",
+      "options": [
+        {
+          "item": "a1-01-tak-nie.p06",
+          "ok": false,
+          "feedback_pl": "To „nie”. Ty chcesz wodę, więc odpowiedz „tak”."
+        },
+        {
+          "item": "a1-01-tak-nie.p05",
+          "ok": true
+        },
+        {
+          "item": "a1-01-tak-nie.p03",
+          "ok": false,
+          "feedback_pl": "Dobre zdanie, ale kelner zadał pytanie „tak albo nie”. Wystarczy „Yes, I do.”."
+        }
+      ]
+    },
+    {
+      "id": "a1-01-tak-nie.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Do you want milk?",
+      "pl": "Czy chce Pan/Pani mleko?",
+      "textHash": "4e3caf99d181d65d"
+    },
+    {
+      "id": "a1-01-tak-nie.d06",
+      "who": "learner",
+      "expect": [
+        "a1-01-tak-nie.p06"
+      ],
+      "hint_pl": "Odpowiedz krótko „nie”.",
+      "options": [
+        {
+          "item": "a1-01-tak-nie.p05",
+          "ok": false,
+          "feedback_pl": "To „tak”. Tu nie chcesz mleka."
+        },
+        {
+          "item": "a1-01-tak-nie.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-01-tak-nie.p04",
+          "ok": false,
+          "feedback_pl": "Kawę już masz. Kelner pyta o mleko."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-01-tak-nie.p01",
+      "a1-01-tak-nie.p03",
+      "a1-01-tak-nie.p04",
+      "a1-01-tak-nie.p05"
+    ],
+    "rescue": "a1-01-tak-nie.p02",
+    "tip_pl": "Zawsze dodawaj „please” i „thank you”. Te dwa słowa otwierają większość drzwi."
+  },
+  "external": {}
+}

@@ -1,0 +1,346 @@
+{
+  "id": "a1-11-pytanie-o-droge",
+  "level": "A1",
+  "order": 11,
+  "free": false,
+  "title_pl": "Pytanie o drogę",
+  "title_en": "Asking the way",
+  "situation": "Jesteś w obcym mieście i szukasz dworca. Zapytasz przechodnia o drogę i zrozumiesz, czy iść w lewo, w prawo czy prosto.",
+  "scene": "scene.street",
+  "grammar": "g-there-is",
+  "goals": [
+    "Umiem zapytać, gdzie jest dworzec.",
+    "Umiem zapytać, czy to daleko.",
+    "Umiem zapytać, czy jest tu toaleta.",
+    "Umiem poprosić, żeby ktoś pokazał mi drogę."
+  ],
+  "vocab": [
+    {
+      "id": "a1-11-pytanie-o-droge.w01",
+      "en": "map",
+      "pl": "mapa",
+      "phon": "mep",
+      "sprite": "obj.map",
+      "category": "miasto",
+      "textHash": "60be9861750facbf"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.w02",
+      "en": "street",
+      "pl": "ulica",
+      "phon": "strit",
+      "sprite": "place.street",
+      "category": "miasto",
+      "textHash": "6008c26f4452392a"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.w03",
+      "en": "left",
+      "pl": "w lewo",
+      "phon": "left",
+      "sprite": "obj.arrow-left",
+      "category": "miasto",
+      "textHash": "360f84035942243c"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.w04",
+      "en": "right",
+      "pl": "w prawo",
+      "phon": "rajt",
+      "sprite": "obj.arrow-right",
+      "category": "miasto",
+      "textHash": "27042f4e6eca7d0b"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.w05",
+      "en": "straight on",
+      "pl": "prosto",
+      "phon": "strejt on",
+      "sprite": "obj.arrow-straight",
+      "category": "miasto",
+      "textHash": "c0db204a82900f99"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.w06",
+      "en": "station",
+      "pl": "dworzec",
+      "phon": "stej-szyn",
+      "sprite": "place.station",
+      "category": "miasto",
+      "textHash": "9b4ef3e5b7b4d175"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-11-pytanie-o-droge.p01",
+      "en": "Where is the station?",
+      "pl": "Gdzie jest dworzec?",
+      "phon": "łer yz de stej-szyn",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "station"
+      ],
+      "accept": [
+        "where station",
+        "the station"
+      ],
+      "replies": [
+        {
+          "en": "Go straight on.",
+          "pl": "Proszę iść prosto."
+        },
+        {
+          "en": "Turn left at the corner.",
+          "pl": "Na rogu proszę skręcić w lewo."
+        },
+        {
+          "en": "It is over there.",
+          "pl": "To tam."
+        }
+      ],
+      "textHash": "143c343f0c548b3f"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.p02",
+      "en": "Is it far?",
+      "pl": "Czy to daleko?",
+      "phon": "yz yt fa",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "far"
+      ],
+      "accept": [
+        "it far",
+        "is far"
+      ],
+      "replies": [
+        {
+          "en": "No, it is near.",
+          "pl": "Nie, to blisko."
+        },
+        {
+          "en": "Five minutes on foot.",
+          "pl": "Pięć minut pieszo."
+        }
+      ],
+      "textHash": "96ff2ce28b07997f"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.p03",
+      "en": "Is there a toilet here?",
+      "pl": "Czy jest tu toaleta?",
+      "phon": "yz der e toj-let hije",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "toilet"
+      ],
+      "accept": [
+        "toilet here",
+        "a toilet"
+      ],
+      "replies": [
+        {
+          "en": "Yes, over there.",
+          "pl": "Tak, tam."
+        },
+        {
+          "en": "No, sorry.",
+          "pl": "Nie, przepraszam."
+        }
+      ],
+      "textHash": "4012147ca7ba0995"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.p04",
+      "en": "Left or right?",
+      "pl": "W lewo czy w prawo?",
+      "phon": "left o rajt",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "left",
+        "right"
+      ],
+      "accept": [
+        "left right"
+      ],
+      "textHash": "c5788eb66878338d"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.p05",
+      "en": "Show me, please.",
+      "pl": "Proszę mi pokazać.",
+      "phon": "szoł mi, pliz",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "show"
+      ],
+      "accept": [
+        "show me"
+      ],
+      "textHash": "421daa108859248e"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.p06",
+      "en": "Thank you, I understand.",
+      "pl": "Dziękuję, rozumiem.",
+      "phon": "senk ju, aj an-de-stend",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "understand"
+      ],
+      "accept": [
+        "I understand",
+        "thank you understand"
+      ],
+      "textHash": "6fe36a723a3936f4"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-11-pytanie-o-droge.g01",
+      "en": "There is a bank.",
+      "pl": "Jest bank.",
+      "phon": "der yz e benk",
+      "textHash": "d821e85d87fc8689"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.g02",
+      "en": "There are two shops.",
+      "pl": "Są dwa sklepy.",
+      "phon": "der a tu szops",
+      "textHash": "480336167245226c"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.g03",
+      "en": "Is there a toilet here?",
+      "pl": "Czy jest tu toaleta?",
+      "phon": "yz der e toj-let hije",
+      "textHash": "4012147ca7ba0995"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-11-pytanie-o-droge.p01",
+      "hint": "Where is ..."
+    },
+    {
+      "item": "a1-11-pytanie-o-droge.p03",
+      "hint": "Is there ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-11-pytanie-o-droge.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "cbaf61961567443e"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.d02",
+      "who": "learner",
+      "expect": [
+        "a1-11-pytanie-o-droge.p01"
+      ],
+      "hint_pl": "Zapytaj, gdzie jest dworzec.",
+      "options": [
+        {
+          "item": "a1-11-pytanie-o-droge.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-11-pytanie-o-droge.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie o toaletę. Tu szukasz dworca."
+        },
+        {
+          "item": "a1-11-pytanie-o-droge.p06",
+          "ok": false,
+          "feedback_pl": "Na podziękowanie jeszcze za wcześnie."
+        }
+      ]
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Straight on, then left.",
+      "pl": "Prosto, a potem w lewo.",
+      "textHash": "fd303ca2d3877d67"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.d04",
+      "who": "learner",
+      "expect": [
+        "a1-11-pytanie-o-droge.p02"
+      ],
+      "hint_pl": "Zapytaj, czy to daleko.",
+      "options": [
+        {
+          "item": "a1-11-pytanie-o-droge.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-11-pytanie-o-droge.p04",
+          "ok": false,
+          "feedback_pl": "To pytanie padło już w odpowiedzi. Teraz zapytaj o odległość."
+        },
+        {
+          "item": "a1-11-pytanie-o-droge.p05",
+          "ok": false,
+          "feedback_pl": "Prosić o pokazanie drogi można, ale tu pasuje pytanie o odległość."
+        }
+      ]
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "No. Five minutes.",
+      "pl": "Nie. Pięć minut.",
+      "textHash": "cb08c9571cef626f"
+    },
+    {
+      "id": "a1-11-pytanie-o-droge.d06",
+      "who": "learner",
+      "expect": [
+        "a1-11-pytanie-o-droge.p06"
+      ],
+      "hint_pl": "Podziękuj i powiedz, że rozumiesz.",
+      "options": [
+        {
+          "item": "a1-11-pytanie-o-droge.p01",
+          "ok": false,
+          "feedback_pl": "O dworzec już zapytałeś. Teraz czas podziękować."
+        },
+        {
+          "item": "a1-11-pytanie-o-droge.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-11-pytanie-o-droge.p03",
+          "ok": false,
+          "feedback_pl": "Toaleta to inna sprawa. Teraz dziękujemy za wskazówki."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-11-pytanie-o-droge.p01",
+      "a1-11-pytanie-o-droge.p02",
+      "a1-11-pytanie-o-droge.p03",
+      "a1-11-pytanie-o-droge.p04"
+    ],
+    "rescue": "a1-11-pytanie-o-droge.p05",
+    "tip_pl": "Poproś, żeby ktoś pokazał drogę na telefonie albo na mapie. To najszybszy sposób."
+  },
+  "external": {}
+}

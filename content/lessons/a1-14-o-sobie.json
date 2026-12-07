@@ -1,0 +1,345 @@
+{
+  "id": "a1-14-o-sobie",
+  "level": "A1",
+  "order": 14,
+  "free": false,
+  "title_pl": "O sobie i rodzinie",
+  "title_en": "About me and my family",
+  "situation": "Poznajesz kogoś w podróży. Powiesz, jak masz na imię, skąd jesteś i kogo masz w rodzinie.",
+  "scene": "scene.living-room",
+  "grammar": "g-possessives",
+  "goals": [
+    "Umiem powiedzieć, jak mam na imię.",
+    "Umiem powiedzieć, że jestem z Polski.",
+    "Umiem przedstawić żonę lub męża.",
+    "Umiem powiedzieć, ile mam dzieci."
+  ],
+  "vocab": [
+    {
+      "id": "a1-14-o-sobie.w01",
+      "en": "family",
+      "pl": "rodzina",
+      "phon": "fe-mi-li",
+      "sprite": "obj.family",
+      "category": "podstawy",
+      "textHash": "d34a569ab7aaa54d"
+    },
+    {
+      "id": "a1-14-o-sobie.w02",
+      "en": "wife",
+      "pl": "żona",
+      "phon": "łajf",
+      "sprite": "obj.wife",
+      "category": "podstawy",
+      "textHash": "9d52a3c8e4d6e27d"
+    },
+    {
+      "id": "a1-14-o-sobie.w03",
+      "en": "husband",
+      "pl": "mąż",
+      "phon": "haz-bend",
+      "sprite": "obj.husband",
+      "category": "podstawy",
+      "textHash": "9fee8f88b93ae8b3"
+    },
+    {
+      "id": "a1-14-o-sobie.w04",
+      "en": "son",
+      "pl": "syn",
+      "phon": "san",
+      "sprite": "obj.son",
+      "category": "podstawy",
+      "textHash": "98aa667548255288"
+    },
+    {
+      "id": "a1-14-o-sobie.w05",
+      "en": "daughter",
+      "pl": "córka",
+      "phon": "do-te",
+      "sprite": "obj.daughter",
+      "category": "podstawy",
+      "textHash": "4ed28f82ca96c334"
+    },
+    {
+      "id": "a1-14-o-sobie.w06",
+      "en": "grandchild",
+      "pl": "wnuk, wnuczka",
+      "phon": "gren-czajld",
+      "sprite": "obj.grandchild",
+      "category": "podstawy",
+      "textHash": "713b4f18f0e1371c"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-14-o-sobie.p01",
+      "en": "My name is Anna.",
+      "pl": "Mam na imię Anna.",
+      "phon": "maj nejm yz e-na",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "name"
+      ],
+      "accept": [
+        "my name Anna",
+        "I am Anna"
+      ],
+      "textHash": "f2bcee7fee63129d"
+    },
+    {
+      "id": "a1-14-o-sobie.p02",
+      "en": "I am from Poland.",
+      "pl": "Jestem z Polski.",
+      "phon": "aj em from poł-lend",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "poland"
+      ],
+      "accept": [
+        "from Poland",
+        "I from Poland"
+      ],
+      "replies": [
+        {
+          "en": "Nice! Poland is lovely.",
+          "pl": "Miło! Polska jest piękna."
+        },
+        {
+          "en": "Welcome!",
+          "pl": "Witamy!"
+        }
+      ],
+      "textHash": "61808bf85734b80a"
+    },
+    {
+      "id": "a1-14-o-sobie.p03",
+      "en": "This is my wife.",
+      "pl": "To jest moja żona.",
+      "phon": "dys yz maj łajf",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "wife"
+      ],
+      "accept": [
+        "my wife",
+        "this my wife"
+      ],
+      "replies": [
+        {
+          "en": "Nice to meet you.",
+          "pl": "Miło mi Panią poznać."
+        },
+        {
+          "en": "Hello!",
+          "pl": "Dzień dobry!"
+        }
+      ],
+      "textHash": "abeb5273114dc7e0"
+    },
+    {
+      "id": "a1-14-o-sobie.p04",
+      "en": "I have two sons.",
+      "pl": "Mam dwóch synów.",
+      "phon": "aj hew tu sanz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "two",
+        "sons"
+      ],
+      "accept": [
+        "two sons",
+        "I have sons"
+      ],
+      "textHash": "497b5e0f67fceaa5"
+    },
+    {
+      "id": "a1-14-o-sobie.p05",
+      "en": "Our daughter is thirty.",
+      "pl": "Nasza córka ma trzydzieści lat.",
+      "phon": "ałe do-te yz se-ti",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "daughter",
+        "thirty"
+      ],
+      "accept": [
+        "daughter thirty"
+      ],
+      "textHash": "5e08719820888f82"
+    },
+    {
+      "id": "a1-14-o-sobie.p06",
+      "en": "Do you have children?",
+      "pl": "Czy ma Pan/Pani dzieci?",
+      "phon": "du ju hew czyl-dren",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "children"
+      ],
+      "accept": [
+        "you have children",
+        "have children"
+      ],
+      "replies": [
+        {
+          "en": "Yes, two.",
+          "pl": "Tak, dwoje."
+        },
+        {
+          "en": "No, not yet.",
+          "pl": "Nie, jeszcze nie."
+        }
+      ],
+      "textHash": "57a33af47872533a"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-14-o-sobie.g01",
+      "en": "My name is Anna.",
+      "pl": "Mam na imię Anna.",
+      "phon": "maj nejm yz e-na",
+      "textHash": "f2bcee7fee63129d"
+    },
+    {
+      "id": "a1-14-o-sobie.g02",
+      "en": "Your name is Tom.",
+      "pl": "Ma Pan na imię Tom.",
+      "phon": "jo nejm yz tom",
+      "textHash": "7f5fae607b937759"
+    },
+    {
+      "id": "a1-14-o-sobie.g03",
+      "en": "Her son is ten.",
+      "pl": "Jej syn ma dziesięć lat.",
+      "phon": "he san yz ten",
+      "textHash": "b29190c6d9a2678e"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-14-o-sobie.p01",
+      "hint": "My name ..."
+    },
+    {
+      "item": "a1-14-o-sobie.p04",
+      "hint": "I have two ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-14-o-sobie.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. I am Tom. What is your name?",
+      "pl": "Dzień dobry. Jestem Tom. Jak się Pan/Pani nazywa?",
+      "textHash": "e7ab917af4ed28ea"
+    },
+    {
+      "id": "a1-14-o-sobie.d02",
+      "who": "learner",
+      "expect": [
+        "a1-14-o-sobie.p01"
+      ],
+      "hint_pl": "Powiedz, jak masz na imię.",
+      "options": [
+        {
+          "item": "a1-14-o-sobie.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-14-o-sobie.p02",
+          "ok": false,
+          "feedback_pl": "To odpowiedź na pytanie „skąd jesteś”. Tu pytają o imię."
+        },
+        {
+          "item": "a1-14-o-sobie.p04",
+          "ok": false,
+          "feedback_pl": "O dzieciach porozmawiacie później."
+        }
+      ]
+    },
+    {
+      "id": "a1-14-o-sobie.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Nice to meet you. Where are you from?",
+      "pl": "Miło poznać. Skąd Pan/Pani jest?",
+      "textHash": "045a4a7686301af2"
+    },
+    {
+      "id": "a1-14-o-sobie.d04",
+      "who": "learner",
+      "expect": [
+        "a1-14-o-sobie.p02"
+      ],
+      "hint_pl": "Powiedz, że jesteś z Polski.",
+      "options": [
+        {
+          "item": "a1-14-o-sobie.p03",
+          "ok": false,
+          "feedback_pl": "To zdanie służy do przedstawiania bliskich. Tu pytają, skąd jesteś."
+        },
+        {
+          "item": "a1-14-o-sobie.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-14-o-sobie.p01",
+          "ok": false,
+          "feedback_pl": "Imię już podałeś. Teraz kraj."
+        }
+      ]
+    },
+    {
+      "id": "a1-14-o-sobie.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Lovely. Do you have children?",
+      "pl": "Pięknie. Czy ma Pan/Pani dzieci?",
+      "textHash": "5d6e615d5b15eb82"
+    },
+    {
+      "id": "a1-14-o-sobie.d06",
+      "who": "learner",
+      "expect": [
+        "a1-14-o-sobie.p04"
+      ],
+      "hint_pl": "Powiedz, że masz dwóch synów.",
+      "options": [
+        {
+          "item": "a1-14-o-sobie.p06",
+          "ok": false,
+          "feedback_pl": "To Ty zadajesz to pytanie innej osobie. Tu odpowiadasz."
+        },
+        {
+          "item": "a1-14-o-sobie.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-14-o-sobie.p02",
+          "ok": false,
+          "feedback_pl": "O kraju już była mowa. Teraz o dzieciach."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-14-o-sobie.p01",
+      "a1-14-o-sobie.p02",
+      "a1-14-o-sobie.p03",
+      "a1-14-o-sobie.p04",
+      "a1-14-o-sobie.p06"
+    ],
+    "rescue": "a1-14-o-sobie.p05",
+    "tip_pl": "Przy powitaniu uśmiech i imię wystarczą. Zdjęcie rodziny w telefonie pomaga bardziej niż słowa."
+  },
+  "external": {}
+}

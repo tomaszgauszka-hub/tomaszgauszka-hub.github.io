@@ -1,0 +1,372 @@
+{
+  "id": "b2-56-mowa-zalezna",
+  "level": "B2",
+  "order": 56,
+  "free": false,
+  "title_pl": "Mowa zależna, he said that...",
+  "title_en": "Reported speech: he said that...",
+  "situation": "Przekazujesz komuś, co powiedział ktoś inny, na przykład w hotelu. Uczysz się mówić „powiedział, że…” i „zapytał, czy…”.",
+  "scene": "scene.library",
+  "grammar": "g-reported-speech",
+  "goals": [
+    "Umiem przekazać, co ktoś powiedział, zwrotem „He said that...”.",
+    "Umiem przekazać pytanie zwrotem „He asked me if...”.",
+    "Umiem zapytać, co ktoś powiedział.",
+    "Umiem zrozumieć, że po „said” czas przesuwa się o krok w przeszłość."
+  ],
+  "vocab": [
+    {
+      "id": "b2-56-mowa-zalezna.w01",
+      "en": "said",
+      "pl": "powiedział (że)",
+      "phon": "sed",
+      "sprite": "obj.speech-bubble",
+      "category": "podstawy",
+      "textHash": "fb46c79b7eb7af17"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.w02",
+      "en": "told",
+      "pl": "powiedział komuś",
+      "phon": "tołd",
+      "sprite": "obj.speech-arrow",
+      "category": "podstawy",
+      "textHash": "1fcc08c7733965bc"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.w03",
+      "en": "asked",
+      "pl": "zapytał",
+      "phon": "askt",
+      "sprite": "obj.question",
+      "category": "podstawy",
+      "textHash": "c66790da5943c446"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.w04",
+      "en": "message",
+      "pl": "wiadomość",
+      "phon": "me-sydż",
+      "sprite": "obj.envelope",
+      "category": "podstawy",
+      "textHash": "ab530a13e4591498"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.w05",
+      "en": "promise",
+      "pl": "obietnica",
+      "phon": "pro-mys",
+      "sprite": "obj.handshake",
+      "category": "podstawy",
+      "textHash": "3513d9452af7c176"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.w06",
+      "en": "answer",
+      "pl": "odpowiedź",
+      "phon": "an-se",
+      "sprite": "obj.answer",
+      "category": "podstawy",
+      "textHash": "0db52f4076c08251"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-56-mowa-zalezna.p01",
+      "en": "He said that the train was late.",
+      "pl": "Powiedział, że pociąg się spóźnia.",
+      "phon": "hi sed det de trejn łoz lejt",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "said",
+        "late"
+      ],
+      "accept": [
+        "he said train late",
+        "said the train was late"
+      ],
+      "textHash": "d25da8f6adea447f"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.p02",
+      "en": "She told me that the room was ready.",
+      "pl": "Powiedziała mi, że pokój jest gotowy.",
+      "phon": "szi tołld mi det de rum łoz re-di",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "told",
+        "room"
+      ],
+      "accept": [
+        "she told me room ready",
+        "told me the room was ready"
+      ],
+      "textHash": "293ac2bdaa867f3f"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.p03",
+      "en": "He asked me if I needed help.",
+      "pl": "Zapytał mnie, czy potrzebuję pomocy.",
+      "phon": "hi askt mi yf aj ni-dyd help",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "asked",
+        "help"
+      ],
+      "accept": [
+        "asked me if I need help",
+        "he asked if I needed help"
+      ],
+      "textHash": "7c03b050e6218cb3"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.p04",
+      "en": "Sorry, what did he say?",
+      "pl": "Przepraszam, co on powiedział?",
+      "phon": "so-ri, łot dyd hi sej",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "what",
+        "say"
+      ],
+      "accept": [
+        "what did he say",
+        "what he say"
+      ],
+      "replies": [
+        {
+          "en": "He said that the bus is late.",
+          "pl": "Powiedział, że autobus się spóźnia."
+        },
+        {
+          "en": "He said that the museum is closed.",
+          "pl": "Powiedział, że muzeum jest zamknięte."
+        }
+      ],
+      "textHash": "19f50effcfa9e1fa"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.p05",
+      "en": "They said that I could leave my bag here.",
+      "pl": "Powiedzieli, że mogę zostawić tu torbę.",
+      "phon": "dej sed det aj kud liw maj beg hije",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "said",
+        "bag"
+      ],
+      "accept": [
+        "they said I could leave my bag",
+        "said I can leave my bag here"
+      ],
+      "textHash": "ca2825978e4f7a30"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.p06",
+      "en": "Could you tell me what he said?",
+      "pl": "Czy może mi Pan/Pani powiedzieć, co on powiedział?",
+      "phon": "kud ju tel mi łot hi sed",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "tell",
+        "said"
+      ],
+      "accept": [
+        "tell me what he said",
+        "what he said"
+      ],
+      "replies": [
+        {
+          "en": "He said that we must wait here.",
+          "pl": "Powiedział, że musimy tu poczekać."
+        },
+        {
+          "en": "He asked if you have a ticket.",
+          "pl": "Zapytał, czy ma Pan/Pani bilet."
+        }
+      ],
+      "textHash": "7d4fa50937021073"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-56-mowa-zalezna.g01",
+      "en": "He said that he was tired.",
+      "pl": "Powiedział, że jest zmęczony. (było „I am tired”)",
+      "phon": "hi sed det hi łoz tajed",
+      "textHash": "78fd1a49dfac4c58"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.g02",
+      "en": "She said that she would come later.",
+      "pl": "Powiedziała, że przyjdzie później. (było „I will come”)",
+      "phon": "szi sed det szi łud kam lej-te",
+      "textHash": "b59bc706ce1428c0"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.g03",
+      "en": "He asked if I had a ticket.",
+      "pl": "Zapytał, czy mam bilet. (było „Do you have a ticket?”)",
+      "phon": "hi askt yf aj hed e ty-kit",
+      "textHash": "1024d1d2d84ff61b"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-56-mowa-zalezna.p01",
+      "hint": "He said that the train ..."
+    },
+    {
+      "item": "b2-56-mowa-zalezna.p03",
+      "hint": "He asked me if ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-56-mowa-zalezna.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "f4931995aed0b8d4"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.d02",
+      "who": "learner",
+      "expect": [
+        "b2-56-mowa-zalezna.p05"
+      ],
+      "hint_pl": "Powiedz, że ktoś pozwolił Ci zostawić tu torbę.",
+      "options": [
+        {
+          "item": "b2-56-mowa-zalezna.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie o pociągu. Tu chodzi o torbę."
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p05",
+          "ok": true
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p04",
+          "ok": false,
+          "feedback_pl": "Pytasz o to, co ktoś powiedział, ale najpierw wyjaśnij sprawę."
+        }
+      ]
+    },
+    {
+      "id": "b2-56-mowa-zalezna.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, of course. Is your room ready?",
+      "pl": "Tak, oczywiście. Czy pokój jest gotowy?",
+      "textHash": "8a503017df3152ad"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.d04",
+      "who": "learner",
+      "expect": [
+        "b2-56-mowa-zalezna.p02"
+      ],
+      "hint_pl": "Przekaż, co powiedziała Pani w recepcji. Pokój jest gotowy.",
+      "options": [
+        {
+          "item": "b2-56-mowa-zalezna.p02",
+          "ok": true
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p03",
+          "ok": false,
+          "feedback_pl": "To zdanie o pytaniu o pomoc. Tu przekazujesz informację o pokoju."
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p06",
+          "ok": false,
+          "feedback_pl": "To prośba o powtórzenie słów. Tu potrafisz odpowiedzieć."
+        }
+      ]
+    },
+    {
+      "id": "b2-56-mowa-zalezna.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good. Did the porter help you with your luggage?",
+      "pl": "Dobrze. Czy bagażowy pomógł Panu/Pani z bagażem?",
+      "textHash": "2a745556fd8ed1dc"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.d06",
+      "who": "learner",
+      "expect": [
+        "b2-56-mowa-zalezna.p03"
+      ],
+      "hint_pl": "Przekaż, że zapytał, czy potrzebujesz pomocy.",
+      "options": [
+        {
+          "item": "b2-56-mowa-zalezna.p03",
+          "ok": true
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie o pociągu, a pytają o bagażowego."
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p05",
+          "ok": false,
+          "feedback_pl": "To zdanie o zostawieniu torby. Tu mowa o pytaniu bagażowego."
+        }
+      ]
+    },
+    {
+      "id": "b2-56-mowa-zalezna.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am glad. The manager left you a message. He said it is about breakfast.",
+      "pl": "Cieszę się. Kierownik zostawił Panu/Pani wiadomość. Mówił, że dotyczy śniadania.",
+      "textHash": "b5c9c599149f64b6"
+    },
+    {
+      "id": "b2-56-mowa-zalezna.d08",
+      "who": "learner",
+      "expect": [
+        "b2-56-mowa-zalezna.p04"
+      ],
+      "hint_pl": "Zapytaj, co on powiedział.",
+      "options": [
+        {
+          "item": "b2-56-mowa-zalezna.p01",
+          "ok": false,
+          "feedback_pl": "To nie jest pytanie. Tu chcesz dowiedzieć się, co powiedział."
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p02",
+          "ok": false,
+          "feedback_pl": "Pokój jest już gotowy. Teraz pytasz o wiadomość."
+        },
+        {
+          "item": "b2-56-mowa-zalezna.p04",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-56-mowa-zalezna.p01",
+      "b2-56-mowa-zalezna.p02",
+      "b2-56-mowa-zalezna.p03",
+      "b2-56-mowa-zalezna.p04",
+      "b2-56-mowa-zalezna.p05"
+    ],
+    "rescue": "b2-56-mowa-zalezna.p06",
+    "tip_pl": "Gdy ktoś mówi za szybko, poproś o powtórzenie i pokaż telefon z pytaniem. Po „said that” zwykle czas przesuwa się w przeszłość, ale forma z teraźniejszym też będzie zrozumiana."
+  },
+  "external": {}
+}

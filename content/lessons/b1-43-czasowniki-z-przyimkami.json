@@ -1,0 +1,390 @@
+{
+  "id": "b1-43-czasowniki-z-przyimkami",
+  "level": "B1",
+  "order": 43,
+  "free": false,
+  "title_pl": "Czasowniki z przyimkami: get up, check in",
+  "title_en": "Phrasal verbs: get up, check in",
+  "situation": "W podróży ciągle słyszysz małe słówka przy czasownikach, na przykład check in albo take off. Uczysz się ich w prostych zdaniach.",
+  "scene": "scene.library",
+  "grammar": "g-phrasal-verbs",
+  "goals": [
+    "Umiem zapytać, o której jest check in.",
+    "Umiem powiedzieć, że muszę wcześnie wstać, i poprosić o pobudkę.",
+    "Umiem zapytać, gdzie odebrać bagaż.",
+    "Umiem powiedzieć, że czegoś szukam."
+  ],
+  "vocab": [
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.w01",
+      "en": "get up",
+      "pl": "wstać",
+      "phon": "get ap",
+      "sprite": "obj.alarm-clock",
+      "category": "podstawy",
+      "textHash": "4553dee862f05c9f"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.w02",
+      "en": "check in",
+      "pl": "zameldować się, odprawić się",
+      "phon": "czek yn",
+      "sprite": "obj.boarding-pass",
+      "category": "podstawy",
+      "textHash": "0869777829148819"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.w03",
+      "en": "turn off",
+      "pl": "wyłączyć",
+      "phon": "ten of",
+      "sprite": "obj.light-switch",
+      "category": "podstawy",
+      "textHash": "0d6ad161c0cf0344"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.w04",
+      "en": "look for",
+      "pl": "szukać",
+      "phon": "luk fo",
+      "sprite": "obj.magnifier",
+      "category": "podstawy",
+      "textHash": "49252bab0827135f"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.w05",
+      "en": "pick up",
+      "pl": "odebrać",
+      "phon": "pyk ap",
+      "sprite": "obj.suitcase",
+      "category": "podstawy",
+      "textHash": "b771b19589eb64f8"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.w06",
+      "en": "take off",
+      "pl": "wystartować",
+      "phon": "tejk of",
+      "sprite": "obj.plane",
+      "category": "podstawy",
+      "textHash": "9f2bc7108cc435a0"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.p01",
+      "en": "What time do we check in?",
+      "pl": "O której się meldujemy?",
+      "phon": "łot tajm du łi czek yn",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "time",
+        "check"
+      ],
+      "accept": [
+        "what time check in",
+        "time check in"
+      ],
+      "replies": [
+        {
+          "en": "From two o'clock.",
+          "pl": "Od drugiej po południu."
+        },
+        {
+          "en": "You can check in now.",
+          "pl": "Można zameldować się teraz."
+        },
+        {
+          "en": "Check in is at the desk.",
+          "pl": "Meldunek jest przy recepcji."
+        }
+      ],
+      "textHash": "11415b7335183b6d"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.p02",
+      "en": "I need to get up early tomorrow.",
+      "pl": "Jutro muszę wcześnie wstać.",
+      "phon": "aj nid tu get ap e-li tu-mo-roł",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "get",
+        "early"
+      ],
+      "accept": [
+        "get up early",
+        "I get up early"
+      ],
+      "textHash": "5802883d6ea3386c"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.p03",
+      "en": "I am looking for the bus station.",
+      "pl": "Szukam dworca autobusowego.",
+      "phon": "aj em luk-ing fo de bas stej-szyn",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "looking",
+        "station"
+      ],
+      "accept": [
+        "looking for bus station",
+        "I look for the bus station"
+      ],
+      "replies": [
+        {
+          "en": "Turn left, then go straight.",
+          "pl": "Proszę skręcić w lewo, potem iść prosto."
+        },
+        {
+          "en": "It is about ten minutes from here.",
+          "pl": "To około dziesięciu minut stąd."
+        },
+        {
+          "en": "Take the number five bus.",
+          "pl": "Proszę jechać autobusem numer pięć."
+        }
+      ],
+      "textHash": "5a46f1cba3735efa"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.p04",
+      "en": "Could you wake me up at six?",
+      "pl": "Czy może mnie Pan/Pani obudzić o szóstej?",
+      "phon": "kud ju łejk mi ap et syks",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "wake",
+        "six"
+      ],
+      "accept": [
+        "wake me at six",
+        "wake up six"
+      ],
+      "textHash": "01a8851e8e480443"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.p05",
+      "en": "Where can I pick up my luggage?",
+      "pl": "Gdzie mogę odebrać bagaż?",
+      "phon": "łer ken aj pyk ap maj la-gydż",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "pick",
+        "luggage"
+      ],
+      "accept": [
+        "pick up luggage",
+        "where pick up my bag"
+      ],
+      "replies": [
+        {
+          "en": "At the baggage claim, over there.",
+          "pl": "Przy taśmie z bagażem, tam."
+        },
+        {
+          "en": "Follow the signs.",
+          "pl": "Proszę iść za znakami."
+        }
+      ],
+      "textHash": "097c4d9ca049441a"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.p06",
+      "en": "When does the plane take off?",
+      "pl": "Kiedy startuje samolot?",
+      "phon": "łen daz de plejn tejk of",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "plane",
+        "take"
+      ],
+      "accept": [
+        "when plane take off",
+        "plane take off"
+      ],
+      "textHash": "2c84beac2932305f"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.g01",
+      "en": "I get up at seven.",
+      "pl": "Wstaję o siódmej.",
+      "phon": "aj get ap et se-wen",
+      "textHash": "a290d76e1b4faeac"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.g02",
+      "en": "We check in at two o'clock.",
+      "pl": "Meldujemy się o drugiej.",
+      "phon": "łi czek yn et tu e-klok",
+      "textHash": "aa2ecb4c22ea0e37"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.g03",
+      "en": "Please turn the light off.",
+      "pl": "Proszę wyłączyć światło.",
+      "phon": "pliz ten de lajt of",
+      "textHash": "26efb547905d7815"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-43-czasowniki-z-przyimkami.p01",
+      "hint": "What time do we ..."
+    },
+    {
+      "item": "b1-43-czasowniki-z-przyimkami.p04",
+      "hint": "Could you wake ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Welcome. How can I help you?",
+      "pl": "Witamy. W czym mogę pomóc?",
+      "textHash": "444beaa556c21cf1"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d02",
+      "who": "learner",
+      "expect": [
+        "b1-43-czasowniki-z-przyimkami.p01"
+      ],
+      "hint_pl": "Zapytaj, o której jest meldunek.",
+      "options": [
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie pasuje na lotnisku. W hotelu pytasz o meldunek."
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o samolot. Tu jesteś w hotelu."
+        }
+      ]
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "You can check in from two o'clock.",
+      "pl": "Meldunek jest od drugiej po południu.",
+      "textHash": "1057f4fde11ebe48"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d04",
+      "who": "learner",
+      "expect": [
+        "b1-43-czasowniki-z-przyimkami.p02"
+      ],
+      "hint_pl": "Powiedz, że jutro musisz wcześnie wstać.",
+      "options": [
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie o drogę. Tu mówisz o jutrzejszym poranku."
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p05",
+          "ok": false,
+          "feedback_pl": "Bagaż odbierasz na lotnisku. Tu mówisz, że jutro wcześnie wstajesz."
+        }
+      ]
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Do you want a wake-up call?",
+      "pl": "Czy chce Pan/Pani pobudkę telefoniczną?",
+      "textHash": "05308502c8fb0eb3"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d06",
+      "who": "learner",
+      "expect": [
+        "b1-43-czasowniki-z-przyimkami.p04"
+      ],
+      "hint_pl": "Poproś, żeby Cię obudzono o szóstej.",
+      "options": [
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p01",
+          "ok": false,
+          "feedback_pl": "Meldunek już omówiony. Teraz chodzi o pobudkę."
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o start samolotu. Pytają o pobudkę."
+        }
+      ]
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. Is there anything else?",
+      "pl": "Oczywiście. Czy coś jeszcze?",
+      "textHash": "32636b2baa83f6ff"
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami.d08",
+      "who": "learner",
+      "expect": [
+        "b1-43-czasowniki-z-przyimkami.p03"
+      ],
+      "hint_pl": "Powiedz, że szukasz dworca autobusowego.",
+      "options": [
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p04",
+          "ok": false,
+          "feedback_pl": "Pobudkę już zamówiłeś. Teraz poproś o coś innego."
+        },
+        {
+          "item": "b1-43-czasowniki-z-przyimkami.p05",
+          "ok": false,
+          "feedback_pl": "Bagaż odbierzesz na lotnisku. Tu pytaj o dworzec."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-43-czasowniki-z-przyimkami.p01",
+      "b1-43-czasowniki-z-przyimkami.p02",
+      "b1-43-czasowniki-z-przyimkami.p03",
+      "b1-43-czasowniki-z-przyimkami.p04",
+      "b1-43-czasowniki-z-przyimkami.p05"
+    ],
+    "rescue": "b1-43-czasowniki-z-przyimkami.p06",
+    "tip_pl": "Takie krótkie słówka jak up, in, off zmieniają znaczenie czasownika. Zapamiętuj całe zwroty, nie same czasowniki."
+  },
+  "external": {}
+}

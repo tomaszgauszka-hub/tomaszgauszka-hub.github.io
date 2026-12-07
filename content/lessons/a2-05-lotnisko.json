@@ -1,0 +1,345 @@
+{
+  "id": "a2-05-lotnisko",
+  "level": "A2",
+  "order": 19,
+  "free": true,
+  "title_pl": "Na lotnisku",
+  "title_en": "At the airport",
+  "situation": "Jesteś na lotnisku. Czeka Cię odprawa, kontrola bezpieczeństwa i wyjście do samolotu.",
+  "scene": "scene.airport",
+  "grammar": "g-present-simple",
+  "goals": [
+    "Umiem podać paszport i powiedzieć, ile mam bagażu.",
+    "Umiem powiedzieć, dokąd lecę.",
+    "Umiem zapytać, gdzie jest moje wyjście do samolotu.",
+    "Umiem poprosić, żeby ktoś mówił wolniej."
+  ],
+  "vocab": [
+    {
+      "id": "a2-05-lotnisko.w01",
+      "en": "passport",
+      "pl": "paszport",
+      "phon": "pas-pot",
+      "sprite": "obj.passport",
+      "category": "lotnisko",
+      "textHash": "cbc471ca60092bbe"
+    },
+    {
+      "id": "a2-05-lotnisko.w02",
+      "en": "boarding pass",
+      "pl": "karta pokładowa",
+      "phon": "bo-ding pas",
+      "sprite": "obj.boarding-pass",
+      "category": "lotnisko",
+      "textHash": "cb5cb6d2cd8500c9"
+    },
+    {
+      "id": "a2-05-lotnisko.w03",
+      "en": "suitcase",
+      "pl": "walizka",
+      "phon": "sut-kejs",
+      "sprite": "obj.suitcase",
+      "category": "lotnisko",
+      "textHash": "9817a64167e5ea6c"
+    },
+    {
+      "id": "a2-05-lotnisko.w04",
+      "en": "gate",
+      "pl": "wyjście do samolotu",
+      "phon": "gejt",
+      "sprite": "place.gate",
+      "category": "lotnisko",
+      "textHash": "c974e17b8e7321ce"
+    },
+    {
+      "id": "a2-05-lotnisko.w05",
+      "en": "plane",
+      "pl": "samolot",
+      "phon": "plejn",
+      "sprite": "obj.plane",
+      "category": "lotnisko",
+      "textHash": "fad900280ce54a04"
+    },
+    {
+      "id": "a2-05-lotnisko.w06",
+      "en": "security",
+      "pl": "kontrola bezpieczeństwa",
+      "phon": "sy-kju-re-ti",
+      "sprite": "place.security",
+      "category": "lotnisko",
+      "textHash": "5d2d3ceb7abe5523"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-05-lotnisko.p01",
+      "en": "Here is my passport.",
+      "pl": "Oto mój paszport.",
+      "phon": "hijer yz maj pas-pot",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "passport"
+      ],
+      "accept": [
+        "my passport",
+        "here my passport"
+      ],
+      "textHash": "f1eb28a1f8a8851f"
+    },
+    {
+      "id": "a2-05-lotnisko.p02",
+      "en": "I have one suitcase.",
+      "pl": "Mam jedną walizkę.",
+      "phon": "aj hew łan sut-kejs",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "one",
+        "suitcase"
+      ],
+      "accept": [
+        "one suitcase"
+      ],
+      "textHash": "6d0590e9f36d7f8e"
+    },
+    {
+      "id": "a2-05-lotnisko.p03",
+      "en": "Where is gate twelve?",
+      "pl": "Gdzie jest wyjście numer dwanaście?",
+      "phon": "łer yz gejt tłelw",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "gate",
+        "twelve"
+      ],
+      "accept": [
+        "gate twelve",
+        "where gate twelve"
+      ],
+      "replies": [
+        {
+          "en": "It's over there, on the left.",
+          "pl": "Jest tam, po lewej."
+        },
+        {
+          "en": "Go straight ahead.",
+          "pl": "Proszę iść prosto."
+        },
+        {
+          "en": "Follow the signs.",
+          "pl": "Proszę iść za znakami."
+        }
+      ],
+      "textHash": "1652550a05765fa6"
+    },
+    {
+      "id": "a2-05-lotnisko.p04",
+      "en": "I am flying to Warsaw.",
+      "pl": "Lecę do Warszawy.",
+      "phon": "aj em flaj-ing tu ło-so",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "warsaw"
+      ],
+      "accept": [
+        "to Warsaw",
+        "I fly to Warsaw",
+        "I flying to Warsaw"
+      ],
+      "textHash": "839e7565ffdc94ee"
+    },
+    {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "slowly"
+      ],
+      "accept": [
+        "slowly please",
+        "speak slowly please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "No problem.",
+          "pl": "Nie ma problemu."
+        }
+      ],
+      "textHash": "95e83a592ac5034b"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-05-lotnisko.g01",
+      "en": "I need water.",
+      "pl": "Potrzebuję wody.",
+      "phon": "aj nid ło-te",
+      "textHash": "e779b6f62067837a"
+    },
+    {
+      "id": "a2-05-lotnisko.g02",
+      "en": "She needs water.",
+      "pl": "Ona potrzebuje wody.",
+      "phon": "szi nidz ło-te",
+      "textHash": "249186278e1b1641"
+    },
+    {
+      "id": "a2-05-lotnisko.g03",
+      "en": "He needs your boarding pass.",
+      "pl": "On potrzebuje Pana/Pani karty pokładowej.",
+      "phon": "hi nidz jo bo-ding pas",
+      "textHash": "743398784d49d0b3"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-05-lotnisko.p01",
+      "hint": "Here is my ..."
+    },
+    {
+      "item": "a2-05-lotnisko.p02",
+      "hint": "I have one ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-05-lotnisko.d01",
+      "who": "staff",
+      "voice": "f",
+      "en": "Good morning. Passport, please.",
+      "pl": "Dzień dobry. Paszport, proszę.",
+      "textHash": "fcf6a2b71a1070e8"
+    },
+    {
+      "id": "a2-05-lotnisko.d02",
+      "who": "learner",
+      "expect": [
+        "a2-05-lotnisko.p01"
+      ],
+      "hint_pl": "Podaj paszport i powiedz, co podajesz.",
+      "options": [
+        {
+          "item": "a2-05-lotnisko.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-09-restauracja.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie jest z restauracji. Tu pasuje paszport."
+        },
+        {
+          "item": "a2-11-pamiatki.p01",
+          "ok": false,
+          "feedback_pl": "To pytanie przyda się w sklepie."
+        }
+      ]
+    },
+    {
+      "id": "a2-05-lotnisko.d03",
+      "who": "staff",
+      "voice": "f",
+      "en": "Where are you going?",
+      "pl": "Dokąd Pan/Pani leci?",
+      "textHash": "10748d077994a65f"
+    },
+    {
+      "id": "a2-05-lotnisko.d04",
+      "who": "learner",
+      "expect": [
+        "a2-05-lotnisko.p04"
+      ],
+      "hint_pl": "Powiedz, dokąd lecisz.",
+      "options": [
+        {
+          "item": "a2-05-lotnisko.p02",
+          "ok": false,
+          "feedback_pl": "To odpowiedź na pytanie o bagaż. Tu pytają, dokąd lecisz."
+        },
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "Rachunek jest w restauracji."
+        },
+        {
+          "item": "a2-05-lotnisko.p04",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-05-lotnisko.d05",
+      "who": "staff",
+      "voice": "f",
+      "en": "How many bags do you have?",
+      "pl": "Ile ma Pan/Pani bagaży?",
+      "textHash": "83e9e30d7ceedfdc"
+    },
+    {
+      "id": "a2-05-lotnisko.d06",
+      "who": "learner",
+      "expect": [
+        "a2-05-lotnisko.p02"
+      ],
+      "hint_pl": "Powiedz, ile masz walizek.",
+      "options": [
+        {
+          "item": "a2-05-lotnisko.p04",
+          "ok": false,
+          "feedback_pl": "Pytają o bagaż, a nie o cel podróży."
+        },
+        {
+          "item": "a2-05-lotnisko.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-05-lotnisko.p03",
+          "ok": false,
+          "feedback_pl": "To dobre pytanie, ale na później. Tu odpowiadamy o bagaż."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-05-lotnisko.p01",
+      "a2-05-lotnisko.p02",
+      "a2-05-lotnisko.p03",
+      "a2-05-lotnisko.p04"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Przygotuj paszport i kartę pokładową, zanim podejdziesz do okienka."
+  },
+  "external": {
+    "a2-09-restauracja.p04": {
+      "id": "a2-09-restauracja.p04",
+      "en": "I will have the chicken.",
+      "pl": "Wezmę kurczaka.",
+      "phon": "aj łyl hew de czy-kin",
+      "textHash": "0bb1324990533e0b"
+    },
+    "a2-11-pamiatki.p01": {
+      "id": "a2-11-pamiatki.p01",
+      "en": "How much is this?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz dys",
+      "textHash": "c71b1e6dc0159c83"
+    },
+    "a2-09-restauracja.p05": {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "textHash": "31b7ae75f7c30a86"
+    }
+  }
+}

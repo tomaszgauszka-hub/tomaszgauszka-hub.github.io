@@ -1,0 +1,359 @@
+{
+  "id": "a1-05-slowa-pytajace",
+  "level": "A1",
+  "order": 5,
+  "free": false,
+  "title_pl": "Słowa pytające: co, gdzie, kiedy",
+  "title_en": "Question words",
+  "situation": "Jesteś w punkcie informacji turystycznej. Z kilkoma słowami pytającymi załatwisz wiele spraw.",
+  "scene": "scene.tourist-info",
+  "grammar": "g-question-words",
+  "goals": [
+    "Umiem zapytać „co to jest?”.",
+    "Umiem zapytać, gdzie jest toaleta.",
+    "Umiem zapytać, kiedy jedzie autobus.",
+    "Umiem zapytać, ile coś kosztuje."
+  ],
+  "vocab": [
+    {
+      "id": "a1-05-slowa-pytajace.w01",
+      "en": "what",
+      "pl": "co",
+      "phon": "łot",
+      "sprite": "obj.question",
+      "category": "podstawy",
+      "textHash": "749ab2c0d06c42ae"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.w02",
+      "en": "where",
+      "pl": "gdzie",
+      "phon": "łe",
+      "sprite": "obj.map-pin",
+      "category": "podstawy",
+      "textHash": "b48111c10c65fc11"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.w03",
+      "en": "when",
+      "pl": "kiedy",
+      "phon": "łen",
+      "sprite": "obj.clock",
+      "category": "podstawy",
+      "textHash": "15eaa75240aed625"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.w04",
+      "en": "who",
+      "pl": "kto",
+      "phon": "hu",
+      "sprite": "obj.person-question",
+      "category": "podstawy",
+      "textHash": "6ed0337140bd32b4"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.w05",
+      "en": "how",
+      "pl": "jak",
+      "phon": "hał",
+      "sprite": "obj.arrow-path",
+      "category": "podstawy",
+      "textHash": "8044aae1f86875d9"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.w06",
+      "en": "how much",
+      "pl": "ile (kosztuje)",
+      "phon": "hał macz",
+      "sprite": "obj.price-tag",
+      "category": "podstawy",
+      "textHash": "6b6d33f066acb212"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-05-slowa-pytajace.p01",
+      "en": "What is this?",
+      "pl": "Co to jest?",
+      "phon": "łot yz dys",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "what"
+      ],
+      "accept": [
+        "what this",
+        "what is it"
+      ],
+      "textHash": "0b12ba39ab4d0851"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.p02",
+      "en": "Where is the toilet?",
+      "pl": "Gdzie jest toaleta?",
+      "phon": "łer yz de toj-let",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "where",
+        "toilet"
+      ],
+      "accept": [
+        "where toilet",
+        "toilet please"
+      ],
+      "replies": [
+        {
+          "en": "Over there, on the left.",
+          "pl": "Tam, po lewej."
+        },
+        {
+          "en": "Go straight ahead.",
+          "pl": "Proszę iść prosto."
+        },
+        {
+          "en": "Sorry, it is closed.",
+          "pl": "Przepraszam, jest zamknięta."
+        }
+      ],
+      "textHash": "10c0accd59fdc72c"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.p03",
+      "en": "When is the next bus?",
+      "pl": "Kiedy jest następny autobus?",
+      "phon": "łen yz de nekst bas",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "next",
+        "bus"
+      ],
+      "accept": [
+        "when next bus",
+        "when is the bus"
+      ],
+      "textHash": "a6f416bb46ce31a2"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.p04",
+      "en": "Who can help me?",
+      "pl": "Kto może mi pomóc?",
+      "phon": "hu ken help mi",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "help"
+      ],
+      "accept": [
+        "who help me",
+        "who can help"
+      ],
+      "replies": [
+        {
+          "en": "I can help you.",
+          "pl": "Mogę Panu/Pani pomóc."
+        },
+        {
+          "en": "Ask at the desk.",
+          "pl": "Proszę zapytać w recepcji."
+        },
+        {
+          "en": "One moment, please.",
+          "pl": "Chwileczkę."
+        }
+      ],
+      "textHash": "8bfdf5107bf77b4c"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.p05",
+      "en": "How much is this?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz dys",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "how",
+        "much"
+      ],
+      "accept": [
+        "how much",
+        "how much this"
+      ],
+      "replies": [
+        {
+          "en": "It is five pounds.",
+          "pl": "To kosztuje pięć funtów."
+        },
+        {
+          "en": "It is ten pounds.",
+          "pl": "To kosztuje dziesięć funtów."
+        },
+        {
+          "en": "It is free.",
+          "pl": "To jest za darmo."
+        }
+      ],
+      "textHash": "c71b1e6dc0159c83"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.p06",
+      "en": "Why is it closed?",
+      "pl": "Dlaczego jest zamknięte?",
+      "phon": "łaj yz yt klołzd",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "closed"
+      ],
+      "accept": [
+        "why closed",
+        "why it closed"
+      ],
+      "textHash": "2076381571259325"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-05-slowa-pytajace.g01",
+      "en": "Where is the bus?",
+      "pl": "Gdzie jest autobus?",
+      "phon": "łer yz de bas",
+      "textHash": "67124d95c5b2ae0f"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.g02",
+      "en": "What is the price?",
+      "pl": "Jaka jest cena?",
+      "phon": "łot yz de prajs",
+      "textHash": "522ba61cc2c513e6"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.g03",
+      "en": "Who is the guide?",
+      "pl": "Kto jest przewodnikiem?",
+      "phon": "hu yz de gajd",
+      "textHash": "c8e6041e2205edce"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-05-slowa-pytajace.p02",
+      "hint": "Where is the ..."
+    },
+    {
+      "item": "a1-05-slowa-pytajace.p03",
+      "hint": "When is the next ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-05-slowa-pytajace.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "cbaf61961567443e"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.d02",
+      "who": "learner",
+      "expect": [
+        "a1-05-slowa-pytajace.p03"
+      ],
+      "hint_pl": "Zapytaj, kiedy jest następny autobus.",
+      "options": [
+        {
+          "item": "a1-05-slowa-pytajace.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-05-slowa-pytajace.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie o cenę. Chcesz wiedzieć, kiedy jedzie autobus."
+        },
+        {
+          "item": "a1-05-slowa-pytajace.p01",
+          "ok": false,
+          "feedback_pl": "„Co to jest?” pytasz, gdy nie wiesz, co widzisz. Tu pytasz o czas."
+        }
+      ]
+    },
+    {
+      "id": "a1-05-slowa-pytajace.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "In ten minutes. Anything else?",
+      "pl": "Za dziesięć minut. Coś jeszcze?",
+      "textHash": "cd12d120c606c90b"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.d04",
+      "who": "learner",
+      "expect": [
+        "a1-05-slowa-pytajace.p02"
+      ],
+      "hint_pl": "Zapytaj, gdzie jest toaleta.",
+      "options": [
+        {
+          "item": "a1-05-slowa-pytajace.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-05-slowa-pytajace.p03",
+          "ok": false,
+          "feedback_pl": "O autobus już zapytałeś. Teraz szukasz toalety."
+        },
+        {
+          "item": "a1-05-slowa-pytajace.p04",
+          "ok": false,
+          "feedback_pl": "„Who” pyta o osobę. Toaleta to miejsce, więc „where”."
+        }
+      ]
+    },
+    {
+      "id": "a1-05-slowa-pytajace.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Over there. But sorry, it is closed.",
+      "pl": "Tam. Ale przepraszam, jest zamknięta.",
+      "textHash": "e8da761e6fd7b335"
+    },
+    {
+      "id": "a1-05-slowa-pytajace.d06",
+      "who": "learner",
+      "expect": [
+        "a1-05-slowa-pytajace.p06"
+      ],
+      "hint_pl": "Zapytaj, dlaczego jest zamknięta.",
+      "options": [
+        {
+          "item": "a1-05-slowa-pytajace.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-05-slowa-pytajace.p02",
+          "ok": false,
+          "feedback_pl": "Już wiesz, gdzie jest toaleta. Teraz pytasz „dlaczego”."
+        },
+        {
+          "item": "a1-05-slowa-pytajace.p05",
+          "ok": false,
+          "feedback_pl": "Cena nie ma tu znaczenia. Zapytaj „why”."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-05-slowa-pytajace.p01",
+      "a1-05-slowa-pytajace.p02",
+      "a1-05-slowa-pytajace.p03",
+      "a1-05-slowa-pytajace.p04",
+      "a1-05-slowa-pytajace.p05"
+    ],
+    "rescue": "a1-05-slowa-pytajace.p04",
+    "tip_pl": "Samo słowo pytające z gestem często wystarczy. „Where?” z mapą w ręku też zadziała."
+  },
+  "external": {}
+}

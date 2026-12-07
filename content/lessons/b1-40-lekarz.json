@@ -1,0 +1,392 @@
+{
+  "id": "b1-40-lekarz",
+  "level": "B1",
+  "order": 40,
+  "free": false,
+  "title_pl": "U lekarza",
+  "title_en": "At the doctor's",
+  "situation": "Źle się czujesz i idziesz do lekarza. Opisujesz objawy, mówisz o uczuleniu i pytasz, co powinieneś robić.",
+  "scene": "scene.doctor",
+  "grammar": "g-should",
+  "goals": [
+    "Umiem powiedzieć, że potrzebuję lekarza.",
+    "Umiem opisać gorączkę i ból gardła albo brzucha.",
+    "Umiem uprzedzić lekarza o uczuleniu.",
+    "Umiem zapytać, co powinienem robić i jak brać tabletki."
+  ],
+  "vocab": [
+    {
+      "id": "b1-40-lekarz.w01",
+      "en": "doctor",
+      "pl": "lekarz",
+      "phon": "dok-te",
+      "sprite": "obj.doctor",
+      "category": "zdrowie",
+      "textHash": "72f4be89d6ebab14"
+    },
+    {
+      "id": "b1-40-lekarz.w02",
+      "en": "appointment",
+      "pl": "wizyta, umówione spotkanie",
+      "phon": "e-pojnt-ment",
+      "sprite": "obj.calendar",
+      "category": "zdrowie",
+      "textHash": "fd37f875ad2991f4"
+    },
+    {
+      "id": "b1-40-lekarz.w03",
+      "en": "fever",
+      "pl": "gorączka",
+      "phon": "fi-we",
+      "sprite": "obj.thermometer",
+      "category": "zdrowie",
+      "textHash": "1e44a1c45388c81c"
+    },
+    {
+      "id": "b1-40-lekarz.w04",
+      "en": "pain",
+      "pl": "ból",
+      "phon": "pejn",
+      "sprite": "obj.pain",
+      "category": "zdrowie",
+      "textHash": "5c78c8e7160e76ba"
+    },
+    {
+      "id": "b1-40-lekarz.w05",
+      "en": "throat",
+      "pl": "gardło",
+      "phon": "srołt",
+      "sprite": "obj.throat",
+      "category": "zdrowie",
+      "textHash": "48cf13f481ae6828"
+    },
+    {
+      "id": "b1-40-lekarz.w06",
+      "en": "stomach",
+      "pl": "brzuch, żołądek",
+      "phon": "sta-mek",
+      "sprite": "obj.stomach",
+      "category": "zdrowie",
+      "textHash": "d5a0d90574d530f8"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-40-lekarz.p01",
+      "en": "I need to see a doctor today.",
+      "pl": "Muszę dziś zobaczyć się z lekarzem.",
+      "phon": "aj nid tu si e dok-te tu-dej",
+      "category": "zdrowie",
+      "show_phone": true,
+      "keywords": [
+        "doctor"
+      ],
+      "accept": [
+        "I need a doctor",
+        "see a doctor",
+        "doctor today"
+      ],
+      "replies": [
+        {
+          "en": "Do you have an appointment?",
+          "pl": "Czy ma Pan/Pani wizytę?"
+        },
+        {
+          "en": "Please sit down.",
+          "pl": "Proszę usiąść."
+        }
+      ],
+      "textHash": "45e5e765cbf7bfaf"
+    },
+    {
+      "id": "b1-40-lekarz.p02",
+      "en": "I have a fever and a sore throat.",
+      "pl": "Mam gorączkę i ból gardła.",
+      "phon": "aj hew e fi-we end e so srołt",
+      "category": "zdrowie",
+      "show_phone": true,
+      "keywords": [
+        "fever",
+        "throat"
+      ],
+      "accept": [
+        "fever and throat",
+        "I have fever",
+        "sore throat"
+      ],
+      "replies": [
+        {
+          "en": "How long have you had it?",
+          "pl": "Od jak dawna to trwa?"
+        },
+        {
+          "en": "Open your mouth, please.",
+          "pl": "Proszę otworzyć usta."
+        }
+      ],
+      "textHash": "5fcdbfa1dbaef76e"
+    },
+    {
+      "id": "b1-40-lekarz.p03",
+      "en": "My stomach hurts a lot.",
+      "pl": "Bardzo boli mnie brzuch.",
+      "phon": "maj sta-mek hets e lot",
+      "category": "zdrowie",
+      "show_phone": false,
+      "keywords": [
+        "stomach"
+      ],
+      "accept": [
+        "stomach pain",
+        "my stomach hurt",
+        "pain in stomach"
+      ],
+      "textHash": "5d3da567f8a9035b"
+    },
+    {
+      "id": "b1-40-lekarz.p04",
+      "en": "Should I stay in bed?",
+      "pl": "Czy powinienem zostać w łóżku?",
+      "phon": "szud aj stej yn bed",
+      "category": "zdrowie",
+      "show_phone": false,
+      "keywords": [
+        "stay",
+        "bed"
+      ],
+      "accept": [
+        "stay in bed",
+        "should I stay",
+        "bed"
+      ],
+      "textHash": "a1c5581313c3005e"
+    },
+    {
+      "id": "b1-40-lekarz.p05",
+      "en": "Should I take these tablets with food?",
+      "pl": "Czy powinienem brać te tabletki z jedzeniem?",
+      "phon": "szud aj tejk diz tab-lyts łyd fud",
+      "category": "zdrowie",
+      "show_phone": false,
+      "keywords": [
+        "tablets"
+      ],
+      "accept": [
+        "take tablets with food",
+        "tablets with food",
+        "should I take tablets"
+      ],
+      "textHash": "e038d60edc3e6305"
+    },
+    {
+      "id": "b1-40-lekarz.p06",
+      "en": "I am allergic to penicillin.",
+      "pl": "Jestem uczulony/uczulona na penicylinę.",
+      "phon": "aj em e-le-dżyk tu pe-ny-sy-lin",
+      "category": "zdrowie",
+      "show_phone": false,
+      "keywords": [
+        "allergic",
+        "penicillin"
+      ],
+      "accept": [
+        "allergic penicillin",
+        "I allergic to penicillin"
+      ],
+      "replies": [
+        {
+          "en": "Thank you. I will write it down.",
+          "pl": "Dziękuję. Zapiszę to."
+        },
+        {
+          "en": "Okay. I will give you another medicine.",
+          "pl": "Dobrze. Dam inne lekarstwo."
+        }
+      ],
+      "textHash": "c83627c4f3225995"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-40-lekarz.g01",
+      "en": "You should rest today.",
+      "pl": "Powinien Pan/Powinna Pani dziś odpoczywać.",
+      "phon": "ju szud rest tu-dej",
+      "textHash": "8e781df91ba35a6c"
+    },
+    {
+      "id": "b1-40-lekarz.g02",
+      "en": "You should drink water.",
+      "pl": "Powinien Pan/Powinna Pani pić wodę.",
+      "phon": "ju szud drynk ło-te",
+      "textHash": "a34591d870c9f3eb"
+    },
+    {
+      "id": "b1-40-lekarz.g03",
+      "en": "You should not walk too much.",
+      "pl": "Nie powinien Pan/Nie powinna Pani za dużo chodzić.",
+      "phon": "ju szud not łok tu macz",
+      "textHash": "d8c5728b2c27d1b1"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-40-lekarz.p01",
+      "hint": "I need to see ..."
+    },
+    {
+      "item": "b1-40-lekarz.p05",
+      "hint": "Should I take ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-40-lekarz.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. What is the problem?",
+      "pl": "Dzień dobry. Co się dzieje?",
+      "textHash": "e46f1fdeb7b18d50"
+    },
+    {
+      "id": "b1-40-lekarz.d02",
+      "who": "learner",
+      "expect": [
+        "b1-40-lekarz.p02"
+      ],
+      "hint_pl": "Powiedz, że masz gorączkę i ból gardła.",
+      "options": [
+        {
+          "item": "b1-40-lekarz.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-40-lekarz.p03",
+          "ok": false,
+          "feedback_pl": "Ból brzucha to inna dolegliwość. Opisz gorączkę i gardło."
+        },
+        {
+          "item": "b1-40-lekarz.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie jest do rejestracji. U lekarza opisujesz objawy."
+        }
+      ]
+    },
+    {
+      "id": "b1-40-lekarz.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I see. Do you have any allergies?",
+      "pl": "Rozumiem. Czy ma Pan/Pani jakieś uczulenia?",
+      "textHash": "de01e0eb8aa8f0c4"
+    },
+    {
+      "id": "b1-40-lekarz.d04",
+      "who": "learner",
+      "expect": [
+        "b1-40-lekarz.p06"
+      ],
+      "hint_pl": "Powiedz, że jesteś uczulony na penicylinę.",
+      "options": [
+        {
+          "item": "b1-40-lekarz.p04",
+          "ok": false,
+          "feedback_pl": "O łóżko zapytasz później. Teraz pytają o uczulenia."
+        },
+        {
+          "item": "b1-40-lekarz.p02",
+          "ok": false,
+          "feedback_pl": "Objawy już opisałeś. Teraz mówisz o uczuleniu."
+        },
+        {
+          "item": "b1-40-lekarz.p06",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "b1-40-lekarz.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "You have a cold. You should rest for three days.",
+      "pl": "To przeziębienie. Powinien Pan/Powinna Pani odpoczywać trzy dni.",
+      "textHash": "bd96697a2a363b04"
+    },
+    {
+      "id": "b1-40-lekarz.d06",
+      "who": "learner",
+      "expect": [
+        "b1-40-lekarz.p04"
+      ],
+      "hint_pl": "Zapytaj, czy masz zostać w łóżku.",
+      "options": [
+        {
+          "item": "b1-40-lekarz.p05",
+          "ok": false,
+          "feedback_pl": "O tabletki zapytasz za chwilę. Teraz zapytaj o łóżko."
+        },
+        {
+          "item": "b1-40-lekarz.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-40-lekarz.p03",
+          "ok": false,
+          "feedback_pl": "Brzuch Cię nie boli. Zapytaj, czy zostać w łóżku."
+        }
+      ]
+    },
+    {
+      "id": "b1-40-lekarz.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, stay in bed. I will also give you some tablets.",
+      "pl": "Tak, proszę zostać w łóżku. Dam też Panu/Pani tabletki.",
+      "textHash": "0b6f34166c2ea109"
+    },
+    {
+      "id": "b1-40-lekarz.d08",
+      "who": "learner",
+      "expect": [
+        "b1-40-lekarz.p05"
+      ],
+      "hint_pl": "Zapytaj, czy brać tabletki z jedzeniem.",
+      "options": [
+        {
+          "item": "b1-40-lekarz.p05",
+          "ok": true
+        },
+        {
+          "item": "b1-40-lekarz.p01",
+          "ok": false,
+          "feedback_pl": "Jesteś już u lekarza. Zapytaj o tabletki."
+        },
+        {
+          "item": "b1-40-lekarz.p04",
+          "ok": false,
+          "feedback_pl": "O łóżko już zapytałeś. Teraz zapytaj o tabletki."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-40-lekarz.p01",
+      "b1-40-lekarz.p02",
+      "b1-40-lekarz.p04",
+      "b1-40-lekarz.p05",
+      "b1-40-lekarz.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Zapisz na telefonie swoje leki i uczulenia po angielsku. Pokaż to lekarzowi."
+  },
+  "external": {
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

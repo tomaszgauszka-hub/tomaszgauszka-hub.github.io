@@ -1,0 +1,380 @@
+{
+  "id": "a1-07-godziny-dni",
+  "level": "A1",
+  "order": 7,
+  "free": false,
+  "title_pl": "Godziny i dni",
+  "title_en": "Time and days",
+  "situation": "Jesteś na dworcu. Chcesz kupić bilet na pociąg i dowiedzieć się, o której godzinie jedzie.",
+  "scene": "scene.station",
+  "grammar": "g-prepositions-time",
+  "goals": [
+    "Umiem zapytać, która godzina.",
+    "Umiem zapytać, o której jedzie pociąg.",
+    "Umiem poprosić o bilet na wybrany dzień.",
+    "Umiem zapytać, czy coś jest otwarte w niedzielę."
+  ],
+  "vocab": [
+    {
+      "id": "a1-07-godziny-dni.w01",
+      "en": "time",
+      "pl": "czas, godzina",
+      "phon": "tajm",
+      "sprite": "obj.clock",
+      "category": "podstawy",
+      "textHash": "336074805fc85398"
+    },
+    {
+      "id": "a1-07-godziny-dni.w02",
+      "en": "day",
+      "pl": "dzień",
+      "phon": "dej",
+      "sprite": "obj.calendar",
+      "category": "podstawy",
+      "textHash": "944c27e5b97ab779"
+    },
+    {
+      "id": "a1-07-godziny-dni.w03",
+      "en": "train",
+      "pl": "pociąg",
+      "phon": "trejn",
+      "sprite": "obj.train",
+      "category": "podstawy",
+      "textHash": "116f54c41d0405db"
+    },
+    {
+      "id": "a1-07-godziny-dni.w04",
+      "en": "ticket",
+      "pl": "bilet",
+      "phon": "ty-kyt",
+      "sprite": "obj.ticket",
+      "category": "podstawy",
+      "textHash": "14069429150abcbf"
+    },
+    {
+      "id": "a1-07-godziny-dni.w05",
+      "en": "morning",
+      "pl": "rano",
+      "phon": "mo-ning",
+      "sprite": "obj.sun",
+      "category": "podstawy",
+      "textHash": "c23b31a0179b550f"
+    },
+    {
+      "id": "a1-07-godziny-dni.w06",
+      "en": "platform",
+      "pl": "peron",
+      "phon": "plet-fom",
+      "sprite": "place.platform",
+      "category": "podstawy",
+      "textHash": "d294fcce0cc88587"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-07-godziny-dni.p01",
+      "en": "What time is it?",
+      "pl": "Która godzina?",
+      "phon": "łot tajm yz yt",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "time"
+      ],
+      "accept": [
+        "what time",
+        "what's the time"
+      ],
+      "replies": [
+        {
+          "en": "It is ten o'clock.",
+          "pl": "Jest dziesiąta."
+        },
+        {
+          "en": "It is half past two.",
+          "pl": "Jest wpół do trzeciej."
+        }
+      ],
+      "textHash": "cd61bf0cc67fc223"
+    },
+    {
+      "id": "a1-07-godziny-dni.p02",
+      "en": "The train is at nine.",
+      "pl": "Pociąg jest o dziewiątej.",
+      "phon": "de trejn yz et najn",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "train",
+        "nine"
+      ],
+      "accept": [
+        "train at nine",
+        "the train at nine"
+      ],
+      "textHash": "827173231b40680b"
+    },
+    {
+      "id": "a1-07-godziny-dni.p03",
+      "en": "What time is the train?",
+      "pl": "O której jest pociąg?",
+      "phon": "łot tajm yz de trejn",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "time",
+        "train"
+      ],
+      "accept": [
+        "what time train",
+        "train time"
+      ],
+      "replies": [
+        {
+          "en": "At ten o'clock.",
+          "pl": "O dziesiątej."
+        },
+        {
+          "en": "At half past two.",
+          "pl": "Wpół do trzeciej."
+        }
+      ],
+      "textHash": "b712acb8d881cc37"
+    },
+    {
+      "id": "a1-07-godziny-dni.p04",
+      "en": "A ticket for Monday, please.",
+      "pl": "Bilet na poniedziałek, proszę.",
+      "phon": "e ty-kit fo man-dej, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "ticket",
+        "monday"
+      ],
+      "accept": [
+        "ticket Monday",
+        "ticket for Monday"
+      ],
+      "textHash": "44dcf8cedf90b521"
+    },
+    {
+      "id": "a1-07-godziny-dni.p05",
+      "en": "In the morning, please.",
+      "pl": "Rano, proszę.",
+      "phon": "yn de mo-ning, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "morning"
+      ],
+      "accept": [
+        "morning please",
+        "in the morning"
+      ],
+      "textHash": "2f6a3caa3a1a95d9"
+    },
+    {
+      "id": "a1-07-godziny-dni.p06",
+      "en": "Is it open on Sunday?",
+      "pl": "Czy jest otwarte w niedzielę?",
+      "phon": "yz yt oł-pen on san-dej",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "open",
+        "sunday"
+      ],
+      "accept": [
+        "open Sunday",
+        "open on Sunday"
+      ],
+      "replies": [
+        {
+          "en": "Yes, it is.",
+          "pl": "Tak, jest."
+        },
+        {
+          "en": "No, it is closed on Sunday.",
+          "pl": "Nie, w niedzielę jest zamknięte."
+        }
+      ],
+      "textHash": "6e0ca19ae5815693"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-07-godziny-dni.g01",
+      "en": "The bus is at ten.",
+      "pl": "Autobus jest o dziesiątej.",
+      "phon": "de bas yz et ten",
+      "textHash": "65cc8a73a4c40ce2"
+    },
+    {
+      "id": "a1-07-godziny-dni.g02",
+      "en": "The shop is open on Monday.",
+      "pl": "Sklep jest otwarty w poniedziałek.",
+      "phon": "de szop yz oł-pen on man-dej",
+      "textHash": "6f3fd8cb598be27f"
+    },
+    {
+      "id": "a1-07-godziny-dni.g03",
+      "en": "I am free in the evening.",
+      "pl": "Jestem wolny wieczorem.",
+      "phon": "aj em fri yn de iw-ning",
+      "textHash": "818945896b2a9929"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-07-godziny-dni.p02",
+      "hint": "The train is ..."
+    },
+    {
+      "item": "a1-07-godziny-dni.p04",
+      "hint": "A ticket for ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-07-godziny-dni.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "f4931995aed0b8d4"
+    },
+    {
+      "id": "a1-07-godziny-dni.d02",
+      "who": "learner",
+      "expect": [
+        "a1-07-godziny-dni.p04"
+      ],
+      "hint_pl": "Poproś o bilet na poniedziałek.",
+      "options": [
+        {
+          "item": "a1-07-godziny-dni.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-07-godziny-dni.p01",
+          "ok": false,
+          "feedback_pl": "To pytanie o godzinę. Tu zamawiasz bilet."
+        },
+        {
+          "item": "a1-07-godziny-dni.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o niedzielę. Ty chcesz jechać w poniedziałek."
+        }
+      ]
+    },
+    {
+      "id": "a1-07-godziny-dni.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Monday. Morning or evening?",
+      "pl": "Poniedziałek. Rano czy wieczorem?",
+      "textHash": "b5db10967baafaec"
+    },
+    {
+      "id": "a1-07-godziny-dni.d04",
+      "who": "learner",
+      "expect": [
+        "a1-07-godziny-dni.p05"
+      ],
+      "hint_pl": "Wybierz poranek.",
+      "options": [
+        {
+          "item": "a1-07-godziny-dni.p05",
+          "ok": true
+        },
+        {
+          "item": "a1-07-godziny-dni.p03",
+          "ok": false,
+          "feedback_pl": "Najpierw wybierz porę dnia, godzinę poznasz za chwilę."
+        },
+        {
+          "item": "a1-07-godziny-dni.p02",
+          "ok": false,
+          "feedback_pl": "Nie znasz jeszcze godziny pociągu. Odpowiedz „rano”."
+        }
+      ]
+    },
+    {
+      "id": "a1-07-godziny-dni.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here is your ticket. Monday morning.",
+      "pl": "Oto bilet. Poniedziałek rano.",
+      "textHash": "df771d41ce558b6a"
+    },
+    {
+      "id": "a1-07-godziny-dni.d06",
+      "who": "learner",
+      "expect": [
+        "a1-07-godziny-dni.p03"
+      ],
+      "hint_pl": "Zapytaj, o której jest pociąg.",
+      "options": [
+        {
+          "item": "a1-07-godziny-dni.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-07-godziny-dni.p06",
+          "ok": false,
+          "feedback_pl": "Niedziela nie ma tu znaczenia. Zapytaj o godzinę pociągu."
+        },
+        {
+          "item": "a1-07-godziny-dni.p05",
+          "ok": false,
+          "feedback_pl": "Pora dnia już wybrana. Teraz pytasz o godzinę."
+        }
+      ]
+    },
+    {
+      "id": "a1-07-godziny-dni.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "At nine o'clock.",
+      "pl": "O dziewiątej.",
+      "textHash": "aa64dfc48815d950"
+    },
+    {
+      "id": "a1-07-godziny-dni.d08",
+      "who": "learner",
+      "expect": [
+        "a1-07-godziny-dni.p02"
+      ],
+      "hint_pl": "Powtórz godzinę, żeby się upewnić.",
+      "options": [
+        {
+          "item": "a1-07-godziny-dni.p01",
+          "ok": false,
+          "feedback_pl": "Pytasz o aktualną godzinę. Tu powtarzasz godzinę pociągu."
+        },
+        {
+          "item": "a1-07-godziny-dni.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-07-godziny-dni.p04",
+          "ok": false,
+          "feedback_pl": "Bilet już masz. Powtórz godzinę pociągu."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-07-godziny-dni.p01",
+      "a1-07-godziny-dni.p02",
+      "a1-07-godziny-dni.p03",
+      "a1-07-godziny-dni.p04",
+      "a1-07-godziny-dni.p06"
+    ],
+    "rescue": "a1-07-godziny-dni.p03",
+    "tip_pl": "Poproś o zapisanie godziny i peronu na kartce. Pokazanie palcem na zegar też pomaga."
+  },
+  "external": {}
+}

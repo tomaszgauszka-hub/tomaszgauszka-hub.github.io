@@ -1,0 +1,390 @@
+{
+  "id": "b1-39-przeszlosc-nieregularna",
+  "level": "B1",
+  "order": 39,
+  "free": false,
+  "title_pl": "Przeszłość nieregularna: go, went",
+  "title_en": "Irregular past: go, went",
+  "situation": "Opowiadasz, co robiłeś wczoraj w mieście. Wiele czasowników zmienia całą formę, np. go zmienia się w went.",
+  "scene": "scene.library",
+  "grammar": "g-irregular-past",
+  "goals": [
+    "Umiem opowiedzieć, dokąd poszedłem i co kupiłem.",
+    "Umiem powiedzieć, co zobaczyłem i co zjadłem.",
+    "Umiem powiedzieć, że coś zostawiłem albo że wsiadłem do złego pociągu.",
+    "Umiem rozpoznać formy go - went, buy - bought, see - saw."
+  ],
+  "vocab": [
+    {
+      "id": "b1-39-przeszlosc-nieregularna.w01",
+      "en": "went",
+      "pl": "poszedłem/poszłam (go)",
+      "phon": "łent",
+      "sprite": "obj.footsteps",
+      "category": "podstawy",
+      "textHash": "bd7e83102fa3e6aa"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.w02",
+      "en": "bought",
+      "pl": "kupiłem/kupiłam (buy)",
+      "phon": "bot",
+      "sprite": "obj.bag",
+      "category": "podstawy",
+      "textHash": "39deaf7caa6bbb32"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.w03",
+      "en": "saw",
+      "pl": "zobaczyłem/zobaczyłam (see)",
+      "phon": "so",
+      "sprite": "obj.eye",
+      "category": "podstawy",
+      "textHash": "dfc1a1888f01d947"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.w04",
+      "en": "ate",
+      "pl": "zjadłem/zjadłam (eat)",
+      "phon": "et",
+      "sprite": "obj.plate",
+      "category": "podstawy",
+      "textHash": "6983e434cc382a05"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.w05",
+      "en": "took",
+      "pl": "wziąłem/wzięłam (take)",
+      "phon": "tuk",
+      "sprite": "obj.camera",
+      "category": "podstawy",
+      "textHash": "e0a6230e370d20de"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.w06",
+      "en": "had",
+      "pl": "miałem/miałam, wypiłem (have)",
+      "phon": "hed",
+      "sprite": "obj.coffee",
+      "category": "podstawy",
+      "textHash": "e02a753f0c060173"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-39-przeszlosc-nieregularna.p01",
+      "en": "Yesterday I went to the old town.",
+      "pl": "Wczoraj poszedłem do starego miasta.",
+      "phon": "jes-te-dej aj łent tu di ołd tałn",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "went",
+        "town"
+      ],
+      "accept": [
+        "I went to town",
+        "I go to the old town yesterday",
+        "yesterday I go to the old town"
+      ],
+      "textHash": "9566653a209ffef0"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.p02",
+      "en": "I bought a ticket at the station.",
+      "pl": "Kupiłem bilet na dworcu.",
+      "phon": "aj bot e ty-kyt et de stej-szyn",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "bought",
+        "ticket"
+      ],
+      "accept": [
+        "I buyed a ticket",
+        "I buy a ticket yesterday",
+        "bought ticket"
+      ],
+      "textHash": "da787a752144cf08"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.p03",
+      "en": "We saw a beautiful church.",
+      "pl": "Zobaczyliśmy piękny kościół.",
+      "phon": "ły so e bju-ty-ful czecz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "saw",
+        "church"
+      ],
+      "accept": [
+        "we seed a church",
+        "we see a church yesterday",
+        "saw church"
+      ],
+      "textHash": "af542764d5236ec8"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.p04",
+      "en": "I left my bag on the bus.",
+      "pl": "Zostawiłem torbę w autobusie.",
+      "phon": "aj left maj beg on de bas",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "left",
+        "bag"
+      ],
+      "accept": [
+        "I leaved my bag",
+        "left bag on the bus",
+        "I leave my bag on the bus"
+      ],
+      "replies": [
+        {
+          "en": "Which bus was it?",
+          "pl": "Który to był autobus?"
+        },
+        {
+          "en": "What time was it?",
+          "pl": "O której to było?"
+        },
+        {
+          "en": "We will check for you.",
+          "pl": "Sprawdzimy to dla Pana/Pani."
+        }
+      ],
+      "textHash": "0fb7ada0f9a4d453"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.p05",
+      "en": "I took the wrong train.",
+      "pl": "Wsiadłem do złego pociągu.",
+      "phon": "aj tuk de rong trejn",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "took",
+        "train"
+      ],
+      "accept": [
+        "I taked the wrong train",
+        "wrong train",
+        "I take the wrong train"
+      ],
+      "replies": [
+        {
+          "en": "Do not worry. Take the next one.",
+          "pl": "Proszę się nie martwić. Proszę wsiąść do następnego."
+        },
+        {
+          "en": "Where do you want to go?",
+          "pl": "Dokąd chce Pan/Pani jechać?"
+        }
+      ],
+      "textHash": "407ee6c65c903e1b"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.p06",
+      "en": "I had a coffee and I ate a cake.",
+      "pl": "Wypiłem kawę i zjadłem ciastko.",
+      "phon": "aj hed e ko-fi end aj et e kejk",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "coffee",
+        "cake"
+      ],
+      "accept": [
+        "I had coffee and cake",
+        "I eated a cake",
+        "coffee and cake"
+      ],
+      "textHash": "4423e4493cf22f3f"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-39-przeszlosc-nieregularna.g01",
+      "en": "Today I go to the market.",
+      "pl": "Dziś idę na targ.",
+      "phon": "tu-dej aj goł tu de ma-kyt",
+      "textHash": "b260c0844aa856c4"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.g02",
+      "en": "Yesterday I went to the market.",
+      "pl": "Wczoraj poszedłem na targ.",
+      "phon": "jes-te-dej aj łent tu de ma-kyt",
+      "textHash": "4f31e30f6a1c7719"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.g03",
+      "en": "Yesterday I saw a nice shop.",
+      "pl": "Wczoraj zobaczyłem ładny sklep.",
+      "phon": "jes-te-dej aj so e najs szop",
+      "textHash": "d0a25ca88c7f2293"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-39-przeszlosc-nieregularna.p01",
+      "hint": "Yesterday I went ..."
+    },
+    {
+      "item": "b1-39-przeszlosc-nieregularna.p03",
+      "hint": "We saw a ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. What did you do yesterday?",
+      "pl": "Dzień dobry. Co Pan/Pani robił(a) wczoraj?",
+      "textHash": "de45b662ecfabbb7"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d02",
+      "who": "learner",
+      "expect": [
+        "b1-39-przeszlosc-nieregularna.p01"
+      ],
+      "hint_pl": "Powiedz, że wczoraj poszedłeś do starego miasta.",
+      "options": [
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p06",
+          "ok": false,
+          "feedback_pl": "Jedzenie opowiesz za chwilę. Teraz powiedz, dokąd poszedłeś."
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p03",
+          "ok": false,
+          "feedback_pl": "Najpierw powiedz, dokąd poszedłeś. Zabytki opowiesz potem."
+        }
+      ]
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Nice! What did you see?",
+      "pl": "Świetnie! Co Pan/Pani zobaczył(a)?",
+      "textHash": "2ea06249c85514b6"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d04",
+      "who": "learner",
+      "expect": [
+        "b1-39-przeszlosc-nieregularna.p03"
+      ],
+      "hint_pl": "Powiedz, że zobaczyliście piękny kościół.",
+      "options": [
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p02",
+          "ok": false,
+          "feedback_pl": "Bilet kupiłeś, ale pytają, co zobaczyłeś."
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p01",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz powiedz, co zobaczyłeś."
+        }
+      ]
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "And did you eat something?",
+      "pl": "A czy coś Pan/Pani zjadł(a)?",
+      "textHash": "cb16e8e9caefa93d"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d06",
+      "who": "learner",
+      "expect": [
+        "b1-39-przeszlosc-nieregularna.p06"
+      ],
+      "hint_pl": "Powiedz, że wypiłeś kawę i zjadłeś ciastko.",
+      "options": [
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p06",
+          "ok": true
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p03",
+          "ok": false,
+          "feedback_pl": "Kościół już opisałeś. Teraz mowa o jedzeniu."
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p05",
+          "ok": false,
+          "feedback_pl": "Pociąg to inna historia. Teraz mowa o jedzeniu."
+        }
+      ]
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Did you have any problems?",
+      "pl": "Czy były jakieś kłopoty?",
+      "textHash": "cc14ced64e1f75e0"
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna.d08",
+      "who": "learner",
+      "expect": [
+        "b1-39-przeszlosc-nieregularna.p04"
+      ],
+      "hint_pl": "Powiedz, że zostawiłeś torbę w autobusie.",
+      "options": [
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p05",
+          "ok": false,
+          "feedback_pl": "Zły pociąg to inny kłopot. Tu zostawiłeś torbę."
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p02",
+          "ok": false,
+          "feedback_pl": "To nie jest kłopot. Powiedz, co zgubiłeś."
+        },
+        {
+          "item": "b1-39-przeszlosc-nieregularna.p04",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-39-przeszlosc-nieregularna.p01",
+      "b1-39-przeszlosc-nieregularna.p03",
+      "b1-39-przeszlosc-nieregularna.p04",
+      "b1-39-przeszlosc-nieregularna.p05",
+      "b1-39-przeszlosc-nieregularna.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Nie znasz formy przeszłej? Powiedz \"yesterday\" i podaj zwykłą formę, np. I go. Zrozumieją Cię."
+  },
+  "external": {
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "id": "a2-24-problem-w-pokoju",
+  "level": "A2",
+  "order": 24,
+  "free": false,
+  "title_pl": "Problem w pokoju",
+  "title_en": "A problem in the room",
+  "situation": "W pokoju hotelowym coś nie działa albo czegoś brakuje. Dzwonisz albo idziesz do recepcji.",
+  "scene": "scene.hotel-room",
+  "grammar": "g-there-is",
+  "goals": [
+    "Umiem powiedzieć, że w pokoju jest problem.",
+    "Umiem powiedzieć, czego nie ma, np. ciepłej wody.",
+    "Umiem poprosić, żeby ktoś przyszedł.",
+    "Umiem zapytać o zmianę pokoju."
+  ],
+  "vocab": [
+    {
+      "id": "a2-24-problem-w-pokoju.w01",
+      "en": "towel",
+      "pl": "ręcznik",
+      "phon": "tał-el",
+      "sprite": "obj.towel",
+      "category": "hotel",
+      "textHash": "10ca50a8a7148afd"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.w02",
+      "en": "shower",
+      "pl": "prysznic",
+      "phon": "szał-e",
+      "sprite": "obj.shower",
+      "category": "hotel",
+      "textHash": "528159b45697166b"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.w03",
+      "en": "window",
+      "pl": "okno",
+      "phon": "łyn-doł",
+      "sprite": "obj.window",
+      "category": "hotel",
+      "textHash": "44ff7b02c80d38b2"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.w04",
+      "en": "heating",
+      "pl": "ogrzewanie",
+      "phon": "hi-ting",
+      "sprite": "obj.heating",
+      "category": "hotel",
+      "textHash": "f79e5dd024261a8b"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.w05",
+      "en": "key",
+      "pl": "klucz",
+      "phon": "ki",
+      "sprite": "obj.key",
+      "category": "hotel",
+      "textHash": "2c70e12b7a0646f9"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.w06",
+      "en": "Wi-Fi",
+      "pl": "Wi-Fi",
+      "phon": "łaj-faj",
+      "sprite": "obj.wifi",
+      "category": "hotel",
+      "textHash": "337253f2e8d4d14a"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-24-problem-w-pokoju.p01",
+      "en": "There is a problem in my room.",
+      "pl": "Jest problem w moim pokoju.",
+      "phon": "der yz e prob-lem yn maj rum",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "problem",
+        "room"
+      ],
+      "accept": [
+        "problem in my room",
+        "problem room"
+      ],
+      "textHash": "6fc65f10231d6614"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.p02",
+      "en": "There is no hot water.",
+      "pl": "Nie ma ciepłej wody.",
+      "phon": "der yz noł hot ło-te",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "no",
+        "hot",
+        "water"
+      ],
+      "accept": [
+        "no hot water",
+        "no water"
+      ],
+      "replies": [
+        {
+          "en": "I am sorry. I will send someone.",
+          "pl": "Przepraszam. Wyślę kogoś."
+        },
+        {
+          "en": "One moment, please.",
+          "pl": "Chwileczkę, proszę."
+        },
+        {
+          "en": "I will check.",
+          "pl": "Sprawdzę."
+        }
+      ],
+      "textHash": "147fa8bd9725dccc"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.p03",
+      "en": "There are no towels.",
+      "pl": "Nie ma ręczników.",
+      "phon": "der a noł tał-elz",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "no",
+        "towels"
+      ],
+      "accept": [
+        "no towels",
+        "no towel"
+      ],
+      "textHash": "aca7b7ac2eabe0d5"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.p04",
+      "en": "The heating does not work.",
+      "pl": "Ogrzewanie nie działa.",
+      "phon": "de hi-ting daz not łek",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "heating",
+        "work"
+      ],
+      "accept": [
+        "heating not work",
+        "heating no work"
+      ],
+      "textHash": "717bc648579f8b3a"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.p05",
+      "en": "Please send someone now.",
+      "pl": "Proszę przysłać kogoś teraz.",
+      "phon": "pliz send sam-łan nał",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "send",
+        "someone"
+      ],
+      "accept": [
+        "send someone",
+        "someone please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Someone will come in ten minutes.",
+          "pl": "Ktoś przyjdzie za dziesięć minut."
+        }
+      ],
+      "textHash": "c6fb95b8fd5114c5"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.p06",
+      "en": "Can I change my room?",
+      "pl": "Czy mogę zmienić pokój?",
+      "phon": "ken aj czejndż maj rum",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "change",
+        "room"
+      ],
+      "accept": [
+        "change room",
+        "change my room"
+      ],
+      "replies": [
+        {
+          "en": "Yes, let me check.",
+          "pl": "Tak, sprawdzę."
+        },
+        {
+          "en": "Sorry, the hotel is full.",
+          "pl": "Przepraszam, hotel jest pełny."
+        }
+      ],
+      "textHash": "c4954907a1b6dec7"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-24-problem-w-pokoju.g01",
+      "en": "There is a problem.",
+      "pl": "Jest problem.",
+      "phon": "der yz e prob-lem",
+      "textHash": "2b5652405df1d6af"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.g02",
+      "en": "There are two beds.",
+      "pl": "Są dwa łóżka.",
+      "phon": "der a tu bedz",
+      "textHash": "1f31dc2e25b6a9e2"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.g03",
+      "en": "There is no soap.",
+      "pl": "Nie ma mydła.",
+      "phon": "der yz noł sołp",
+      "textHash": "9f07175f54140c3a"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-24-problem-w-pokoju.p01",
+      "hint": "There is a problem ..."
+    },
+    {
+      "item": "a2-24-problem-w-pokoju.p02",
+      "hint": "There is no ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-24-problem-w-pokoju.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Reception. How can I help?",
+      "pl": "Recepcja. W czym mogę pomóc?",
+      "textHash": "68ecf74daee12b42"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.d02",
+      "who": "learner",
+      "expect": [
+        "a2-24-problem-w-pokoju.p01"
+      ],
+      "hint_pl": "Powiedz, że w pokoju jest problem.",
+      "options": [
+        {
+          "item": "a2-24-problem-w-pokoju.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-24-problem-w-pokoju.p05",
+          "ok": false,
+          "feedback_pl": "Najpierw powiedz, co się stało. Dopiero potem proś o pomoc."
+        },
+        {
+          "item": "a2-05-lotnisko.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie o wyjście do samolotu jest z lotniska."
+        }
+      ]
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "What is the problem?",
+      "pl": "Jaki to problem?",
+      "textHash": "94e48017c0f3d75e"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.d04",
+      "who": "learner",
+      "expect": [
+        "a2-24-problem-w-pokoju.p02"
+      ],
+      "hint_pl": "Powiedz, że nie ma ciepłej wody.",
+      "options": [
+        {
+          "item": "a2-24-problem-w-pokoju.p03",
+          "ok": false,
+          "feedback_pl": "Ręczniki to inny kłopot. Tu chodzi o ciepłą wodę."
+        },
+        {
+          "item": "a2-24-problem-w-pokoju.p04",
+          "ok": false,
+          "feedback_pl": "Ogrzewanie to coś innego. Tu brakuje ciepłej wody."
+        },
+        {
+          "item": "a2-24-problem-w-pokoju.p02",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am sorry. We can send someone in an hour.",
+      "pl": "Przepraszam. Możemy kogoś przysłać za godzinę.",
+      "textHash": "109cfa97115c2c49"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.d06",
+      "who": "learner",
+      "expect": [
+        "a2-24-problem-w-pokoju.p06"
+      ],
+      "hint_pl": "Za godzinę to długo. Zapytaj, czy możesz zmienić pokój.",
+      "options": [
+        {
+          "item": "a2-24-problem-w-pokoju.p06",
+          "ok": true
+        },
+        {
+          "item": "a2-24-problem-w-pokoju.p01",
+          "ok": false,
+          "feedback_pl": "O problemie już powiedziałeś. Teraz poproś o inne rozwiązanie."
+        },
+        {
+          "item": "a2-09-restauracja.p02",
+          "ok": false,
+          "feedback_pl": "Menu jest w restauracji."
+        }
+      ]
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Sorry, the hotel is full. I can send someone now.",
+      "pl": "Przepraszam, hotel jest pełny. Mogę kogoś przysłać od razu.",
+      "textHash": "b6d253ea58aac6f6"
+    },
+    {
+      "id": "a2-24-problem-w-pokoju.d08",
+      "who": "learner",
+      "expect": [
+        "a2-24-problem-w-pokoju.p05"
+      ],
+      "hint_pl": "Poproś, żeby ktoś przyszedł teraz.",
+      "options": [
+        {
+          "item": "a2-24-problem-w-pokoju.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-24-problem-w-pokoju.p06",
+          "ok": false,
+          "feedback_pl": "O zmianę pokoju już pytałeś. Hotel jest pełny."
+        },
+        {
+          "item": "a2-24-problem-w-pokoju.p03",
+          "ok": false,
+          "feedback_pl": "Teraz chodzi o to, żeby ktoś przyszedł naprawić wodę."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-24-problem-w-pokoju.p01",
+      "a2-24-problem-w-pokoju.p02",
+      "a2-24-problem-w-pokoju.p03",
+      "a2-24-problem-w-pokoju.p04",
+      "a2-24-problem-w-pokoju.p06"
+    ],
+    "rescue": "a2-24-problem-w-pokoju.p05",
+    "tip_pl": "Jeśli brakuje słów, pokaż palcem na to, co nie działa, i powiedz „No” plus nazwę rzeczy. Na przykład „No water”."
+  },
+  "external": {
+    "a2-05-lotnisko.p03": {
+      "id": "a2-05-lotnisko.p03",
+      "en": "Where is gate twelve?",
+      "pl": "Gdzie jest wyjście numer dwanaście?",
+      "phon": "łer yz gejt tłelw",
+      "textHash": "1652550a05765fa6"
+    },
+    "a2-09-restauracja.p02": {
+      "id": "a2-09-restauracja.p02",
+      "en": "Can I see the menu?",
+      "pl": "Czy mogę zobaczyć menu?",
+      "phon": "ken aj si de me-nju",
+      "textHash": "e78f6ac2f7557b5b"
+    }
+  }
+}

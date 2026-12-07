@@ -1,0 +1,382 @@
+{
+  "id": "b1-50-wymeldowanie",
+  "level": "B1",
+  "order": 50,
+  "free": false,
+  "title_pl": "Wymeldowanie i pożegnanie",
+  "title_en": "Checking out and saying goodbye",
+  "situation": "Kończysz pobyt w hotelu. Wymeldowujesz się, płacisz rachunek, prosisz o taksówkę i żegnasz się.",
+  "scene": "scene.hotel-lobby",
+  "grammar": "g-present-perfect",
+  "goals": [
+    "Umiem powiedzieć, że chcę się wymeldować.",
+    "Umiem powiedzieć, że nie korzystałem z minibarku.",
+    "Umiem poprosić o rachunek i taksówkę.",
+    "Umiem podziękować za miły pobyt."
+  ],
+  "vocab": [
+    {
+      "id": "b1-50-wymeldowanie.w01",
+      "en": "bill",
+      "pl": "rachunek",
+      "phon": "byl",
+      "sprite": "obj.bill",
+      "category": "hotel",
+      "textHash": "623210167553939c"
+    },
+    {
+      "id": "b1-50-wymeldowanie.w02",
+      "en": "receipt",
+      "pl": "paragon, potwierdzenie",
+      "phon": "ry-sit",
+      "sprite": "obj.receipt",
+      "category": "hotel",
+      "textHash": "6f32860910ca0fb2"
+    },
+    {
+      "id": "b1-50-wymeldowanie.w03",
+      "en": "key card",
+      "pl": "karta do pokoju",
+      "phon": "ki kad",
+      "sprite": "obj.key-card",
+      "category": "hotel",
+      "textHash": "47edce64a7b2bdeb"
+    },
+    {
+      "id": "b1-50-wymeldowanie.w04",
+      "en": "taxi",
+      "pl": "taksówka",
+      "phon": "tek-si",
+      "sprite": "obj.taxi",
+      "category": "hotel",
+      "textHash": "12796d3d5f4e1323"
+    },
+    {
+      "id": "b1-50-wymeldowanie.w05",
+      "en": "minibar",
+      "pl": "minibarek",
+      "phon": "my-ni-ba",
+      "sprite": "obj.minibar",
+      "category": "hotel",
+      "textHash": "9dfb2328da1bbbec"
+    },
+    {
+      "id": "b1-50-wymeldowanie.w06",
+      "en": "reception",
+      "pl": "recepcja",
+      "phon": "ri-sep-szyn",
+      "sprite": "place.reception",
+      "category": "hotel",
+      "textHash": "066a4a70376da00e"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-50-wymeldowanie.p01",
+      "en": "I would like to check out, please.",
+      "pl": "Chciałbym się wymeldować.",
+      "phon": "aj łud lajk tu czek ałt, pliz",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "check",
+        "out"
+      ],
+      "accept": [
+        "check out please",
+        "I want to check out"
+      ],
+      "replies": [
+        {
+          "en": "Certainly. What is your room number?",
+          "pl": "Oczywiście. Jaki jest numer pokoju?"
+        },
+        {
+          "en": "Can I have your key card?",
+          "pl": "Poproszę kartę do pokoju."
+        }
+      ],
+      "textHash": "7b9f83f693d3a7d3"
+    },
+    {
+      "id": "b1-50-wymeldowanie.p02",
+      "en": "I have not used the minibar.",
+      "pl": "Nie korzystałem z minibarku.",
+      "phon": "aj hew not juzd de my-ni-ba",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "used",
+        "minibar"
+      ],
+      "accept": [
+        "not used minibar",
+        "no minibar"
+      ],
+      "textHash": "ddf7a692b2761bb4"
+    },
+    {
+      "id": "b1-50-wymeldowanie.p03",
+      "en": "Could I have a receipt, please?",
+      "pl": "Czy mogę prosić o potwierdzenie zapłaty?",
+      "phon": "kud aj hew e ry-sit, pliz",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "receipt"
+      ],
+      "accept": [
+        "receipt please",
+        "I need a receipt"
+      ],
+      "replies": [
+        {
+          "en": "Of course. Paper or email?",
+          "pl": "Oczywiście. Papierowe czy e-mailem?"
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        }
+      ],
+      "textHash": "336ed584d4b0d376"
+    },
+    {
+      "id": "b1-50-wymeldowanie.p04",
+      "en": "We have enjoyed our stay very much.",
+      "pl": "Pobyt bardzo nam się podobał.",
+      "phon": "łi hew yn-dżojd ał stej we-ri macz",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "enjoyed",
+        "stay"
+      ],
+      "accept": [
+        "enjoyed our stay",
+        "we enjoyed stay"
+      ],
+      "textHash": "015e1d39e620199d"
+    },
+    {
+      "id": "b1-50-wymeldowanie.p05",
+      "en": "Could you call a taxi for me?",
+      "pl": "Czy może Pan/Pani zamówić dla mnie taksówkę?",
+      "phon": "kud ju kol e tek-si fo mi",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "call",
+        "taxi"
+      ],
+      "accept": [
+        "call a taxi",
+        "taxi please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course. When do you need it?",
+          "pl": "Tak, oczywiście. Na którą?"
+        },
+        {
+          "en": "It will be here in ten minutes.",
+          "pl": "Będzie za dziesięć minut."
+        }
+      ],
+      "textHash": "0b8bbccc6e941f6f"
+    },
+    {
+      "id": "b1-50-wymeldowanie.p06",
+      "en": "Can I leave my luggage here until four?",
+      "pl": "Czy mogę zostawić tu bagaż do czwartej?",
+      "phon": "ken aj liw maj la-gydż hijer an-tyl fo",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "leave",
+        "luggage",
+        "four"
+      ],
+      "accept": [
+        "leave luggage here",
+        "leave my bag"
+      ],
+      "textHash": "f0953becfc395ec1"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-50-wymeldowanie.g01",
+      "en": "I have packed my bags.",
+      "pl": "Spakowałem walizki.",
+      "phon": "aj hew pekt maj begz",
+      "textHash": "9616a05026c7f0a4"
+    },
+    {
+      "id": "b1-50-wymeldowanie.g02",
+      "en": "She has paid the bill.",
+      "pl": "Ona zapłaciła rachunek.",
+      "phon": "szi hez pejd de byl",
+      "textHash": "662d5fc0db229b6b"
+    },
+    {
+      "id": "b1-50-wymeldowanie.g03",
+      "en": "Have you checked the room?",
+      "pl": "Czy sprawdził Pan/Pani pokój?",
+      "phon": "hew ju czekt de rum",
+      "textHash": "e1659bd507111437"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-50-wymeldowanie.p01",
+      "hint": "I would like to ..."
+    },
+    {
+      "item": "b1-50-wymeldowanie.p05",
+      "hint": "Could you call ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-50-wymeldowanie.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. How can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "021de5c1f16f59f0"
+    },
+    {
+      "id": "b1-50-wymeldowanie.d02",
+      "who": "learner",
+      "expect": [
+        "b1-50-wymeldowanie.p01"
+      ],
+      "hint_pl": "Powiedz, że chcesz się wymeldować.",
+      "options": [
+        {
+          "item": "b1-50-wymeldowanie.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-50-wymeldowanie.p05",
+          "ok": false,
+          "feedback_pl": "Taksówka jest na koniec. Najpierw się wymelduj."
+        },
+        {
+          "item": "b1-50-wymeldowanie.p03",
+          "ok": false,
+          "feedback_pl": "Potwierdzenie dostaniesz po zapłacie. Najpierw się wymelduj."
+        }
+      ]
+    },
+    {
+      "id": "b1-50-wymeldowanie.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Certainly. Have you used the minibar?",
+      "pl": "Oczywiście. Czy korzystał Pan/Pani z minibarku?",
+      "textHash": "958eaafeae16ec07"
+    },
+    {
+      "id": "b1-50-wymeldowanie.d04",
+      "who": "learner",
+      "expect": [
+        "b1-50-wymeldowanie.p02"
+      ],
+      "hint_pl": "Powiedz, że nie korzystałeś z minibarku.",
+      "options": [
+        {
+          "item": "b1-50-wymeldowanie.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-50-wymeldowanie.p04",
+          "ok": false,
+          "feedback_pl": "Podziękowanie jest miłe, ale teraz pytają o minibarek."
+        },
+        {
+          "item": "b1-50-wymeldowanie.p06",
+          "ok": false,
+          "feedback_pl": "Bagaż to inny temat. Odpowiedz o minibarek."
+        }
+      ]
+    },
+    {
+      "id": "b1-50-wymeldowanie.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Thank you. Everything is fine. Here is your bill. Would you like a receipt?",
+      "pl": "Dziękuję. Wszystko w porządku. Oto rachunek. Czy podać potwierdzenie?",
+      "textHash": "9ad326c7a1bc99c6"
+    },
+    {
+      "id": "b1-50-wymeldowanie.d06",
+      "who": "learner",
+      "expect": [
+        "b1-50-wymeldowanie.p03"
+      ],
+      "hint_pl": "Poproś o potwierdzenie zapłaty.",
+      "options": [
+        {
+          "item": "b1-50-wymeldowanie.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-50-wymeldowanie.p02",
+          "ok": false,
+          "feedback_pl": "O minibarek już odpowiedziałeś. Teraz odpowiedz o potwierdzenie."
+        },
+        {
+          "item": "b1-50-wymeldowanie.p05",
+          "ok": false,
+          "feedback_pl": "Taksówka za chwilę. Teraz odpowiedz o potwierdzenie."
+        }
+      ]
+    },
+    {
+      "id": "b1-50-wymeldowanie.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. I hope you enjoyed your stay.",
+      "pl": "Oczywiście. Mam nadzieję, że pobyt się udał.",
+      "textHash": "c40865b6daa8792b"
+    },
+    {
+      "id": "b1-50-wymeldowanie.d08",
+      "who": "learner",
+      "expect": [
+        "b1-50-wymeldowanie.p04"
+      ],
+      "hint_pl": "Powiedz, że pobyt bardzo Ci się podobał.",
+      "options": [
+        {
+          "item": "b1-50-wymeldowanie.p01",
+          "ok": false,
+          "feedback_pl": "Już się wymeldowałeś. Teraz podziękuj za pobyt."
+        },
+        {
+          "item": "b1-50-wymeldowanie.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-50-wymeldowanie.p06",
+          "ok": false,
+          "feedback_pl": "Pytanie o bagaż jest dobre, ale tu odpowiedz o pobyt."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-50-wymeldowanie.p01",
+      "b1-50-wymeldowanie.p02",
+      "b1-50-wymeldowanie.p03",
+      "b1-50-wymeldowanie.p04",
+      "b1-50-wymeldowanie.p05"
+    ],
+    "rescue": "b1-50-wymeldowanie.p06",
+    "tip_pl": "Sprawdź rachunek przed zapłatą. Zapytaj o taksówkę wcześniej, zwłaszcza rano, kiedy wielu gości wyjeżdża."
+  },
+  "external": {}
+}

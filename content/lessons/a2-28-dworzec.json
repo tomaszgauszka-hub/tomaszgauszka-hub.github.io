@@ -1,0 +1,396 @@
+{
+  "id": "a2-28-dworzec",
+  "level": "A2",
+  "order": 28,
+  "free": false,
+  "title_pl": "Dworzec kolejowy",
+  "title_en": "At the train station",
+  "situation": "Jesteś na dworcu i kupujesz bilet na pociąg. Pytasz o godzinę, peron i czas podróży.",
+  "scene": "scene.station",
+  "grammar": "g-question-words",
+  "goals": [
+    "Umiem zapytać o cenę biletu w obie strony.",
+    "Umiem zapytać, o której odjeżdża pociąg.",
+    "Umiem zapytać, z którego peronu jedzie pociąg.",
+    "Umiem zapytać, ile trwa podróż."
+  ],
+  "vocab": [
+    {
+      "id": "a2-28-dworzec.w01",
+      "en": "train",
+      "pl": "pociąg",
+      "phon": "trejn",
+      "sprite": "obj.train",
+      "category": "transport",
+      "textHash": "116f54c41d0405db"
+    },
+    {
+      "id": "a2-28-dworzec.w02",
+      "en": "platform",
+      "pl": "peron",
+      "phon": "plet-fom",
+      "sprite": "place.platform",
+      "category": "transport",
+      "textHash": "d294fcce0cc88587"
+    },
+    {
+      "id": "a2-28-dworzec.w03",
+      "en": "ticket",
+      "pl": "bilet",
+      "phon": "ty-kit",
+      "sprite": "obj.ticket",
+      "category": "transport",
+      "textHash": "14069429150abcbf"
+    },
+    {
+      "id": "a2-28-dworzec.w04",
+      "en": "timetable",
+      "pl": "rozkład jazdy",
+      "phon": "tajm-tej-bl",
+      "sprite": "obj.timetable",
+      "category": "transport",
+      "us_en": "schedule",
+      "textHash": "f09390ae1c6aed06"
+    },
+    {
+      "id": "a2-28-dworzec.w05",
+      "en": "ticket office",
+      "pl": "kasa biletowa",
+      "phon": "ty-kit o-fys",
+      "sprite": "place.ticket-office",
+      "category": "transport",
+      "textHash": "b27f95179ae0d91b"
+    },
+    {
+      "id": "a2-28-dworzec.w06",
+      "en": "seat",
+      "pl": "miejsce siedzące",
+      "phon": "sit",
+      "sprite": "obj.seat",
+      "category": "transport",
+      "textHash": "5d2c13d6f9fa4211"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-28-dworzec.p01",
+      "en": "Which platform is the London train?",
+      "pl": "Z którego peronu jedzie pociąg do Londynu?",
+      "phon": "łycz plet-fom yz de lan-den trejn",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "which",
+        "platform",
+        "train"
+      ],
+      "accept": [
+        "which platform",
+        "platform London train"
+      ],
+      "replies": [
+        {
+          "en": "Platform four, over there.",
+          "pl": "Peron czwarty, tam."
+        },
+        {
+          "en": "Platform two. Follow the signs.",
+          "pl": "Peron drugi. Proszę iść za znakami."
+        }
+      ],
+      "textHash": "9960d30e11646e8e"
+    },
+    {
+      "id": "a2-28-dworzec.p02",
+      "en": "What time does the train leave?",
+      "pl": "O której odjeżdża pociąg?",
+      "phon": "łot tajm daz de trejn liw",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "time",
+        "train",
+        "leave"
+      ],
+      "accept": [
+        "what time train",
+        "train leave"
+      ],
+      "textHash": "d2ab7e3ff8170a00"
+    },
+    {
+      "id": "a2-28-dworzec.p03",
+      "en": "Where can I buy a ticket?",
+      "pl": "Gdzie mogę kupić bilet?",
+      "phon": "łe ken aj baj e ty-kit",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "where",
+        "buy",
+        "ticket"
+      ],
+      "accept": [
+        "where buy ticket",
+        "buy ticket"
+      ],
+      "replies": [
+        {
+          "en": "At the ticket office.",
+          "pl": "W kasie biletowej."
+        },
+        {
+          "en": "At the machine, over there.",
+          "pl": "W automacie, tam."
+        }
+      ],
+      "textHash": "72e50eedc2559024"
+    },
+    {
+      "id": "a2-28-dworzec.p04",
+      "en": "How much is a return ticket?",
+      "pl": "Ile kosztuje bilet w obie strony?",
+      "phon": "hał macz yz e ry-ten ty-kit",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "how",
+        "much",
+        "return",
+        "ticket"
+      ],
+      "accept": [
+        "how much return",
+        "return ticket"
+      ],
+      "textHash": "d695412e3ce12255"
+    },
+    {
+      "id": "a2-28-dworzec.p05",
+      "en": "How long does it take?",
+      "pl": "Ile to trwa?",
+      "phon": "hał long daz yt tejk",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "how",
+        "long"
+      ],
+      "accept": [
+        "how long",
+        "how long take"
+      ],
+      "textHash": "44b2c28d82caefdf"
+    },
+    {
+      "id": "a2-28-dworzec.p06",
+      "en": "Who can help me, please?",
+      "pl": "Kto może mi pomóc?",
+      "phon": "hu ken help mi, pliz",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "who",
+        "help"
+      ],
+      "accept": [
+        "who help",
+        "who help me"
+      ],
+      "replies": [
+        {
+          "en": "Yes, what do you need?",
+          "pl": "Tak, czego Pan/Pani potrzebuje?"
+        },
+        {
+          "en": "Ask at the ticket office.",
+          "pl": "Proszę zapytać w kasie biletowej."
+        }
+      ],
+      "textHash": "2888edef60a331cb"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-28-dworzec.g01",
+      "en": "What time is the train?",
+      "pl": "O której jest pociąg?",
+      "phon": "łot tajm yz de trejn",
+      "textHash": "b712acb8d881cc37"
+    },
+    {
+      "id": "a2-28-dworzec.g02",
+      "en": "Where is the platform?",
+      "pl": "Gdzie jest peron?",
+      "phon": "łer yz de plet-fom",
+      "textHash": "db543681e03726ad"
+    },
+    {
+      "id": "a2-28-dworzec.g03",
+      "en": "Which train goes to Oxford?",
+      "pl": "Który pociąg jedzie do Oksfordu?",
+      "phon": "łycz trejn gołz tu ok-sfed",
+      "textHash": "c90600c0bbb52034"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-28-dworzec.p04",
+      "hint": "How much is a ..."
+    },
+    {
+      "item": "a2-28-dworzec.p02",
+      "hint": "What time does ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-28-dworzec.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Where to?",
+      "pl": "Dzień dobry. Dokąd?",
+      "textHash": "65a26a71a59a7ae0"
+    },
+    {
+      "id": "a2-28-dworzec.d02",
+      "who": "learner",
+      "expect": [
+        "a2-28-dworzec.p04"
+      ],
+      "hint_pl": "Zapytaj o cenę biletu w obie strony.",
+      "options": [
+        {
+          "item": "a2-28-dworzec.p03",
+          "ok": false,
+          "feedback_pl": "Jesteś już przy kasie. Zapytaj o cenę."
+        },
+        {
+          "item": "a2-28-dworzec.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-28-dworzec.p06",
+          "ok": false,
+          "feedback_pl": "Pracownik kasy już Ci pomaga. Zapytaj o cenę."
+        }
+      ]
+    },
+    {
+      "id": "a2-28-dworzec.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "To London? It is thirty pounds.",
+      "pl": "Do Londynu? Trzydzieści funtów.",
+      "textHash": "ff616d77c9d6d99b"
+    },
+    {
+      "id": "a2-28-dworzec.d04",
+      "who": "learner",
+      "expect": [
+        "a2-28-dworzec.p02"
+      ],
+      "hint_pl": "Zapytaj, o której odjeżdża pociąg.",
+      "options": [
+        {
+          "item": "a2-28-dworzec.p01",
+          "ok": false,
+          "feedback_pl": "Peron za chwilę. Najpierw zapytaj o godzinę."
+        },
+        {
+          "item": "a2-28-dworzec.p05",
+          "ok": false,
+          "feedback_pl": "Czas podróży przyda się później. Najpierw godzina odjazdu."
+        },
+        {
+          "item": "a2-28-dworzec.p02",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-28-dworzec.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "At ten fifteen.",
+      "pl": "O dziesiątej piętnaście.",
+      "textHash": "e2a2144f522c5ed2"
+    },
+    {
+      "id": "a2-28-dworzec.d06",
+      "who": "learner",
+      "expect": [
+        "a2-28-dworzec.p01"
+      ],
+      "hint_pl": "Zapytaj, z którego peronu jedzie pociąg do Londynu.",
+      "options": [
+        {
+          "item": "a2-28-dworzec.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-28-dworzec.p04",
+          "ok": false,
+          "feedback_pl": "Cenę już znasz. Teraz zapytaj o peron."
+        },
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "Rachunek jest w restauracji."
+        }
+      ]
+    },
+    {
+      "id": "a2-28-dworzec.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Platform four. It is over there.",
+      "pl": "Peron czwarty. Jest tam.",
+      "textHash": "21984416e2430303"
+    },
+    {
+      "id": "a2-28-dworzec.d08",
+      "who": "learner",
+      "expect": [
+        "a2-28-dworzec.p05"
+      ],
+      "hint_pl": "Zapytaj, ile trwa podróż.",
+      "options": [
+        {
+          "item": "a2-28-dworzec.p03",
+          "ok": false,
+          "feedback_pl": "Bilet już masz. Teraz zapytaj o czas podróży."
+        },
+        {
+          "item": "a2-28-dworzec.p02",
+          "ok": false,
+          "feedback_pl": "Godzinę odjazdu już znasz. Zapytaj, jak długo pojedziesz."
+        },
+        {
+          "item": "a2-28-dworzec.p05",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-28-dworzec.p01",
+      "a2-28-dworzec.p02",
+      "a2-28-dworzec.p03",
+      "a2-28-dworzec.p04",
+      "a2-28-dworzec.p05"
+    ],
+    "rescue": "a2-28-dworzec.p06",
+    "tip_pl": "Zrób zdjęcie rozkładu jazdy w telefonie. Na peronie sprawdź tablicę, bo peron bywa zmieniany w ostatniej chwili."
+  },
+  "external": {
+    "a2-09-restauracja.p05": {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "textHash": "31b7ae75f7c30a86"
+    }
+  }
+}

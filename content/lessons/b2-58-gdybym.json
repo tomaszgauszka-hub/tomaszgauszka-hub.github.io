@@ -1,0 +1,379 @@
+{
+  "id": "b2-58-gdybym",
+  "level": "B2",
+  "order": 58,
+  "free": false,
+  "title_pl": "Gdybym wiedział: tryb warunkowy",
+  "title_en": "If I had known: conditionals",
+  "situation": "Spóźniłeś się na autobus wycieczkowy, bo zgubiłeś drogę. Opowiadasz, co zrobiłbyś inaczej, gdybyś wiedział więcej.",
+  "scene": "scene.library",
+  "grammar": "g-third-conditional",
+  "goals": [
+    "Umiem powiedzieć, co zrobiłbym inaczej, gdybym wcześniej wiedział.",
+    "Umiem opowiedzieć o błędzie i wyrazić żal po angielsku.",
+    "Umiem podziękować komuś, kto mi pomógł, i powiedzieć, co by się stało bez niego.",
+    "Umiem poprosić o powtórzenie, gdy czegoś nie zrozumiałem."
+  ],
+  "vocab": [
+    {
+      "id": "b2-58-gdybym.w01",
+      "en": "map",
+      "pl": "mapa",
+      "phon": "mep",
+      "sprite": "obj.map",
+      "category": "podstawy",
+      "textHash": "60be9861750facbf"
+    },
+    {
+      "id": "b2-58-gdybym.w02",
+      "en": "umbrella",
+      "pl": "parasol",
+      "phon": "am-bre-le",
+      "sprite": "obj.umbrella",
+      "category": "podstawy",
+      "textHash": "2974744982f08b20"
+    },
+    {
+      "id": "b2-58-gdybym.w03",
+      "en": "ticket",
+      "pl": "bilet",
+      "phon": "ty-kyt",
+      "sprite": "obj.ticket",
+      "category": "podstawy",
+      "textHash": "14069429150abcbf"
+    },
+    {
+      "id": "b2-58-gdybym.w04",
+      "en": "key",
+      "pl": "klucz",
+      "phon": "ki",
+      "sprite": "obj.key",
+      "category": "podstawy",
+      "textHash": "2c70e12b7a0646f9"
+    },
+    {
+      "id": "b2-58-gdybym.w05",
+      "en": "train",
+      "pl": "pociąg",
+      "phon": "trejn",
+      "sprite": "obj.train",
+      "category": "podstawy",
+      "textHash": "116f54c41d0405db"
+    },
+    {
+      "id": "b2-58-gdybym.w06",
+      "en": "passport",
+      "pl": "paszport",
+      "phon": "pas-pot",
+      "sprite": "obj.passport",
+      "category": "podstawy",
+      "textHash": "cbc471ca60092bbe"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-58-gdybym.p01",
+      "en": "If I had known, I would have come earlier.",
+      "pl": "Gdybym wiedział, przyszedłbym wcześniej.",
+      "phon": "yf aj hed nołn, aj łud hew kam e-li-e",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "known",
+        "earlier"
+      ],
+      "accept": [
+        "if I knew I would come earlier"
+      ],
+      "textHash": "0ce1015b185ece11"
+    },
+    {
+      "id": "b2-58-gdybym.p02",
+      "en": "If I had taken a map, I would not have got lost.",
+      "pl": "Gdybym wziął mapę, nie zgubiłbym się.",
+      "phon": "yf aj hed tej-kn e mep, aj ud not hew got lost",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "map",
+        "lost"
+      ],
+      "accept": [
+        "if I had a map I would not get lost"
+      ],
+      "textHash": "26f755f51f49a335"
+    },
+    {
+      "id": "b2-58-gdybym.p03",
+      "en": "If I had known, I would have called you.",
+      "pl": "Gdybym wiedział, zadzwoniłbym do Pana/Pani.",
+      "phon": "yf aj hed nołn, aj ud hew kold ju",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "known",
+        "called"
+      ],
+      "accept": [
+        "if I knew I would call you"
+      ],
+      "replies": [
+        {
+          "en": "Don't worry about it.",
+          "pl": "Proszę się nie martwić."
+        },
+        {
+          "en": "That's all right.",
+          "pl": "W porządku."
+        },
+        {
+          "en": "No problem.",
+          "pl": "Nie ma problemu."
+        }
+      ],
+      "textHash": "2afc7aaac68395bf"
+    },
+    {
+      "id": "b2-58-gdybym.p04",
+      "en": "I would have bought a ticket if I had had time.",
+      "pl": "Kupiłbym bilet, gdybym miał czas.",
+      "phon": "aj ud hew bot e ty-kyt yf aj hed hed tajm",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "ticket",
+        "time"
+      ],
+      "accept": [
+        "I would buy a ticket if I had time"
+      ],
+      "textHash": "ba74e8a3ffdf42a6"
+    },
+    {
+      "id": "b2-58-gdybym.p05",
+      "en": "Thank you. If you had not helped, I would have missed the bus.",
+      "pl": "Dziękuję. Gdyby Pan/Pani nie pomógł/pomogła, spóźniłbym się na autobus.",
+      "phon": "senk ju. yf ju hed not helpt, aj ud hew myst de bas",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "helped",
+        "bus"
+      ],
+      "accept": [
+        "thank you you helped me"
+      ],
+      "replies": [
+        {
+          "en": "You're welcome.",
+          "pl": "Proszę bardzo."
+        },
+        {
+          "en": "Glad I could help.",
+          "pl": "Cieszę się, że mogłem pomóc."
+        }
+      ],
+      "textHash": "95caed9169d57283"
+    },
+    {
+      "id": "b2-58-gdybym.p06",
+      "en": "Could you say that again, please?",
+      "pl": "Czy może Pan/Pani powtórzyć, proszę?",
+      "phon": "kud ju sej det e-gejn, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "again"
+      ],
+      "accept": [
+        "say again please",
+        "again please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Sure. I will say it more slowly.",
+          "pl": "Jasne. Powiem to wolniej."
+        }
+      ],
+      "textHash": "1534c878b6ccec86"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-58-gdybym.g01",
+      "en": "If I had known, I would have waited.",
+      "pl": "Gdybym wiedział, poczekałbym.",
+      "phon": "yf aj hed nołn, aj ud hew łej-tyd",
+      "textHash": "478cbc5c663d2e77"
+    },
+    {
+      "id": "b2-58-gdybym.g02",
+      "en": "If it had rained, we would have stayed.",
+      "pl": "Gdyby padało, zostalibyśmy.",
+      "phon": "yf yt hed rejnd, łi ud hew stejd",
+      "textHash": "1995374c35b75044"
+    },
+    {
+      "id": "b2-58-gdybym.g03",
+      "en": "She would have come if she had known.",
+      "pl": "Ona by przyszła, gdyby wiedziała.",
+      "phon": "szi ud hew kam yf szi hed nołn",
+      "textHash": "ee6db47ebfe0ebf4"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-58-gdybym.p01",
+      "hint": "If I had known, ..."
+    },
+    {
+      "item": "b2-58-gdybym.p04",
+      "hint": "I would have bought ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-58-gdybym.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Oh dear, you look worried. What happened?",
+      "pl": "Mój Boże, wygląda Pan/Pani na zmartwionego. Co się stało?",
+      "textHash": "7bf524ed1f8c072a"
+    },
+    {
+      "id": "b2-58-gdybym.d02",
+      "who": "learner",
+      "expect": [
+        "b2-58-gdybym.p02"
+      ],
+      "hint_pl": "Powiedz, że gdybyś wziął mapę, nie zgubiłbyś się.",
+      "options": [
+        {
+          "item": "b2-58-gdybym.p02",
+          "ok": true
+        },
+        {
+          "item": "b2-58-gdybym.p05",
+          "ok": false,
+          "feedback_pl": "To podziękowanie. Na nie przyjdzie czas, gdy ktoś Ci pomoże."
+        },
+        {
+          "item": "b2-58-gdybym.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie jest o bilecie. Tu wyjaśniasz, że się zgubiłeś."
+        }
+      ]
+    },
+    {
+      "id": "b2-58-gdybym.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I see. Did you buy a ticket for the bus?",
+      "pl": "Rozumiem. Czy kupił Pan/Pani bilet na autobus?",
+      "textHash": "0593c7a6fc7ecdf8"
+    },
+    {
+      "id": "b2-58-gdybym.d04",
+      "who": "learner",
+      "expect": [
+        "b2-58-gdybym.p04"
+      ],
+      "hint_pl": "Powiedz, że kupiłbyś bilet, gdybyś miał czas.",
+      "options": [
+        {
+          "item": "b2-58-gdybym.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie mówi o spóźnieniu. Pytają o bilet."
+        },
+        {
+          "item": "b2-58-gdybym.p06",
+          "ok": false,
+          "feedback_pl": "Prośba o powtórzenie nie odpowie na pytanie o bilet."
+        },
+        {
+          "item": "b2-58-gdybym.p04",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "b2-58-gdybym.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Well, if you had asked me earlier, I would have helped. The next bus leaves at three.",
+      "pl": "Cóż, gdyby Pan/Pani zapytał/zapytała wcześniej, bym pomógł. Następny autobus odjeżdża o trzeciej.",
+      "textHash": "6ee43020fd118b86"
+    },
+    {
+      "id": "b2-58-gdybym.d06",
+      "who": "learner",
+      "expect": [
+        "b2-58-gdybym.p06"
+      ],
+      "hint_pl": "Nie wszystko zrozumiałeś. Poproś o powtórzenie.",
+      "options": [
+        {
+          "item": "b2-58-gdybym.p03",
+          "ok": false,
+          "feedback_pl": "To zdanie o telefonie. Tu prosisz o powtórzenie."
+        },
+        {
+          "item": "b2-58-gdybym.p06",
+          "ok": true
+        },
+        {
+          "item": "b2-58-gdybym.p05",
+          "ok": false,
+          "feedback_pl": "Podziękujesz za chwilę. Najpierw upewnij się, że wszystko zrozumiałeś."
+        }
+      ]
+    },
+    {
+      "id": "b2-58-gdybym.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "I said the next bus leaves at three. Take this map, it is free.",
+      "pl": "Powiedziałem, że następny autobus odjeżdża o trzeciej. Proszę wziąć tę mapę, jest za darmo.",
+      "textHash": "da3a1c53887743f2"
+    },
+    {
+      "id": "b2-58-gdybym.d08",
+      "who": "learner",
+      "expect": [
+        "b2-58-gdybym.p05"
+      ],
+      "hint_pl": "Podziękuj i powiedz, że bez pomocy spóźniłbyś się na autobus.",
+      "options": [
+        {
+          "item": "b2-58-gdybym.p02",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz czas na podziękowanie."
+        },
+        {
+          "item": "b2-58-gdybym.p05",
+          "ok": true
+        },
+        {
+          "item": "b2-58-gdybym.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie nie jest podziękowaniem."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-58-gdybym.p01",
+      "b2-58-gdybym.p02",
+      "b2-58-gdybym.p03",
+      "b2-58-gdybym.p05"
+    ],
+    "rescue": "b2-58-gdybym.p06",
+    "tip_pl": "Zdanie z „If I had known” przyda się, gdy chcesz grzecznie przeprosić za błąd. Mapę z telefonu zapisz też offline."
+  },
+  "external": {}
+}

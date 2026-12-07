@@ -1,0 +1,393 @@
+{
+  "id": "b2-62-zwyczaje",
+  "level": "B2",
+  "order": 62,
+  "free": false,
+  "title_pl": "Zwyczaje i kultura",
+  "title_en": "Customs and culture",
+  "situation": "Jesteś zaproszony na kolację do angielskiej rodziny. Chcesz zapytać o miejscowe zwyczaje i opowiedzieć, jak było kiedyś u Ciebie.",
+  "scene": "scene.dinner-table",
+  "grammar": "g-used-to",
+  "goals": [
+    "Umiem zapytać, czy trzeba zdjąć buty albo zostawić napiwek.",
+    "Umiem opowiedzieć, co kiedyś robiłem, używając „used to”.",
+    "Umiem powiedzieć, co jest u nas zwyczajem.",
+    "Umiem poprosić o wyjaśnienie zwyczaju."
+  ],
+  "vocab": [
+    {
+      "id": "b2-62-zwyczaje.w01",
+      "en": "shoes",
+      "pl": "buty",
+      "phon": "szuz",
+      "sprite": "obj.shoes",
+      "category": "podstawy",
+      "textHash": "01ea5ddd3be5477a"
+    },
+    {
+      "id": "b2-62-zwyczaje.w02",
+      "en": "gift",
+      "pl": "prezent",
+      "phon": "gyft",
+      "sprite": "obj.gift",
+      "category": "podstawy",
+      "textHash": "a1954b15a7459a2f"
+    },
+    {
+      "id": "b2-62-zwyczaje.w03",
+      "en": "bread",
+      "pl": "chleb",
+      "phon": "bred",
+      "sprite": "obj.bread",
+      "category": "restauracja",
+      "textHash": "985604c2b6024312"
+    },
+    {
+      "id": "b2-62-zwyczaje.w04",
+      "en": "tea",
+      "pl": "herbata",
+      "phon": "ti",
+      "sprite": "obj.tea",
+      "category": "restauracja",
+      "textHash": "a9f74d1ec36ebdeb"
+    },
+    {
+      "id": "b2-62-zwyczaje.w05",
+      "en": "flowers",
+      "pl": "kwiaty",
+      "phon": "flał-ez",
+      "sprite": "obj.flowers",
+      "category": "podstawy",
+      "textHash": "846d124b6785689c"
+    },
+    {
+      "id": "b2-62-zwyczaje.w06",
+      "en": "tip",
+      "pl": "napiwek",
+      "phon": "typ",
+      "sprite": "obj.coin",
+      "category": "restauracja",
+      "textHash": "97380187a878903f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-62-zwyczaje.p01",
+      "en": "In my country, we used to eat late.",
+      "pl": "W moim kraju kiedyś jedliśmy późno.",
+      "phon": "yn maj kan-tri, łi juzd tu it lejt",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "country",
+        "late"
+      ],
+      "accept": [
+        "we eat late",
+        "in my country we eat late"
+      ],
+      "textHash": "c2f3fb517440f2cb"
+    },
+    {
+      "id": "b2-62-zwyczaje.p02",
+      "en": "Do I need to take off my shoes?",
+      "pl": "Czy muszę zdjąć buty?",
+      "phon": "du aj nid tu tejk of maj szuz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "off",
+        "shoes"
+      ],
+      "accept": [
+        "take off shoes",
+        "shoes off"
+      ],
+      "replies": [
+        {
+          "en": "Yes, please.",
+          "pl": "Tak, proszę."
+        },
+        {
+          "en": "No, you can keep them on.",
+          "pl": "Nie, może Pan/Pani zostać w butach."
+        },
+        {
+          "en": "Yes, thank you.",
+          "pl": "Tak, dziękuję."
+        }
+      ],
+      "textHash": "65c17c02e6a70440"
+    },
+    {
+      "id": "b2-62-zwyczaje.p03",
+      "en": "Is it usual to leave a tip here?",
+      "pl": "Czy zwyczajowo zostawia się tu napiwek?",
+      "phon": "yz yt ju-żu-el tu liw e typ hije",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "usual",
+        "tip"
+      ],
+      "accept": [
+        "leave a tip",
+        "tip here"
+      ],
+      "replies": [
+        {
+          "en": "Yes, about ten percent.",
+          "pl": "Tak, około dziesięciu procent."
+        },
+        {
+          "en": "No, it is not necessary.",
+          "pl": "Nie, to niekonieczne."
+        },
+        {
+          "en": "It is included in the bill.",
+          "pl": "Jest wliczony w rachunek."
+        }
+      ],
+      "textHash": "81d35f98f0cab8da"
+    },
+    {
+      "id": "b2-62-zwyczaje.p04",
+      "en": "I used to drink tea with lemon.",
+      "pl": "Kiedyś piłem herbatę z cytryną.",
+      "phon": "aj juzd tu drynk ti łyd le-men",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "tea",
+        "lemon"
+      ],
+      "accept": [
+        "I drink tea with lemon",
+        "tea with lemon"
+      ],
+      "textHash": "7ee5d62613a75d0c"
+    },
+    {
+      "id": "b2-62-zwyczaje.p05",
+      "en": "We usually bring flowers when we visit.",
+      "pl": "Zwykle przynosimy kwiaty, gdy kogoś odwiedzamy.",
+      "phon": "łi ju-żu-e-li bryng fła-łez łen łi wy-zyt",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "bring",
+        "flowers"
+      ],
+      "accept": [
+        "we bring flowers",
+        "bring flowers"
+      ],
+      "textHash": "df2c997454cf1f94"
+    },
+    {
+      "id": "b2-62-zwyczaje.p06",
+      "en": "Could you explain the custom, please?",
+      "pl": "Czy może Pan/Pani wyjaśnić ten zwyczaj?",
+      "phon": "kud ju yk-splejn de kas-tem, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "explain",
+        "custom"
+      ],
+      "accept": [
+        "explain please",
+        "what is this custom"
+      ],
+      "replies": [
+        {
+          "en": "Of course.",
+          "pl": "Oczywiście."
+        },
+        {
+          "en": "It is an old tradition.",
+          "pl": "To stara tradycja."
+        },
+        {
+          "en": "It means good luck.",
+          "pl": "To znaczy szczęście."
+        }
+      ],
+      "textHash": "312be54d167ddf53"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-62-zwyczaje.g01",
+      "en": "I used to live in a small town.",
+      "pl": "Kiedyś mieszkałem w małym mieście.",
+      "phon": "aj juzd tu lyw yn e smol tałn",
+      "textHash": "1273a4c851dbd68c"
+    },
+    {
+      "id": "b2-62-zwyczaje.g02",
+      "en": "We used to visit my aunt every summer.",
+      "pl": "Kiedyś co lato odwiedzaliśmy moją ciocię.",
+      "phon": "łi juzd tu wy-zyt maj ant ew-ri sa-me",
+      "textHash": "37831c8370a31a86"
+    },
+    {
+      "id": "b2-62-zwyczaje.g03",
+      "en": "People used to eat bread with every meal.",
+      "pl": "Ludzie kiedyś jedli chleb do każdego posiłku.",
+      "phon": "pi-pl juzd tu it bred łyd ew-ri mil",
+      "textHash": "dee88b11a07ce07b"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-62-zwyczaje.p02",
+      "hint": "Do I need to ..."
+    },
+    {
+      "item": "b2-62-zwyczaje.p04",
+      "hint": "I used to ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-62-zwyczaje.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Welcome to our home. Please, come in.",
+      "pl": "Witamy w naszym domu. Proszę wejść.",
+      "textHash": "c42c91de2cc58bd3"
+    },
+    {
+      "id": "b2-62-zwyczaje.d02",
+      "who": "learner",
+      "expect": [
+        "b2-62-zwyczaje.p02"
+      ],
+      "hint_pl": "Zapytaj, czy trzeba zdjąć buty.",
+      "options": [
+        {
+          "item": "b2-62-zwyczaje.p05",
+          "ok": false,
+          "feedback_pl": "Kwiaty dasz za chwilę. Teraz pytasz o buty."
+        },
+        {
+          "item": "b2-62-zwyczaje.p02",
+          "ok": true
+        },
+        {
+          "item": "b2-62-zwyczaje.p03",
+          "ok": false,
+          "feedback_pl": "Napiwek przyda się w restauracji, a nie w domu."
+        }
+      ]
+    },
+    {
+      "id": "b2-62-zwyczaje.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "No, you can keep them on. Please, sit down. Would you like some tea?",
+      "pl": "Nie, może Pan/Pani zostać w butach. Proszę usiąść. Czy napije się Pan/Pani herbaty?",
+      "textHash": "de5aa4358f783757"
+    },
+    {
+      "id": "b2-62-zwyczaje.d04",
+      "who": "learner",
+      "expect": [
+        "b2-62-zwyczaje.p04"
+      ],
+      "hint_pl": "Powiedz, że kiedyś piłeś herbatę z cytryną.",
+      "options": [
+        {
+          "item": "b2-62-zwyczaje.p04",
+          "ok": true
+        },
+        {
+          "item": "b2-62-zwyczaje.p02",
+          "ok": false,
+          "feedback_pl": "O buty już zapytałeś. Teraz odpowiedz o herbatę."
+        },
+        {
+          "item": "b2-62-zwyczaje.p06",
+          "ok": false,
+          "feedback_pl": "Pytają o herbatę. Nie trzeba jeszcze nic wyjaśniać."
+        }
+      ]
+    },
+    {
+      "id": "b2-62-zwyczaje.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. Tell me, in your country, what time do you have dinner?",
+      "pl": "Oczywiście. Proszę powiedzieć, o której jada się u Pana/Pani kolację?",
+      "textHash": "4afcadd9c641a201"
+    },
+    {
+      "id": "b2-62-zwyczaje.d06",
+      "who": "learner",
+      "expect": [
+        "b2-62-zwyczaje.p01"
+      ],
+      "hint_pl": "Powiedz, że w Twoim kraju kiedyś jadło się późno.",
+      "options": [
+        {
+          "item": "b2-62-zwyczaje.p01",
+          "ok": true
+        },
+        {
+          "item": "b2-62-zwyczaje.p05",
+          "ok": false,
+          "feedback_pl": "Kwiaty nie pasują do pytania o porę kolacji."
+        },
+        {
+          "item": "b2-62-zwyczaje.p06",
+          "ok": false,
+          "feedback_pl": "Prośba o wyjaśnienie nie odpowie na pytanie o kolację."
+        }
+      ]
+    },
+    {
+      "id": "b2-62-zwyczaje.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Interesting. Next week we are going to a restaurant together.",
+      "pl": "Ciekawe. W przyszłym tygodniu idziemy razem do restauracji.",
+      "textHash": "aa6b70df8d34e414"
+    },
+    {
+      "id": "b2-62-zwyczaje.d08",
+      "who": "learner",
+      "expect": [
+        "b2-62-zwyczaje.p03"
+      ],
+      "hint_pl": "Zapytaj, czy zwyczajowo zostawia się napiwek.",
+      "options": [
+        {
+          "item": "b2-62-zwyczaje.p06",
+          "ok": false,
+          "feedback_pl": "Pytasz o konkretny zwyczaj, o napiwek, a nie o wyjaśnienie."
+        },
+        {
+          "item": "b2-62-zwyczaje.p03",
+          "ok": true
+        },
+        {
+          "item": "b2-62-zwyczaje.p02",
+          "ok": false,
+          "feedback_pl": "Buty zdejmuje się w domu, a mówicie o restauracji."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-62-zwyczaje.p01",
+      "b2-62-zwyczaje.p02",
+      "b2-62-zwyczaje.p03",
+      "b2-62-zwyczaje.p04"
+    ],
+    "rescue": "b2-62-zwyczaje.p06",
+    "tip_pl": "W Wielkiej Brytanii napiwek zwykle jest dopisany do rachunku. Zapytaj grzecznie, a nikt nie weźmie tego za nietakt."
+  },
+  "external": {}
+}

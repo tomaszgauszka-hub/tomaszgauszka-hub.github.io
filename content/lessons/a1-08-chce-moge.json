@@ -1,0 +1,351 @@
+{
+  "id": "a1-08-chce-moge",
+  "level": "A1",
+  "order": 8,
+  "free": false,
+  "title_pl": "Chcę, mam, potrzebuję, mogę",
+  "title_en": "I want, I have, I need, I can",
+  "situation": "Siedzisz w kawiarni na ulicy. Powiedz, czego chcesz, co masz i co możesz albo nie możesz.",
+  "scene": "scene.street-cafe",
+  "grammar": "g-can",
+  "goals": [
+    "Umiem powiedzieć, czego chcę.",
+    "Umiem powiedzieć, że potrzebuję pomocy.",
+    "Umiem zapytać, czy mogę usiąść.",
+    "Umiem powiedzieć, czego nie mogę jeść."
+  ],
+  "vocab": [
+    {
+      "id": "a1-08-chce-moge.w01",
+      "en": "want",
+      "pl": "chcieć",
+      "phon": "łont",
+      "sprite": "obj.star",
+      "category": "podstawy",
+      "textHash": "8656aa55d393b032"
+    },
+    {
+      "id": "a1-08-chce-moge.w02",
+      "en": "have",
+      "pl": "mieć",
+      "phon": "hew",
+      "sprite": "obj.hand",
+      "category": "podstawy",
+      "textHash": "193c45b5281908d2"
+    },
+    {
+      "id": "a1-08-chce-moge.w03",
+      "en": "need",
+      "pl": "potrzebować",
+      "phon": "nid",
+      "sprite": "obj.exclamation",
+      "category": "podstawy",
+      "textHash": "be8dff00b0d468b2"
+    },
+    {
+      "id": "a1-08-chce-moge.w04",
+      "en": "can",
+      "pl": "móc, umieć",
+      "phon": "ken",
+      "sprite": "obj.thumbs-up",
+      "category": "podstawy",
+      "textHash": "9f584196e7fe6de8"
+    },
+    {
+      "id": "a1-08-chce-moge.w05",
+      "en": "can't",
+      "pl": "nie móc",
+      "phon": "kant",
+      "sprite": "obj.thumbs-down",
+      "category": "podstawy",
+      "textHash": "a4076e68ddda2e91"
+    },
+    {
+      "id": "a1-08-chce-moge.w06",
+      "en": "help",
+      "pl": "pomoc",
+      "phon": "help",
+      "sprite": "obj.lifebuoy",
+      "category": "podstawy",
+      "textHash": "106a5842fc5fce6f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-08-chce-moge.p01",
+      "en": "I want a coffee.",
+      "pl": "Chcę kawę.",
+      "phon": "aj łont e ko-fi",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "coffee"
+      ],
+      "accept": [
+        "want coffee",
+        "I want coffee"
+      ],
+      "textHash": "2ab25bfe8ac79309"
+    },
+    {
+      "id": "a1-08-chce-moge.p02",
+      "en": "I need help.",
+      "pl": "Potrzebuję pomocy.",
+      "phon": "aj nid help",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "need",
+        "help"
+      ],
+      "accept": [
+        "need help",
+        "I need a help"
+      ],
+      "replies": [
+        {
+          "en": "What is the problem?",
+          "pl": "Co się stało?"
+        },
+        {
+          "en": "I can help you.",
+          "pl": "Mogę pomóc."
+        },
+        {
+          "en": "One moment, please.",
+          "pl": "Chwileczkę."
+        }
+      ],
+      "textHash": "41fe09dacce63ecc"
+    },
+    {
+      "id": "a1-08-chce-moge.p03",
+      "en": "I have a ticket.",
+      "pl": "Mam bilet.",
+      "phon": "aj hew e ty-kit",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "ticket"
+      ],
+      "accept": [
+        "have ticket",
+        "I have ticket"
+      ],
+      "textHash": "1a5d392f1a6d2323"
+    },
+    {
+      "id": "a1-08-chce-moge.p04",
+      "en": "Can I sit here?",
+      "pl": "Czy mogę tu usiąść?",
+      "phon": "ken aj syt hije",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "sit",
+        "here"
+      ],
+      "accept": [
+        "can I sit",
+        "sit here"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Sorry, it is taken.",
+          "pl": "Przepraszam, zajęte."
+        }
+      ],
+      "textHash": "137179c54cb0ed55"
+    },
+    {
+      "id": "a1-08-chce-moge.p05",
+      "en": "Can you help me?",
+      "pl": "Czy może mi Pan/Pani pomóc?",
+      "phon": "ken ju help mi",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "help"
+      ],
+      "accept": [
+        "you help me",
+        "can you help"
+      ],
+      "textHash": "f34917cdc9849d93"
+    },
+    {
+      "id": "a1-08-chce-moge.p06",
+      "en": "I can't eat nuts.",
+      "pl": "Nie mogę jeść orzechów.",
+      "phon": "aj kant it nats",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "eat",
+        "nuts"
+      ],
+      "accept": [
+        "no nuts",
+        "I cannot eat nuts"
+      ],
+      "replies": [
+        {
+          "en": "OK, no nuts.",
+          "pl": "Dobrze, bez orzechów."
+        },
+        {
+          "en": "Thank you for telling me.",
+          "pl": "Dziękuję, że Pan/Pani mi powiedział(a)."
+        }
+      ],
+      "textHash": "5bb2543374a4ed28"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-08-chce-moge.g01",
+      "en": "I can walk.",
+      "pl": "Mogę chodzić. Umiem chodzić.",
+      "phon": "aj ken łok",
+      "textHash": "e765c244f6e718a4"
+    },
+    {
+      "id": "a1-08-chce-moge.g02",
+      "en": "You can sit here.",
+      "pl": "Może Pan/Pani tu usiąść.",
+      "phon": "ju ken syt hije",
+      "textHash": "c9f84c48e65ea3cc"
+    },
+    {
+      "id": "a1-08-chce-moge.g03",
+      "en": "I can't walk far.",
+      "pl": "Nie mogę daleko iść.",
+      "phon": "aj kant łok fa",
+      "textHash": "745dc2e94db6d853"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-08-chce-moge.p01",
+      "hint": "I want a ..."
+    },
+    {
+      "item": "a1-08-chce-moge.p03",
+      "hint": "I have a ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-08-chce-moge.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. What do you want?",
+      "pl": "Dzień dobry. Co podać?",
+      "textHash": "5e1325db23a16e21"
+    },
+    {
+      "id": "a1-08-chce-moge.d02",
+      "who": "learner",
+      "expect": [
+        "a1-08-chce-moge.p01"
+      ],
+      "hint_pl": "Powiedz, że chcesz kawę.",
+      "options": [
+        {
+          "item": "a1-08-chce-moge.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-08-chce-moge.p02",
+          "ok": false,
+          "feedback_pl": "„I need help” znaczy „potrzebuję pomocy”. Tu zamawiasz kawę."
+        },
+        {
+          "item": "a1-08-chce-moge.p03",
+          "ok": false,
+          "feedback_pl": "Bilet jest na dworzec. Tu pytają, co podać."
+        }
+      ]
+    },
+    {
+      "id": "a1-08-chce-moge.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "OK. We have cake and nuts. Do you want some?",
+      "pl": "Dobrze. Mamy ciasto i orzechy. Czy chce Pan/Pani?",
+      "textHash": "0ec3f33cc752e944"
+    },
+    {
+      "id": "a1-08-chce-moge.d04",
+      "who": "learner",
+      "expect": [
+        "a1-08-chce-moge.p06"
+      ],
+      "hint_pl": "Powiedz, że nie możesz jeść orzechów.",
+      "options": [
+        {
+          "item": "a1-08-chce-moge.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-08-chce-moge.p01",
+          "ok": false,
+          "feedback_pl": "Kawę już zamówiłeś. Teraz odpowiedz na pytanie o orzechy."
+        },
+        {
+          "item": "a1-08-chce-moge.p05",
+          "ok": false,
+          "feedback_pl": "Nikt nie ma problemu. Powiedz o orzechach."
+        }
+      ]
+    },
+    {
+      "id": "a1-08-chce-moge.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "No problem. Take a table, please.",
+      "pl": "Nie ma problemu. Proszę wybrać stolik.",
+      "textHash": "a270fecf982dd25f"
+    },
+    {
+      "id": "a1-08-chce-moge.d06",
+      "who": "learner",
+      "expect": [
+        "a1-08-chce-moge.p04"
+      ],
+      "hint_pl": "Pokaż stolik i zapytaj, czy możesz tu usiąść.",
+      "options": [
+        {
+          "item": "a1-08-chce-moge.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-08-chce-moge.p02",
+          "ok": false,
+          "feedback_pl": "Nic się nie stało. Po prostu zapytaj, czy możesz usiąść."
+        },
+        {
+          "item": "a1-08-chce-moge.p03",
+          "ok": false,
+          "feedback_pl": "Bilet tu niepotrzebny. Zapytaj o stolik."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-08-chce-moge.p01",
+      "a1-08-chce-moge.p03",
+      "a1-08-chce-moge.p04",
+      "a1-08-chce-moge.p05",
+      "a1-08-chce-moge.p06"
+    ],
+    "rescue": "a1-08-chce-moge.p02",
+    "tip_pl": "Alergie i ograniczenia zapisz po angielsku na karteczce. Pokaż ją kelnerowi."
+  },
+  "external": {}
+}

@@ -1,0 +1,391 @@
+{
+  "id": "a2-38-wypozyczalnia",
+  "level": "A2",
+  "order": 38,
+  "free": false,
+  "title_pl": "Wypożyczenie samochodu lub roweru",
+  "title_en": "Renting a car or a bike",
+  "situation": "Chcesz wypożyczyć samochód albo rower na kilka dni. Mówisz, co planujesz, i pokazujesz prawo jazdy.",
+  "scene": "scene.rental",
+  "grammar": "g-going-to",
+  "goals": [
+    "Umiem powiedzieć, że chcę wypożyczyć samochód.",
+    "Umiem powiedzieć, kiedy go oddam.",
+    "Umiem pokazać prawo jazdy.",
+    "Umiem zapytać, czy paliwo jest w cenie."
+  ],
+  "vocab": [
+    {
+      "id": "a2-38-wypozyczalnia.w01",
+      "en": "car",
+      "pl": "samochód",
+      "phon": "ka",
+      "sprite": "obj.car",
+      "category": "transport",
+      "textHash": "2b2961a431b23c90"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.w02",
+      "en": "bike",
+      "pl": "rower",
+      "phon": "bajk",
+      "sprite": "obj.bike",
+      "category": "transport",
+      "textHash": "163c18e0068f0a59"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.w03",
+      "en": "key",
+      "pl": "klucz",
+      "phon": "ki",
+      "sprite": "obj.key",
+      "category": "transport",
+      "textHash": "2c70e12b7a0646f9"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.w04",
+      "en": "helmet",
+      "pl": "kask",
+      "phon": "hel-myt",
+      "sprite": "obj.helmet",
+      "category": "transport",
+      "textHash": "115584860cd5620e"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.w05",
+      "en": "licence",
+      "pl": "prawo jazdy",
+      "phon": "laj-sns",
+      "sprite": "obj.driving-licence",
+      "category": "transport",
+      "us_en": "license",
+      "textHash": "8178ac72b28d77fc"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.w06",
+      "en": "petrol",
+      "pl": "paliwo, benzyna",
+      "phon": "pe-trol",
+      "sprite": "obj.petrol",
+      "category": "transport",
+      "us_en": "gas",
+      "textHash": "b92cb4dd1f184c7e"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-38-wypozyczalnia.p01",
+      "en": "I am going to rent a car.",
+      "pl": "Chcę wypożyczyć samochód.",
+      "phon": "aj em goł-ing tu rent e ka",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "rent",
+        "car"
+      ],
+      "accept": [
+        "rent a car",
+        "I rent a car",
+        "I want to rent a car"
+      ],
+      "replies": [
+        {
+          "en": "For how many days?",
+          "pl": "Na ile dni?"
+        },
+        {
+          "en": "Do you have a licence?",
+          "pl": "Czy ma Pan/Pani prawo jazdy?"
+        }
+      ],
+      "textHash": "bde8f1dff698cdd9"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.p02",
+      "en": "We are going to drive to Bath.",
+      "pl": "Pojedziemy do Bath.",
+      "phon": "ły a goł-ing tu drajw tu bas",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "drive",
+        "Bath"
+      ],
+      "accept": [
+        "drive to Bath",
+        "we drive to Bath"
+      ],
+      "textHash": "cda7a4e7871c6387"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.p03",
+      "en": "I am going to return it on Friday.",
+      "pl": "Oddam go w piątek.",
+      "phon": "aj em goł-ing tu ry-ten yt on fraj-dej",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "return",
+        "Friday"
+      ],
+      "accept": [
+        "return on Friday",
+        "back on Friday"
+      ],
+      "replies": [
+        {
+          "en": "What time?",
+          "pl": "O której godzinie?"
+        },
+        {
+          "en": "Please bring it back before six.",
+          "pl": "Proszę oddać przed szóstą."
+        }
+      ],
+      "textHash": "bdec792b02a9dc29"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.p04",
+      "en": "Is the petrol included?",
+      "pl": "Czy paliwo jest wliczone w cenę?",
+      "phon": "yz de pe-trol yn-klu-dyd",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "petrol"
+      ],
+      "accept": [
+        "petrol included",
+        "is petrol included"
+      ],
+      "replies": [
+        {
+          "en": "No, you pay for petrol.",
+          "pl": "Nie, paliwo jest płatne osobno."
+        },
+        {
+          "en": "Yes, it is included.",
+          "pl": "Tak, jest wliczone."
+        }
+      ],
+      "textHash": "1d0757d7abdd6f2c"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.p05",
+      "en": "Here is my driving licence.",
+      "pl": "Oto moje prawo jazdy.",
+      "phon": "hijer yz maj draj-wing laj-sns",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "licence"
+      ],
+      "accept": [
+        "my licence",
+        "here licence",
+        "driving licence"
+      ],
+      "textHash": "9f35e50a5b10df0c"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.p06",
+      "en": "Can I have a helmet, please?",
+      "pl": "Czy mogę prosić o kask?",
+      "phon": "ken aj hew e hel-myt, pliz",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "helmet"
+      ],
+      "accept": [
+        "helmet please",
+        "a helmet please"
+      ],
+      "textHash": "755ecde46b33d4e1"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-38-wypozyczalnia.g01",
+      "en": "I am going to rent a bike.",
+      "pl": "Wypożyczę rower.",
+      "phon": "aj em goł-ing tu rent e bajk",
+      "textHash": "f4281d4fa2883f2e"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.g02",
+      "en": "She is going to ride to the park.",
+      "pl": "Ona pojedzie rowerem do parku.",
+      "phon": "szi yz goł-ing tu rajd tu de pak",
+      "textHash": "3ba489bd7ad1b662"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.g03",
+      "en": "They are going to return the car.",
+      "pl": "Oni oddadzą samochód.",
+      "phon": "dej a goł-ing tu ry-ten de ka",
+      "textHash": "aed85d41b48a3a9e"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-38-wypozyczalnia.p01",
+      "hint": "I am going to rent ..."
+    },
+    {
+      "item": "a2-38-wypozyczalnia.p03",
+      "hint": "I am going to return ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-38-wypozyczalnia.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. What can I do for you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "30c324d8df9db97f"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.d02",
+      "who": "learner",
+      "expect": [
+        "a2-38-wypozyczalnia.p01"
+      ],
+      "hint_pl": "Powiedz, że chcesz wypożyczyć samochód.",
+      "options": [
+        {
+          "item": "a2-38-wypozyczalnia.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p06",
+          "ok": false,
+          "feedback_pl": "Kask jest do roweru. Tu wypożyczasz samochód."
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p05",
+          "ok": false,
+          "feedback_pl": "Prawo jazdy pokażesz za chwilę. Najpierw powiedz, czego chcesz."
+        }
+      ]
+    },
+    {
+      "id": "a2-38-wypozyczalnia.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "When are you going to return it?",
+      "pl": "Kiedy go Pan/Pani odda?",
+      "textHash": "f86b4a5289863ea3"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.d04",
+      "who": "learner",
+      "expect": [
+        "a2-38-wypozyczalnia.p03"
+      ],
+      "hint_pl": "Powiedz, że oddasz go w piątek.",
+      "options": [
+        {
+          "item": "a2-38-wypozyczalnia.p04",
+          "ok": false,
+          "feedback_pl": "O paliwo zapytasz za chwilę. Teraz podaj dzień zwrotu."
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p01",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz podaj, kiedy oddasz samochód."
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p03",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-38-wypozyczalnia.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Licence, please.",
+      "pl": "Prawo jazdy, proszę.",
+      "textHash": "80b1c4dcb182e64e"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.d06",
+      "who": "learner",
+      "expect": [
+        "a2-38-wypozyczalnia.p05"
+      ],
+      "hint_pl": "Podaj prawo jazdy.",
+      "options": [
+        {
+          "item": "a2-38-wypozyczalnia.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p02",
+          "ok": false,
+          "feedback_pl": "To plan podróży. Teraz proszą o dokument."
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p06",
+          "ok": false,
+          "feedback_pl": "Kask jest do roweru. Teraz pokaż prawo jazdy."
+        }
+      ]
+    },
+    {
+      "id": "a2-38-wypozyczalnia.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Fine. Here is the key. Any questions?",
+      "pl": "Dobrze. Oto klucz. Czy są pytania?",
+      "textHash": "7a995605219c6541"
+    },
+    {
+      "id": "a2-38-wypozyczalnia.d08",
+      "who": "learner",
+      "expect": [
+        "a2-38-wypozyczalnia.p04"
+      ],
+      "hint_pl": "Zapytaj, czy paliwo jest w cenie.",
+      "options": [
+        {
+          "item": "a2-38-wypozyczalnia.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p02",
+          "ok": false,
+          "feedback_pl": "Plan podróży nie jest pytaniem do wypożyczalni. Zapytaj o paliwo."
+        },
+        {
+          "item": "a2-38-wypozyczalnia.p05",
+          "ok": false,
+          "feedback_pl": "Prawo jazdy już pokazałeś. Teraz zapytaj o paliwo."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-38-wypozyczalnia.p01",
+      "a2-38-wypozyczalnia.p03",
+      "a2-38-wypozyczalnia.p04",
+      "a2-38-wypozyczalnia.p05",
+      "a2-38-wypozyczalnia.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Przed odjazdem obejrzyj samochód lub rower i zrób zdjęcie ewentualnych rys. Pokaż prawo jazdy i kartę płatniczą."
+  },
+  "external": {
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

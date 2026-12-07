@@ -1,0 +1,389 @@
+{
+  "id": "b1-53-plaza",
+  "level": "B1",
+  "order": 53,
+  "free": false,
+  "title_pl": "Plaża i wypoczynek",
+  "title_en": "At the beach",
+  "situation": "Jesteś na plaży. Chcesz wynająć leżak, zapytać, czy można bezpiecznie pływać, i kupić krem do opalania.",
+  "scene": "scene.beach",
+  "grammar": "g-will-vs-going-to",
+  "goals": [
+    "Umiem zapytać o cenę leżaka i powiedzieć, że biorę dwa.",
+    "Umiem zapytać, czy tu można bezpiecznie pływać.",
+    "Umiem zapytać, gdzie kupić krem do opalania.",
+    "Umiem powiedzieć, co planuję, i co postanawiam od razu."
+  ],
+  "vocab": [
+    {
+      "id": "b1-53-plaza.w01",
+      "en": "beach",
+      "pl": "plaża",
+      "phon": "bicz",
+      "sprite": "place.beach",
+      "category": "miasto",
+      "textHash": "ab36e84344729d2b"
+    },
+    {
+      "id": "b1-53-plaza.w02",
+      "en": "sea",
+      "pl": "morze",
+      "phon": "si",
+      "sprite": "place.sea",
+      "category": "miasto",
+      "textHash": "4a69f19c8c264850"
+    },
+    {
+      "id": "b1-53-plaza.w03",
+      "en": "sun cream",
+      "pl": "krem do opalania",
+      "phon": "san krim",
+      "sprite": "obj.sun-cream",
+      "category": "miasto",
+      "textHash": "253f1df1c5964340"
+    },
+    {
+      "id": "b1-53-plaza.w04",
+      "en": "towel",
+      "pl": "ręcznik",
+      "phon": "tał-el",
+      "sprite": "obj.towel",
+      "category": "miasto",
+      "textHash": "10ca50a8a7148afd"
+    },
+    {
+      "id": "b1-53-plaza.w05",
+      "en": "deckchair",
+      "pl": "leżak",
+      "phon": "dek-czeje",
+      "sprite": "obj.deckchair",
+      "category": "miasto",
+      "textHash": "42a5015144b5d56b"
+    },
+    {
+      "id": "b1-53-plaza.w06",
+      "en": "umbrella",
+      "pl": "parasol",
+      "phon": "am-bre-le",
+      "sprite": "obj.umbrella",
+      "category": "miasto",
+      "textHash": "2974744982f08b20"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-53-plaza.p01",
+      "en": "We are going to stay here all day.",
+      "pl": "Mamy zamiar zostać tu cały dzień.",
+      "phon": "łi a goł-ing tu stej hije ol dej",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "going",
+        "stay"
+      ],
+      "accept": [
+        "we going to stay",
+        "we stay here all day"
+      ],
+      "textHash": "04456cc28feef603"
+    },
+    {
+      "id": "b1-53-plaza.p02",
+      "en": "How much is a deckchair for the day?",
+      "pl": "Ile kosztuje leżak na cały dzień?",
+      "phon": "hał macz yz e dek-czeje fo de dej",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "much",
+        "deckchair"
+      ],
+      "accept": [
+        "how much deckchair",
+        "deckchair for the day"
+      ],
+      "replies": [
+        {
+          "en": "Five pounds for the day.",
+          "pl": "Pięć funtów za cały dzień."
+        },
+        {
+          "en": "Three pounds for two hours.",
+          "pl": "Trzy funty za dwie godziny."
+        }
+      ],
+      "textHash": "52e4326a08ce97ad"
+    },
+    {
+      "id": "b1-53-plaza.p03",
+      "en": "Good, I will take two.",
+      "pl": "Dobrze, wezmę dwa.",
+      "phon": "gud, aj łyl tejk tu",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "take",
+        "two"
+      ],
+      "accept": [
+        "I take two",
+        "will take two"
+      ],
+      "textHash": "a02894b2f828a6e4"
+    },
+    {
+      "id": "b1-53-plaza.p04",
+      "en": "Is it safe to swim here?",
+      "pl": "Czy tu można bezpiecznie pływać?",
+      "phon": "yz yt sejf tu słym hije",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "safe",
+        "swim"
+      ],
+      "accept": [
+        "safe swim here",
+        "is safe to swim"
+      ],
+      "replies": [
+        {
+          "en": "Yes, it is safe. Stay between the flags.",
+          "pl": "Tak, jest bezpiecznie. Proszę pływać między flagami."
+        },
+        {
+          "en": "No, the waves are strong today.",
+          "pl": "Nie, dziś są silne fale."
+        }
+      ],
+      "textHash": "281a93c43934e500"
+    },
+    {
+      "id": "b1-53-plaza.p05",
+      "en": "Where can I buy sun cream?",
+      "pl": "Gdzie mogę kupić krem do opalania?",
+      "phon": "łe ken aj baj san krim",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "buy",
+        "cream"
+      ],
+      "accept": [
+        "buy sun cream",
+        "where buy cream"
+      ],
+      "replies": [
+        {
+          "en": "There is a shop over there.",
+          "pl": "Tam jest sklep."
+        },
+        {
+          "en": "At the kiosk, on the left.",
+          "pl": "W kiosku, po lewej."
+        }
+      ],
+      "textHash": "f3a9447b633890aa"
+    },
+    {
+      "id": "b1-53-plaza.p06",
+      "en": "Sorry, could you speak more slowly?",
+      "pl": "Przepraszam, czy może Pan/Pani mówić wolniej?",
+      "phon": "so-ri, kud ju spik mo słoł-li",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "slowly"
+      ],
+      "accept": [
+        "speak slowly",
+        "more slowly"
+      ],
+      "textHash": "985baf9ff1355e3f"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-53-plaza.g01",
+      "en": "It is hot, I will buy some water.",
+      "pl": "Gorąco, kupię wodę. (decyzja w tej chwili)",
+      "phon": "yt yz hot, aj łyl baj sam ło-te",
+      "textHash": "7242cd9ced19fffb"
+    },
+    {
+      "id": "b1-53-plaza.g02",
+      "en": "We are going to swim tomorrow.",
+      "pl": "Jutro zamierzamy pływać. (plan)",
+      "phon": "łi a goł-ing tu słym tu-mo-roł",
+      "textHash": "8710c0920641922a"
+    },
+    {
+      "id": "b1-53-plaza.g03",
+      "en": "Look at the clouds! It is going to rain.",
+      "pl": "Patrz na chmury! Będzie padać. (widać po znakach)",
+      "phon": "luk et de kłałdz, yt yz goł-ing tu rejn",
+      "textHash": "4bf931eafa59dadc"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-53-plaza.p02",
+      "hint": "How much is a deckchair ..."
+    },
+    {
+      "item": "b1-53-plaza.p04",
+      "hint": "Is it safe to ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-53-plaza.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "f4931995aed0b8d4"
+    },
+    {
+      "id": "b1-53-plaza.d02",
+      "who": "learner",
+      "expect": [
+        "b1-53-plaza.p02"
+      ],
+      "hint_pl": "Zapytaj, ile kosztuje leżak na cały dzień.",
+      "options": [
+        {
+          "item": "b1-53-plaza.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-53-plaza.p05",
+          "ok": false,
+          "feedback_pl": "Krem kupisz później. Teraz pytasz o leżak."
+        },
+        {
+          "item": "a2-11-pamiatki.p01",
+          "ok": false,
+          "feedback_pl": "To pytanie przyda się w sklepie z pamiątkami."
+        }
+      ]
+    },
+    {
+      "id": "b1-53-plaza.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Five pounds for the whole day.",
+      "pl": "Pięć funtów za cały dzień.",
+      "textHash": "57f57e744e7855a6"
+    },
+    {
+      "id": "b1-53-plaza.d04",
+      "who": "learner",
+      "expect": [
+        "b1-53-plaza.p03"
+      ],
+      "hint_pl": "Zdecyduj od razu i powiedz, że bierzesz dwa.",
+      "options": [
+        {
+          "item": "b1-53-plaza.p01",
+          "ok": false,
+          "feedback_pl": "To plan na cały dzień. Tu podejmujesz decyzję o leżakach."
+        },
+        {
+          "item": "b1-53-plaza.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-53-plaza.p04",
+          "ok": false,
+          "feedback_pl": "Pytanie o pływanie zadasz za chwilę."
+        }
+      ]
+    },
+    {
+      "id": "b1-53-plaza.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here you are. Enjoy the sun.",
+      "pl": "Proszę bardzo. Miłego słońca.",
+      "textHash": "2aee9447b6e977c4"
+    },
+    {
+      "id": "b1-53-plaza.d06",
+      "who": "learner",
+      "expect": [
+        "b1-53-plaza.p04"
+      ],
+      "hint_pl": "Zapytaj, czy można tu bezpiecznie pływać.",
+      "options": [
+        {
+          "item": "b1-53-plaza.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-53-plaza.p02",
+          "ok": false,
+          "feedback_pl": "O cenę leżaka już zapytałeś."
+        },
+        {
+          "item": "b1-53-plaza.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie o krem. Teraz chodzi o pływanie."
+        }
+      ]
+    },
+    {
+      "id": "b1-53-plaza.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, but stay between the flags. The sun is strong today.",
+      "pl": "Tak, ale proszę pływać między flagami. Dziś słońce jest mocne.",
+      "textHash": "cf42b518554aeb65"
+    },
+    {
+      "id": "b1-53-plaza.d08",
+      "who": "learner",
+      "expect": [
+        "b1-53-plaza.p05"
+      ],
+      "hint_pl": "Zapytaj, gdzie kupić krem do opalania.",
+      "options": [
+        {
+          "item": "b1-53-plaza.p03",
+          "ok": false,
+          "feedback_pl": "Leżaki już wziąłeś. Teraz potrzebny jest krem."
+        },
+        {
+          "item": "b1-53-plaza.p05",
+          "ok": true
+        },
+        {
+          "item": "b1-53-plaza.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie o planach. Tu pytasz, gdzie kupić krem."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-53-plaza.p01",
+      "b1-53-plaza.p02",
+      "b1-53-plaza.p03",
+      "b1-53-plaza.p04",
+      "b1-53-plaza.p05"
+    ],
+    "rescue": "b1-53-plaza.p06",
+    "tip_pl": "Plan mówisz przez „going to”, nagłą decyzję przez „will”. Na plażę weź krem z filtrem i wodę."
+  },
+  "external": {
+    "a2-11-pamiatki.p01": {
+      "id": "a2-11-pamiatki.p01",
+      "en": "How much is this?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz dys",
+      "textHash": "c71b1e6dc0159c83"
+    }
+  }
+}

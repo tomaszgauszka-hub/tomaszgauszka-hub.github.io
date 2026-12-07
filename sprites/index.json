@@ -1,0 +1,1469 @@
+[
+  {
+    "id": "cat.apteka",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.hotel",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.lotnisko",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.miasto",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.pamiatki",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.pieniadze",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.podstawy",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.pomoc",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.restauracja",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.sklep",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.transport",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "cat.zdrowie",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.address",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.air-conditioner",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.alarm-clock",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.ambulance",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.answer",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.apple",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.arrow-down",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.arrow-left",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.arrow-path",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.arrow-right",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.arrow-straight",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.audio-guide",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bag",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bag-tag",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bags",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.basket",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.battery",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bed",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.belt",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bike",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bill",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.blanket",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.boarding-pass",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bottle",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.brain",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bread",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.breakfast",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.broken-box",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.bus",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.cake",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.calendar",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.calendar-cross",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.calendar-year",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.camera",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.car",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.card",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.cash",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.cash-machine",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.charger",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.check",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.cheese",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.chicken",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.child",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.children",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.clock",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.cloud",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.coffee",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.coin",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.contract",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.cream",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.cross",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.daughter",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.deckchair",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.discount-tag",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.doctor",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.driver",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.driving-licence",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.egg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.empty-box",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.envelope",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.exclamation",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.eye",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.face-happy",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.face-sad",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.family",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.fire",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.flag-pl",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.flag-uk",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.flight-board",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.flowers",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.footsteps",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.form",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.friend",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.gift",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.grandchild",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.group-they",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.group-we",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.guide",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.hand",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.hand-coins",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.handshake",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.head",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.heating",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.helmet",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.help",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.helping-hand",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.honey",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.hourglass",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.house",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.husband",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.id-card",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.insurance-card",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.invitation",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.jacket",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.key",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.key-card",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.laptop",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.lifebuoy",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.lift",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.light-switch",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.lightbulb",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.lost-tag",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.magnet",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.magnifier",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.man",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.map",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.map-pin",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.medicine",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.menu",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.meter",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.milk",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.minibar",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.moon",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.mouth",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.name-tag",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.no",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.no-entry",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.pain",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.palette",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.parcel",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.passport",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.password",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.pen",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.person-cross",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.person-me",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.person-question",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.person-you",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.petrol",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.phone",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.photo",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.pin-here",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.pin-there",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.plane",
+    "width": 32,
+    "height": 32,
+    "frames": 4,
+    "ms": 300
+  },
+  {
+    "id": "obj.plaster",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.plate",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.please",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.police-car",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.postcard",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.pound",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.prescription",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.price-high",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.price-low",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.price-tag",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.question",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.rain",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.receipt",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.repeat",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.report",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.reservation",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.scales",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.seat",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.seat-belt",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.shirt",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.shoes",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.shower",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.sign-closed",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.sign-open",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.sim-card",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.siren",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.size-big",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.size-small",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.size-tag",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.snail",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.snow",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.son",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.soup",
+    "width": 32,
+    "height": 32,
+    "frames": 4,
+    "ms": 300
+  },
+  {
+    "id": "obj.speech-arrow",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.speech-bubble",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.star",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.stethoscope",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.stomach",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.stop",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.stopwatch",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.strawberry",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.suitcase",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.suitcase-open",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.sun",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.sun-cream",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.sunrise",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.table",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.tablet",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.taxi",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.tea",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.thank-you",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.thermometer",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.thief",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.throat",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.thumbs-down",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.thumbs-up",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.ticket",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.tickets",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.timetable",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.tomato",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.towel",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.train",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.tray",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.trousers",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.umbrella",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.voucher",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.wallet",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.warning",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.water",
+    "width": 32,
+    "height": 32,
+    "frames": 4,
+    "ms": 300
+  },
+  {
+    "id": "obj.wave",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.wave-goodbye",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.wife",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.wifi",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.wind",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.window",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.woman",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.wrench",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "obj.yes",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.beach",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.bus-stop",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.castle",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.church",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.cloakroom",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.gate",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.hospital",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.hotel",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.hotel-room",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.info-desk",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.museum",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.platform",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.police-station",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.reception",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.sea",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.security",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.station",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.street",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.ticket-office",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "place.toilet",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "id": "scene.airport",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 400
+  },
+  {
+    "id": "scene.apartment",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.beach",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 400
+  },
+  {
+    "id": "scene.bus-stop",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 400
+  },
+  {
+    "id": "scene.clothes-shop",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.dinner-table",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 350
+  },
+  {
+    "id": "scene.doctor",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.exchange",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.grocery",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.hotel-lobby",
+    "width": 128,
+    "height": 80,
+    "frames": 3,
+    "ms": 400
+  },
+  {
+    "id": "scene.hotel-room",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.library",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.living-room",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.market",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 400
+  },
+  {
+    "id": "scene.museum",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 400
+  },
+  {
+    "id": "scene.night-street",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.old-town",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 400
+  },
+  {
+    "id": "scene.park",
+    "width": 128,
+    "height": 80,
+    "frames": 3,
+    "ms": 400
+  },
+  {
+    "id": "scene.pharmacy",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.phone-shop",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.plane-cabin",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.police",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.rental",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.restaurant",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 300
+  },
+  {
+    "id": "scene.souvenir-shop",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 400
+  },
+  {
+    "id": "scene.station",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 500
+  },
+  {
+    "id": "scene.street",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.street-cafe",
+    "width": 128,
+    "height": 80,
+    "frames": 4,
+    "ms": 300
+  },
+  {
+    "id": "scene.study-desk",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.taxi",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "scene.tourist-info",
+    "width": 128,
+    "height": 80
+  },
+  {
+    "id": "ui.back",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.folder",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.home",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.lock",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.mic",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.next",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.phone",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.play",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.print",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.review",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.settings",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.slow",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "id": "ui.stop",
+    "width": 24,
+    "height": 24
+  }
+]

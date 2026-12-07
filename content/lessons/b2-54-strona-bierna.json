@@ -1,0 +1,397 @@
+{
+  "id": "b2-54-strona-bierna",
+  "level": "B2",
+  "order": 54,
+  "free": false,
+  "title_pl": "Strona bierna, it was stolen",
+  "title_en": "The passive: it was stolen",
+  "situation": "Coś zginęło albo zostało zniszczone w podróży. Uczysz się mówić, co się stało, gdy nie wiesz, kto to zrobił.",
+  "scene": "scene.library",
+  "grammar": "g-passive",
+  "goals": [
+    "Umiem zgłosić, że mój telefon został skradziony.",
+    "Umiem zapytać, czy moja torba została znaleziona.",
+    "Umiem zapytać, czy bagaż można dostarczyć do hotelu.",
+    "Umiem poprosić, żeby ktoś powiedział to prościej."
+  ],
+  "vocab": [
+    {
+      "id": "b2-54-strona-bierna.w01",
+      "en": "stolen",
+      "pl": "skradziony",
+      "phon": "stoł-len",
+      "sprite": "obj.thief",
+      "category": "pomoc",
+      "textHash": "823d95a9a728f14d"
+    },
+    {
+      "id": "b2-54-strona-bierna.w02",
+      "en": "damaged",
+      "pl": "uszkodzony",
+      "phon": "de-midżd",
+      "sprite": "obj.broken-box",
+      "category": "pomoc",
+      "textHash": "41f0c27c00e8018f"
+    },
+    {
+      "id": "b2-54-strona-bierna.w03",
+      "en": "lost",
+      "pl": "zgubiony",
+      "phon": "lost",
+      "sprite": "obj.lost-tag",
+      "category": "pomoc",
+      "textHash": "76f75e6129fe3013"
+    },
+    {
+      "id": "b2-54-strona-bierna.w04",
+      "en": "found",
+      "pl": "znaleziony",
+      "phon": "fałnd",
+      "sprite": "obj.magnifier",
+      "category": "pomoc",
+      "textHash": "bcc649cfdb8cc557"
+    },
+    {
+      "id": "b2-54-strona-bierna.w05",
+      "en": "repaired",
+      "pl": "naprawiony",
+      "phon": "ry-ped",
+      "sprite": "obj.wrench",
+      "category": "pomoc",
+      "textHash": "3baf75ce884746c4"
+    },
+    {
+      "id": "b2-54-strona-bierna.w06",
+      "en": "delivered",
+      "pl": "dostarczony",
+      "phon": "dy-ly-wed",
+      "sprite": "obj.parcel",
+      "category": "pomoc",
+      "textHash": "373e0712c83cffe1"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-54-strona-bierna.p01",
+      "en": "My phone was stolen this morning.",
+      "pl": "Mój telefon został skradziony dziś rano.",
+      "phon": "maj fołn łoz sto-len dys mo-ning",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "phone",
+        "stolen"
+      ],
+      "accept": [
+        "phone stolen",
+        "my phone is stolen",
+        "somebody stole my phone"
+      ],
+      "replies": [
+        {
+          "en": "Where did it happen?",
+          "pl": "Gdzie to się stało?"
+        },
+        {
+          "en": "Please fill in this form.",
+          "pl": "Proszę wypełnić ten formularz."
+        },
+        {
+          "en": "What does it look like?",
+          "pl": "Jak on wygląda?"
+        }
+      ],
+      "textHash": "4f033bf58c8f5de0"
+    },
+    {
+      "id": "b2-54-strona-bierna.p02",
+      "en": "My suitcase was damaged during the flight.",
+      "pl": "Moja walizka została uszkodzona podczas lotu.",
+      "phon": "maj sut-kejs łoz de-midżd dju-ring de flajt",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "suitcase",
+        "damaged"
+      ],
+      "accept": [
+        "suitcase damaged",
+        "my suitcase is damaged"
+      ],
+      "textHash": "476ca2f8b24ede8f"
+    },
+    {
+      "id": "b2-54-strona-bierna.p03",
+      "en": "Has my bag been found?",
+      "pl": "Czy moja torba została już znaleziona?",
+      "phon": "hez maj beg bin fałnd",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "bag",
+        "found"
+      ],
+      "accept": [
+        "bag found",
+        "is my bag found"
+      ],
+      "replies": [
+        {
+          "en": "No, not yet.",
+          "pl": "Nie, jeszcze nie."
+        },
+        {
+          "en": "Yes, it is at the desk.",
+          "pl": "Tak, jest przy okienku."
+        },
+        {
+          "en": "What colour is it?",
+          "pl": "Jakiego jest koloru?"
+        }
+      ],
+      "textHash": "d8ad1f0d057929ea"
+    },
+    {
+      "id": "b2-54-strona-bierna.p04",
+      "en": "When will it be repaired?",
+      "pl": "Kiedy zostanie naprawione?",
+      "phon": "łen łyl yt bi ry-ped",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "repaired"
+      ],
+      "accept": [
+        "when repaired",
+        "when it repaired"
+      ],
+      "textHash": "58ed2da0ddd8d7d0"
+    },
+    {
+      "id": "b2-54-strona-bierna.p05",
+      "en": "Can it be delivered to my hotel?",
+      "pl": "Czy można to dostarczyć do mojego hotelu?",
+      "phon": "ken yt bi dy-ly-wed tu maj hoł-tel",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "delivered",
+        "hotel"
+      ],
+      "accept": [
+        "delivered to hotel",
+        "send to my hotel"
+      ],
+      "replies": [
+        {
+          "en": "Yes, we can send it.",
+          "pl": "Tak, możemy to wysłać."
+        },
+        {
+          "en": "What is the address?",
+          "pl": "Jaki jest adres?"
+        }
+      ],
+      "textHash": "ba365e9fb81ce6b7"
+    },
+    {
+      "id": "b2-54-strona-bierna.p06",
+      "en": "Sorry, could you say it more simply?",
+      "pl": "Przepraszam, czy może Pan/Pani powiedzieć to prościej?",
+      "phon": "so-ri, kud ju sej yt mo sym-pli",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "simply"
+      ],
+      "accept": [
+        "more simply",
+        "say it simply"
+      ],
+      "textHash": "408733fbb0fb6d72"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-54-strona-bierna.g01",
+      "en": "My wallet was stolen.",
+      "pl": "Mój portfel został skradziony.",
+      "phon": "maj ło-lyt łoz sto-len",
+      "textHash": "55e382c9bdb15004"
+    },
+    {
+      "id": "b2-54-strona-bierna.g02",
+      "en": "The rooms are cleaned every day.",
+      "pl": "Pokoje są sprzątane codziennie.",
+      "phon": "de rumz a klind ew-ri dej",
+      "textHash": "228a94027569a0f7"
+    },
+    {
+      "id": "b2-54-strona-bierna.g03",
+      "en": "The keys were found yesterday.",
+      "pl": "Klucze zostały znalezione wczoraj.",
+      "phon": "de kiz łe fałnd jes-te-dej",
+      "textHash": "bdd098b7c5318ca0"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-54-strona-bierna.p01",
+      "hint": "My phone was ..."
+    },
+    {
+      "item": "b2-54-strona-bierna.p03",
+      "hint": "Has my bag been ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-54-strona-bierna.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good afternoon. How can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "908891b096fd3aae"
+    },
+    {
+      "id": "b2-54-strona-bierna.d02",
+      "who": "learner",
+      "expect": [
+        "b2-54-strona-bierna.p01"
+      ],
+      "hint_pl": "Zgłoś, że dziś rano skradziono Ci telefon.",
+      "options": [
+        {
+          "item": "b2-54-strona-bierna.p01",
+          "ok": true
+        },
+        {
+          "item": "b2-54-strona-bierna.p04",
+          "ok": false,
+          "feedback_pl": "Naprawa to inny temat. Najpierw zgłaszasz kradzież."
+        },
+        {
+          "item": "a2-05-lotnisko.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie jest z lotniska, przy podawaniu paszportu."
+        }
+      ]
+    },
+    {
+      "id": "b2-54-strona-bierna.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am sorry to hear that. Was anything else lost?",
+      "pl": "Przykro mi. Czy zginęło coś jeszcze?",
+      "textHash": "bb4266296e094c21"
+    },
+    {
+      "id": "b2-54-strona-bierna.d04",
+      "who": "learner",
+      "expect": [
+        "b2-54-strona-bierna.p03"
+      ],
+      "hint_pl": "Zapytaj, czy Twoja torba została znaleziona.",
+      "options": [
+        {
+          "item": "b2-54-strona-bierna.p02",
+          "ok": false,
+          "feedback_pl": "Walizka jest tylko uszkodzona, a nie zgubiona."
+        },
+        {
+          "item": "b2-54-strona-bierna.p03",
+          "ok": true
+        },
+        {
+          "item": "b2-54-strona-bierna.p05",
+          "ok": false,
+          "feedback_pl": "Dostawa do hotelu będzie ważna później, gdy torba się znajdzie."
+        }
+      ]
+    },
+    {
+      "id": "b2-54-strona-bierna.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Not yet. We will call you if it is found.",
+      "pl": "Jeszcze nie. Zadzwonimy, jeśli zostanie znaleziona.",
+      "textHash": "c440c905c8ce42ba"
+    },
+    {
+      "id": "b2-54-strona-bierna.d06",
+      "who": "learner",
+      "expect": [
+        "b2-54-strona-bierna.p05"
+      ],
+      "hint_pl": "Zapytaj, czy torbę można dostarczyć do hotelu.",
+      "options": [
+        {
+          "item": "b2-54-strona-bierna.p05",
+          "ok": true
+        },
+        {
+          "item": "b2-54-strona-bierna.p01",
+          "ok": false,
+          "feedback_pl": "Kradzież telefonu już zgłosiłeś. Teraz mówimy o torbie."
+        },
+        {
+          "item": "b2-54-strona-bierna.p04",
+          "ok": false,
+          "feedback_pl": "Tu nic nie jest zepsute, więc naprawa nie pasuje."
+        }
+      ]
+    },
+    {
+      "id": "b2-54-strona-bierna.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, it can be sent to your hotel within twenty-four hours.",
+      "pl": "Tak, można ją wysłać do Pana/Pani hotelu w ciągu dwudziestu czterech godzin.",
+      "textHash": "3c39542da50d1763"
+    },
+    {
+      "id": "b2-54-strona-bierna.d08",
+      "who": "learner",
+      "expect": [
+        "b2-54-strona-bierna.p06"
+      ],
+      "hint_pl": "Poproś, żeby powiedział to prościej.",
+      "options": [
+        {
+          "item": "b2-54-strona-bierna.p03",
+          "ok": false,
+          "feedback_pl": "O torbę już pytałeś. Teraz nie rozumiesz odpowiedzi."
+        },
+        {
+          "item": "b2-54-strona-bierna.p02",
+          "ok": false,
+          "feedback_pl": "To zdanie o uszkodzonej walizce, a Ty chcesz prostszej odpowiedzi."
+        },
+        {
+          "item": "b2-54-strona-bierna.p06",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-54-strona-bierna.p01",
+      "b2-54-strona-bierna.p02",
+      "b2-54-strona-bierna.p03",
+      "b2-54-strona-bierna.p04",
+      "b2-54-strona-bierna.p05"
+    ],
+    "rescue": "b2-54-strona-bierna.p06",
+    "tip_pl": "Zgłaszając stratę, pokaż telefon z gotowym zdaniem i zapytaj o numer zgłoszenia. Zrób zdjęcie formularza."
+  },
+  "external": {
+    "a2-05-lotnisko.p01": {
+      "id": "a2-05-lotnisko.p01",
+      "en": "Here is my passport.",
+      "pl": "Oto mój paszport.",
+      "phon": "hijer yz maj pas-pot",
+      "textHash": "f1eb28a1f8a8851f"
+    }
+  }
+}

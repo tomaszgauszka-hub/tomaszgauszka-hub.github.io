@@ -1,0 +1,367 @@
+{
+  "id": "a1-03-powitania",
+  "level": "A1",
+  "order": 3,
+  "free": true,
+  "title_pl": "Powitania i przedstawianie się",
+  "title_en": "Hello and introductions",
+  "situation": "Przyjeżdżasz do hotelu. Recepcjonista wita Cię i pyta o imię. Warto odpowiedzieć z uśmiechem.",
+  "scene": "scene.hotel-lobby",
+  "grammar": "g-to-be",
+  "goals": [
+    "Umiem się przywitać i pożegnać.",
+    "Umiem powiedzieć, jak mam na imię.",
+    "Umiem powiedzieć, że jestem z Polski.",
+    "Umiem powiedzieć „miło mi”."
+  ],
+  "vocab": [
+    {
+      "id": "a1-03-powitania.w01",
+      "en": "hello",
+      "pl": "cześć, dzień dobry",
+      "phon": "he-loł",
+      "sprite": "obj.wave",
+      "category": "podstawy",
+      "textHash": "2cf24dba5fb0a30e"
+    },
+    {
+      "id": "a1-03-powitania.w02",
+      "en": "goodbye",
+      "pl": "do widzenia",
+      "phon": "gud-baj",
+      "sprite": "obj.wave-goodbye",
+      "category": "podstawy",
+      "textHash": "82e35a63ceba37e9"
+    },
+    {
+      "id": "a1-03-powitania.w03",
+      "en": "name",
+      "pl": "imię",
+      "phon": "nejm",
+      "sprite": "obj.name-tag",
+      "category": "podstawy",
+      "textHash": "82a3537ff0dbce7e"
+    },
+    {
+      "id": "a1-03-powitania.w04",
+      "en": "morning",
+      "pl": "rano",
+      "phon": "mo-ning",
+      "sprite": "obj.sun",
+      "category": "podstawy",
+      "textHash": "c23b31a0179b550f"
+    },
+    {
+      "id": "a1-03-powitania.w05",
+      "en": "evening",
+      "pl": "wieczór",
+      "phon": "iw-ning",
+      "sprite": "obj.moon",
+      "category": "podstawy",
+      "textHash": "e5bd0801d10e5965"
+    },
+    {
+      "id": "a1-03-powitania.w06",
+      "en": "friend",
+      "pl": "przyjaciel",
+      "phon": "frend",
+      "sprite": "obj.friend",
+      "category": "podstawy",
+      "textHash": "cde48537ca2c2808"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-03-powitania.p01",
+      "en": "My name is Anna.",
+      "pl": "Mam na imię Anna.",
+      "phon": "maj nejm yz e-na",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "name"
+      ],
+      "accept": [
+        "my name Anna",
+        "name is Anna"
+      ],
+      "replies": [
+        {
+          "en": "Nice to meet you.",
+          "pl": "Miło mi poznać."
+        },
+        {
+          "en": "How do you spell it?",
+          "pl": "Jak to się pisze?"
+        }
+      ],
+      "textHash": "f2bcee7fee63129d"
+    },
+    {
+      "id": "a1-03-powitania.p02",
+      "en": "Nice to meet you.",
+      "pl": "Miło mi Pana/Panią poznać.",
+      "phon": "najs tu mit ju",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "nice",
+        "meet"
+      ],
+      "accept": [
+        "nice to meet",
+        "pleased to meet you"
+      ],
+      "textHash": "39954823f73a76e3"
+    },
+    {
+      "id": "a1-03-powitania.p03",
+      "en": "Good morning.",
+      "pl": "Dzień dobry (rano).",
+      "phon": "gud mo-ning",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "morning"
+      ],
+      "accept": [
+        "morning",
+        "good morning"
+      ],
+      "textHash": "e3522eadca07c950"
+    },
+    {
+      "id": "a1-03-powitania.p04",
+      "en": "How are you?",
+      "pl": "Jak się Pan/Pani ma?",
+      "phon": "hał a ju",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "how"
+      ],
+      "accept": [
+        "how are you",
+        "how you"
+      ],
+      "textHash": "df287dfc1406ed2b"
+    },
+    {
+      "id": "a1-03-powitania.p05",
+      "en": "I am from Poland.",
+      "pl": "Jestem z Polski.",
+      "phon": "aj em from poł-lend",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "poland"
+      ],
+      "accept": [
+        "from Poland",
+        "I from Poland"
+      ],
+      "replies": [
+        {
+          "en": "Oh, nice! Welcome.",
+          "pl": "O, miło! Witamy."
+        },
+        {
+          "en": "Poland? Very nice.",
+          "pl": "Polska? Bardzo ładnie."
+        }
+      ],
+      "textHash": "61808bf85734b80a"
+    },
+    {
+      "id": "a1-03-powitania.p06",
+      "en": "Thank you. Goodbye.",
+      "pl": "Dziękuję. Do widzenia.",
+      "phon": "senk ju. gud-baj",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "goodbye"
+      ],
+      "accept": [
+        "goodbye",
+        "thank you goodbye"
+      ],
+      "textHash": "a1fcd448d33c642e"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-03-powitania.g01",
+      "en": "I am Anna.",
+      "pl": "Jestem Anna.",
+      "phon": "aj em e-ne",
+      "textHash": "2498a4e5e4426354"
+    },
+    {
+      "id": "a1-03-powitania.g02",
+      "en": "She is my friend.",
+      "pl": "Ona jest moją przyjaciółką.",
+      "phon": "szi yz maj frend",
+      "textHash": "69da1a01cb3aaef7"
+    },
+    {
+      "id": "a1-03-powitania.g03",
+      "en": "We are friends.",
+      "pl": "Jesteśmy przyjaciółmi.",
+      "phon": "łi a frendz",
+      "textHash": "acf7e8a43cd6c9c1"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-03-powitania.p01",
+      "hint": "My name is ..."
+    },
+    {
+      "item": "a1-03-powitania.p02",
+      "hint": "Nice to ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-03-powitania.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Welcome to our hotel.",
+      "pl": "Dzień dobry. Witamy w naszym hotelu.",
+      "textHash": "f57ad27430b49ca4"
+    },
+    {
+      "id": "a1-03-powitania.d02",
+      "who": "learner",
+      "expect": [
+        "a1-03-powitania.p03"
+      ],
+      "hint_pl": "Przywitaj się, jest rano.",
+      "options": [
+        {
+          "item": "a1-03-powitania.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-03-powitania.p06",
+          "ok": false,
+          "feedback_pl": "To pożegnanie. Dopiero się witasz."
+        },
+        {
+          "item": "a1-03-powitania.p05",
+          "ok": false,
+          "feedback_pl": "Ładne zdanie, ale najpierw wypada się przywitać."
+        }
+      ]
+    },
+    {
+      "id": "a1-03-powitania.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am Peter. What is your name?",
+      "pl": "Jestem Peter. Jak się Pan/Pani nazywa?",
+      "textHash": "27002f45e9047b62"
+    },
+    {
+      "id": "a1-03-powitania.d04",
+      "who": "learner",
+      "expect": [
+        "a1-03-powitania.p01"
+      ],
+      "hint_pl": "Powiedz, jak masz na imię.",
+      "options": [
+        {
+          "item": "a1-03-powitania.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-03-powitania.p04",
+          "ok": false,
+          "feedback_pl": "To pytanie „jak się masz”. Tu pytają o imię."
+        },
+        {
+          "item": "a1-03-powitania.p05",
+          "ok": false,
+          "feedback_pl": "To mówi, skąd jesteś. Pytają o imię."
+        }
+      ]
+    },
+    {
+      "id": "a1-03-powitania.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Nice to meet you. Where are you from?",
+      "pl": "Miło mi. Skąd Pan/Pani jest?",
+      "textHash": "045a4a7686301af2"
+    },
+    {
+      "id": "a1-03-powitania.d06",
+      "who": "learner",
+      "expect": [
+        "a1-03-powitania.p05"
+      ],
+      "hint_pl": "Powiedz, że jesteś z Polski.",
+      "options": [
+        {
+          "item": "a1-03-powitania.p02",
+          "ok": false,
+          "feedback_pl": "Miło, ale pytają, skąd jesteś. Najpierw odpowiedz."
+        },
+        {
+          "item": "a1-03-powitania.p03",
+          "ok": false,
+          "feedback_pl": "To powitanie. Tu pytają, skąd jesteś."
+        },
+        {
+          "item": "a1-03-powitania.p05",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a1-03-powitania.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here is your key. Have a nice day.",
+      "pl": "Oto klucz. Miłego dnia.",
+      "textHash": "f95e2695e73e67c1"
+    },
+    {
+      "id": "a1-03-powitania.d08",
+      "who": "learner",
+      "expect": [
+        "a1-03-powitania.p06"
+      ],
+      "hint_pl": "Podziękuj i pożegnaj się.",
+      "options": [
+        {
+          "item": "a1-03-powitania.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-03-powitania.p03",
+          "ok": false,
+          "feedback_pl": "To powitanie. Teraz się żegnasz."
+        },
+        {
+          "item": "a1-03-powitania.p01",
+          "ok": false,
+          "feedback_pl": "Imię już podałeś. Teraz podziękuj."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-03-powitania.p01",
+      "a1-03-powitania.p02",
+      "a1-03-powitania.p03",
+      "a1-03-powitania.p04",
+      "a1-03-powitania.p05"
+    ],
+    "rescue": "a1-03-powitania.p06",
+    "tip_pl": "Zamień „Anna” na swoje imię. Uśmiech i „hello” działają na całym świecie."
+  },
+  "external": {}
+}

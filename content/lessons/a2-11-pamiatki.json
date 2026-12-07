@@ -1,0 +1,376 @@
+{
+  "id": "a2-11-pamiatki",
+  "level": "A2",
+  "order": 32,
+  "free": false,
+  "title_pl": "Sklep z pamiątkami",
+  "title_en": "The souvenir shop",
+  "situation": "Jesteś w sklepie z pamiątkami. Szukasz prezentu i chcesz zapłacić.",
+  "scene": "scene.souvenir-shop",
+  "grammar": "g-present-continuous",
+  "goals": [
+    "Umiem zapytać o cenę.",
+    "Umiem powiedzieć, że szukam prezentu albo tylko się rozglądam.",
+    "Umiem zapytać, czy mogę zapłacić kartą lub gotówką."
+  ],
+  "vocab": [
+    {
+      "id": "a2-11-pamiatki.w01",
+      "en": "gift",
+      "pl": "prezent",
+      "phon": "gyft",
+      "sprite": "obj.gift",
+      "category": "pamiatki",
+      "textHash": "a1954b15a7459a2f"
+    },
+    {
+      "id": "a2-11-pamiatki.w02",
+      "en": "magnet",
+      "pl": "magnes",
+      "phon": "meg-net",
+      "sprite": "obj.magnet",
+      "category": "pamiatki",
+      "textHash": "ed05dd4d068fc00d"
+    },
+    {
+      "id": "a2-11-pamiatki.w03",
+      "en": "postcard",
+      "pl": "pocztówka",
+      "phon": "połst-kad",
+      "sprite": "obj.postcard",
+      "category": "pamiatki",
+      "textHash": "22f0b24b528b0902"
+    },
+    {
+      "id": "a2-11-pamiatki.w04",
+      "en": "price",
+      "pl": "cena",
+      "phon": "prajs",
+      "sprite": "obj.price-tag",
+      "category": "sklep",
+      "textHash": "683b531f41ec88a2"
+    },
+    {
+      "id": "a2-11-pamiatki.w05",
+      "en": "card",
+      "pl": "karta płatnicza",
+      "phon": "kad",
+      "sprite": "obj.card",
+      "category": "sklep",
+      "textHash": "8367cd66fdd136bb"
+    },
+    {
+      "id": "a2-11-pamiatki.w06",
+      "en": "cash",
+      "pl": "gotówka",
+      "phon": "kesz",
+      "sprite": "obj.cash",
+      "category": "sklep",
+      "textHash": "ab0fcec08e18a7bc"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-11-pamiatki.p01",
+      "en": "How much is this?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz dys",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "how",
+        "much"
+      ],
+      "accept": [
+        "how much",
+        "how much this"
+      ],
+      "replies": [
+        {
+          "en": "It is ten euros.",
+          "pl": "To kosztuje dziesięć euro."
+        },
+        {
+          "en": "Two for fifteen euros.",
+          "pl": "Dwa za piętnaście euro."
+        }
+      ],
+      "textHash": "c71b1e6dc0159c83"
+    },
+    {
+      "id": "a2-11-pamiatki.p02",
+      "en": "I am looking for a gift.",
+      "pl": "Szukam prezentu.",
+      "phon": "aj em luk-ing for e gyft",
+      "category": "pamiatki",
+      "show_phone": false,
+      "keywords": [
+        "looking",
+        "gift"
+      ],
+      "accept": [
+        "I looking for a gift",
+        "I am look for a gift",
+        "a gift please"
+      ],
+      "textHash": "895c3f60edda702b"
+    },
+    {
+      "id": "a2-11-pamiatki.p03",
+      "en": "Just looking, thank you.",
+      "pl": "Tylko się rozglądam, dziękuję.",
+      "phon": "dżast luk-ing, senk ju",
+      "category": "pamiatki",
+      "show_phone": false,
+      "keywords": [
+        "looking"
+      ],
+      "accept": [
+        "just looking",
+        "only looking thank you"
+      ],
+      "textHash": "b527ee1ab4efe3dc"
+    },
+    {
+      "id": "a2-11-pamiatki.p04",
+      "en": "Do you take cards?",
+      "pl": "Czy przyjmujecie karty?",
+      "phon": "du ju tejk kadz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "cards"
+      ],
+      "accept": [
+        "card",
+        "cards please",
+        "can I pay by card"
+      ],
+      "replies": [
+        {
+          "en": "Yes, we do.",
+          "pl": "Tak, przyjmujemy."
+        },
+        {
+          "en": "No, cash only.",
+          "pl": "Nie, tylko gotówka."
+        }
+      ],
+      "textHash": "ffd58234922791c0"
+    },
+    {
+      "id": "a2-11-pamiatki.p05",
+      "en": "Can I pay in cash?",
+      "pl": "Czy mogę zapłacić gotówką?",
+      "phon": "ken aj pej yn kesz",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "cash"
+      ],
+      "accept": [
+        "cash",
+        "pay cash"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Sorry, card only.",
+          "pl": "Przepraszam, tylko kartą."
+        }
+      ],
+      "textHash": "6cfbe11e18ad1619"
+    },
+    {
+      "id": "a2-11-pamiatki.p06",
+      "en": "Can I have a bag, please?",
+      "pl": "Czy mogę prosić torbę?",
+      "phon": "ken aj hew e beg, pliz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "bag"
+      ],
+      "accept": [
+        "bag please",
+        "a bag please"
+      ],
+      "textHash": "015d633fef5790c2"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-11-pamiatki.g01",
+      "en": "I am looking.",
+      "pl": "Szukam (teraz).",
+      "phon": "aj em luk-ing",
+      "textHash": "0bf0287606d26ccd"
+    },
+    {
+      "id": "a2-11-pamiatki.g02",
+      "en": "She is looking.",
+      "pl": "Ona szuka (teraz).",
+      "phon": "szi yz luk-ing",
+      "textHash": "e2abc07466f614fe"
+    },
+    {
+      "id": "a2-11-pamiatki.g03",
+      "en": "They are looking.",
+      "pl": "Oni szukają (teraz).",
+      "phon": "dej a luk-ing",
+      "textHash": "fb7d73c8a4ed60c6"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-11-pamiatki.p02",
+      "hint": "I am looking ..."
+    },
+    {
+      "item": "a2-11-pamiatki.p01",
+      "hint": "How much ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-11-pamiatki.d01",
+      "who": "staff",
+      "voice": "f",
+      "en": "Hello! Can I help you?",
+      "pl": "Dzień dobry! W czym mogę pomóc?",
+      "textHash": "0a0b9d3b67113e73"
+    },
+    {
+      "id": "a2-11-pamiatki.d02",
+      "who": "learner",
+      "expect": [
+        "a2-11-pamiatki.p02",
+        "a2-11-pamiatki.p03"
+      ],
+      "hint_pl": "Powiedz, że szukasz prezentu albo że tylko się rozglądasz.",
+      "options": [
+        {
+          "item": "a2-11-pamiatki.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-11-pamiatki.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-05-lotnisko.p01",
+          "ok": false,
+          "feedback_pl": "Paszport przyda się na lotnisku."
+        }
+      ]
+    },
+    {
+      "id": "a2-11-pamiatki.d03",
+      "who": "staff",
+      "voice": "f",
+      "en": "This is a nice magnet.",
+      "pl": "To ładny magnes.",
+      "textHash": "70b77860ebac474c"
+    },
+    {
+      "id": "a2-11-pamiatki.d04",
+      "who": "learner",
+      "expect": [
+        "a2-11-pamiatki.p01"
+      ],
+      "hint_pl": "Zapytaj o cenę.",
+      "options": [
+        {
+          "item": "a2-09-restauracja.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie jest z restauracji."
+        },
+        {
+          "item": "a2-11-pamiatki.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-05-lotnisko.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie z lotniska."
+        }
+      ]
+    },
+    {
+      "id": "a2-11-pamiatki.d05",
+      "who": "staff",
+      "voice": "f",
+      "en": "It is ten euros.",
+      "pl": "To dziesięć euro.",
+      "textHash": "0c56f1b5eb0e2c7a"
+    },
+    {
+      "id": "a2-11-pamiatki.d06",
+      "who": "learner",
+      "expect": [
+        "a2-11-pamiatki.p04",
+        "a2-11-pamiatki.p05"
+      ],
+      "hint_pl": "Zapytaj, jak możesz zapłacić.",
+      "options": [
+        {
+          "item": "a2-11-pamiatki.p02",
+          "ok": false,
+          "feedback_pl": "To już było. Teraz czas zapłacić."
+        },
+        {
+          "item": "a2-11-pamiatki.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-11-pamiatki.p05",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-11-pamiatki.p01",
+      "a2-11-pamiatki.p02",
+      "a2-11-pamiatki.p03",
+      "a2-11-pamiatki.p04",
+      "a2-11-pamiatki.p05"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Ceny często są na metce. Pokaż palcem i zapytaj „How much is this?”."
+  },
+  "external": {
+    "a2-05-lotnisko.p01": {
+      "id": "a2-05-lotnisko.p01",
+      "en": "Here is my passport.",
+      "pl": "Oto mój paszport.",
+      "phon": "hijer yz maj pas-pot",
+      "textHash": "f1eb28a1f8a8851f"
+    },
+    "a2-09-restauracja.p04": {
+      "id": "a2-09-restauracja.p04",
+      "en": "I will have the chicken.",
+      "pl": "Wezmę kurczaka.",
+      "phon": "aj łyl hew de czy-kin",
+      "textHash": "0bb1324990533e0b"
+    },
+    "a2-05-lotnisko.p03": {
+      "id": "a2-05-lotnisko.p03",
+      "en": "Where is gate twelve?",
+      "pl": "Gdzie jest wyjście numer dwanaście?",
+      "phon": "łer yz gejt tłelw",
+      "textHash": "1652550a05765fa6"
+    },
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

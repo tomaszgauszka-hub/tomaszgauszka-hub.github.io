@@ -1,0 +1,377 @@
+{
+  "id": "a1-06-liczby-ceny",
+  "level": "A1",
+  "order": 6,
+  "free": true,
+  "title_pl": "Liczby i ceny",
+  "title_en": "Numbers and prices",
+  "situation": "Jesteś na targu. Chcesz kupić jabłka, zapytać o cenę i zapłacić.",
+  "scene": "scene.market",
+  "grammar": "g-how-much-many",
+  "goals": [
+    "Umiem zapytać, ile coś kosztuje.",
+    "Umiem poprosić o trzy jabłka albo jedną torbę.",
+    "Umiem zapytać, czy mogę zapłacić kartą.",
+    "Umiem powiedzieć, ile funtów daję."
+  ],
+  "vocab": [
+    {
+      "id": "a1-06-liczby-ceny.w01",
+      "en": "price",
+      "pl": "cena",
+      "phon": "prajs",
+      "sprite": "obj.price-tag",
+      "category": "sklep",
+      "textHash": "683b531f41ec88a2"
+    },
+    {
+      "id": "a1-06-liczby-ceny.w02",
+      "en": "pound",
+      "pl": "funt",
+      "phon": "pałnd",
+      "sprite": "obj.coin",
+      "category": "sklep",
+      "textHash": "39d77c4bd9a79b5d"
+    },
+    {
+      "id": "a1-06-liczby-ceny.w03",
+      "en": "cash",
+      "pl": "gotówka",
+      "phon": "kesz",
+      "sprite": "obj.cash",
+      "category": "sklep",
+      "textHash": "ab0fcec08e18a7bc"
+    },
+    {
+      "id": "a1-06-liczby-ceny.w04",
+      "en": "card",
+      "pl": "karta",
+      "phon": "kad",
+      "sprite": "obj.card",
+      "category": "sklep",
+      "textHash": "8367cd66fdd136bb"
+    },
+    {
+      "id": "a1-06-liczby-ceny.w05",
+      "en": "apple",
+      "pl": "jabłko",
+      "phon": "e-pl",
+      "sprite": "obj.apple",
+      "category": "sklep",
+      "textHash": "3a7bd3e2360a3d29"
+    },
+    {
+      "id": "a1-06-liczby-ceny.w06",
+      "en": "bag",
+      "pl": "torba",
+      "phon": "beg",
+      "sprite": "obj.bag",
+      "category": "sklep",
+      "textHash": "c018019b6a8b01ab"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-06-liczby-ceny.p01",
+      "en": "How much is this?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz dys",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "how",
+        "much"
+      ],
+      "accept": [
+        "how much",
+        "how much this"
+      ],
+      "replies": [
+        {
+          "en": "It is five pounds.",
+          "pl": "To kosztuje pięć funtów."
+        },
+        {
+          "en": "It is two pounds.",
+          "pl": "To kosztuje dwa funty."
+        },
+        {
+          "en": "It is ten pounds.",
+          "pl": "To kosztuje dziesięć funtów."
+        }
+      ],
+      "textHash": "c71b1e6dc0159c83"
+    },
+    {
+      "id": "a1-06-liczby-ceny.p02",
+      "en": "Three apples, please.",
+      "pl": "Trzy jabłka, proszę.",
+      "phon": "sri e-plz, pliz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "three",
+        "apples"
+      ],
+      "accept": [
+        "three apples",
+        "3 apples"
+      ],
+      "textHash": "332e9b288815d239"
+    },
+    {
+      "id": "a1-06-liczby-ceny.p03",
+      "en": "Here is ten pounds.",
+      "pl": "Oto dziesięć funtów.",
+      "phon": "hijer yz ten pałndz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "ten"
+      ],
+      "accept": [
+        "ten pounds",
+        "here ten pounds"
+      ],
+      "textHash": "49a41e731c7ebb29"
+    },
+    {
+      "id": "a1-06-liczby-ceny.p04",
+      "en": "Do you take cards?",
+      "pl": "Czy przyjmujecie karty?",
+      "phon": "du ju tejk kadz",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "cards"
+      ],
+      "accept": [
+        "take cards",
+        "you take card"
+      ],
+      "replies": [
+        {
+          "en": "Yes, we do.",
+          "pl": "Tak, przyjmujemy."
+        },
+        {
+          "en": "Sorry, cash only.",
+          "pl": "Przepraszam, tylko gotówka."
+        },
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        }
+      ],
+      "textHash": "ffd58234922791c0"
+    },
+    {
+      "id": "a1-06-liczby-ceny.p05",
+      "en": "How many apples?",
+      "pl": "Ile jabłek?",
+      "phon": "hał me-ni e-plz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "many",
+        "apples"
+      ],
+      "accept": [
+        "how many",
+        "many apples"
+      ],
+      "textHash": "754f5a5fb868b7be"
+    },
+    {
+      "id": "a1-06-liczby-ceny.p06",
+      "en": "One bag, please.",
+      "pl": "Jedną torbę, proszę.",
+      "phon": "łan beg, pliz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "one",
+        "bag"
+      ],
+      "accept": [
+        "one bag",
+        "a bag please"
+      ],
+      "textHash": "f963bbf7d148c660"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-06-liczby-ceny.g01",
+      "en": "How much is it?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz yt",
+      "textHash": "abdfbb3951b780a1"
+    },
+    {
+      "id": "a1-06-liczby-ceny.g02",
+      "en": "How many bags do you have?",
+      "pl": "Ile ma Pan/Pani toreb?",
+      "phon": "hał me-ni begz du ju hew",
+      "textHash": "83e9e30d7ceedfdc"
+    },
+    {
+      "id": "a1-06-liczby-ceny.g03",
+      "en": "I have two bags.",
+      "pl": "Mam dwie torby.",
+      "phon": "aj hew tu begz",
+      "textHash": "ea00b4d6b69dc05e"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-06-liczby-ceny.p01",
+      "hint": "How much is ..."
+    },
+    {
+      "item": "a1-06-liczby-ceny.p02",
+      "hint": "Three ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-06-liczby-ceny.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "f4931995aed0b8d4"
+    },
+    {
+      "id": "a1-06-liczby-ceny.d02",
+      "who": "learner",
+      "expect": [
+        "a1-06-liczby-ceny.p02"
+      ],
+      "hint_pl": "Poproś o trzy jabłka.",
+      "options": [
+        {
+          "item": "a1-06-liczby-ceny.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-06-liczby-ceny.p03",
+          "ok": false,
+          "feedback_pl": "Płacić będziesz na końcu. Teraz zamów jabłka."
+        },
+        {
+          "item": "a1-06-liczby-ceny.p06",
+          "ok": false,
+          "feedback_pl": "Torba jest potrzebna, ale najpierw powiedz, co kupujesz."
+        }
+      ]
+    },
+    {
+      "id": "a1-06-liczby-ceny.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here you are. Anything else?",
+      "pl": "Proszę bardzo. Coś jeszcze?",
+      "textHash": "23c8106e95497ea4"
+    },
+    {
+      "id": "a1-06-liczby-ceny.d04",
+      "who": "learner",
+      "expect": [
+        "a1-06-liczby-ceny.p01"
+      ],
+      "hint_pl": "Zapytaj, ile to kosztuje.",
+      "options": [
+        {
+          "item": "a1-06-liczby-ceny.p05",
+          "ok": false,
+          "feedback_pl": "„How many” pyta o liczbę. Ty pytasz o cenę, czyli „how much”."
+        },
+        {
+          "item": "a1-06-liczby-ceny.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-06-liczby-ceny.p04",
+          "ok": false,
+          "feedback_pl": "Najpierw dowiedz się, ile płacisz. Potem pytaj o kartę."
+        }
+      ]
+    },
+    {
+      "id": "a1-06-liczby-ceny.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Four pounds fifty.",
+      "pl": "Cztery funty pięćdziesiąt.",
+      "textHash": "edbba0b3df996817"
+    },
+    {
+      "id": "a1-06-liczby-ceny.d06",
+      "who": "learner",
+      "expect": [
+        "a1-06-liczby-ceny.p04"
+      ],
+      "hint_pl": "Zapytaj, czy możesz zapłacić kartą.",
+      "options": [
+        {
+          "item": "a1-06-liczby-ceny.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-06-liczby-ceny.p03",
+          "ok": false,
+          "feedback_pl": "Chcesz zapłacić kartą, więc najpierw zapytaj."
+        },
+        {
+          "item": "a1-06-liczby-ceny.p01",
+          "ok": false,
+          "feedback_pl": "Cenę już znasz."
+        }
+      ]
+    },
+    {
+      "id": "a1-06-liczby-ceny.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Sorry, cash only.",
+      "pl": "Przepraszam, tylko gotówka.",
+      "textHash": "59c7b984f9937acc"
+    },
+    {
+      "id": "a1-06-liczby-ceny.d08",
+      "who": "learner",
+      "expect": [
+        "a1-06-liczby-ceny.p03"
+      ],
+      "hint_pl": "Podaj dziesięć funtów.",
+      "options": [
+        {
+          "item": "a1-06-liczby-ceny.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-06-liczby-ceny.p02",
+          "ok": false,
+          "feedback_pl": "Jabłka już zamówione. Teraz zapłać."
+        },
+        {
+          "item": "a1-06-liczby-ceny.p05",
+          "ok": false,
+          "feedback_pl": "Pytanie o liczbę jabłek nie pasuje. Podaj pieniądze."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-06-liczby-ceny.p01",
+      "a1-06-liczby-ceny.p02",
+      "a1-06-liczby-ceny.p03",
+      "a1-06-liczby-ceny.p04"
+    ],
+    "rescue": "a1-06-liczby-ceny.p01",
+    "tip_pl": "Na targu miej drobne. Pokaż palcem na towar i zapytaj „How much?”."
+  },
+  "external": {}
+}

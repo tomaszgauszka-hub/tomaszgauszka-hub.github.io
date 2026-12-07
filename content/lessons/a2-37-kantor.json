@@ -1,0 +1,380 @@
+{
+  "id": "a2-37-kantor",
+  "level": "A2",
+  "order": 37,
+  "free": false,
+  "title_pl": "Kantor i bankomat",
+  "title_en": "Money exchange and the cash machine",
+  "situation": "Wymieniasz złotówki na funty w kantorze. Gdy bankomat połknie kartę, prosisz o pomoc.",
+  "scene": "scene.exchange",
+  "grammar": "g-imperative",
+  "goals": [
+    "Umiem poprosić o wymianę pieniędzy.",
+    "Umiem poprosić o drobne banknoty i o paragon.",
+    "Umiem zapytać o kurs.",
+    "Umiem poprosić o pomoc, gdy bankomat zatrzyma kartę."
+  ],
+  "vocab": [
+    {
+      "id": "a2-37-kantor.w01",
+      "en": "cash",
+      "pl": "gotówka",
+      "phon": "kesz",
+      "sprite": "obj.cash",
+      "category": "pieniadze",
+      "textHash": "ab0fcec08e18a7bc"
+    },
+    {
+      "id": "a2-37-kantor.w02",
+      "en": "cash machine",
+      "pl": "bankomat",
+      "phon": "kesz ma-szin",
+      "sprite": "obj.cash-machine",
+      "category": "pieniadze",
+      "us_en": "ATM",
+      "textHash": "010fc3602ca0231b"
+    },
+    {
+      "id": "a2-37-kantor.w03",
+      "en": "card",
+      "pl": "karta",
+      "phon": "kad",
+      "sprite": "obj.card",
+      "category": "pieniadze",
+      "textHash": "8367cd66fdd136bb"
+    },
+    {
+      "id": "a2-37-kantor.w04",
+      "en": "coin",
+      "pl": "moneta",
+      "phon": "kojn",
+      "sprite": "obj.coin",
+      "category": "pieniadze",
+      "textHash": "b3a1984ba0b1d8ad"
+    },
+    {
+      "id": "a2-37-kantor.w05",
+      "en": "receipt",
+      "pl": "paragon",
+      "phon": "ry-sit",
+      "sprite": "obj.receipt",
+      "category": "pieniadze",
+      "textHash": "6f32860910ca0fb2"
+    },
+    {
+      "id": "a2-37-kantor.w06",
+      "en": "pound",
+      "pl": "funt",
+      "phon": "pałnd",
+      "sprite": "obj.pound",
+      "category": "pieniadze",
+      "textHash": "39d77c4bd9a79b5d"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-37-kantor.p01",
+      "en": "Change this money, please.",
+      "pl": "Proszę wymienić te pieniądze.",
+      "phon": "czejndż dys ma-ni, pliz",
+      "category": "pieniadze",
+      "show_phone": true,
+      "keywords": [
+        "change",
+        "money"
+      ],
+      "accept": [
+        "change money",
+        "change money please"
+      ],
+      "replies": [
+        {
+          "en": "How much do you want to change?",
+          "pl": "Ile chce Pan/Pani wymienić?"
+        },
+        {
+          "en": "Passport, please.",
+          "pl": "Paszport, proszę."
+        }
+      ],
+      "textHash": "0f74e6ea2f27292f"
+    },
+    {
+      "id": "a2-37-kantor.p02",
+      "en": "What is the rate today?",
+      "pl": "Jaki jest dziś kurs?",
+      "phon": "łot yz de rejt tu-dej",
+      "category": "pieniadze",
+      "show_phone": true,
+      "keywords": [
+        "rate"
+      ],
+      "accept": [
+        "rate today",
+        "what rate"
+      ],
+      "replies": [
+        {
+          "en": "Five zlotys to the pound.",
+          "pl": "Pięć złotych za funta."
+        },
+        {
+          "en": "The rate is on the screen.",
+          "pl": "Kurs jest na ekranie."
+        }
+      ],
+      "textHash": "a06e28e7ee8bafd6"
+    },
+    {
+      "id": "a2-37-kantor.p03",
+      "en": "Please give me small notes.",
+      "pl": "Proszę o drobne banknoty.",
+      "phon": "pliz gyw mi smol nołts",
+      "category": "pieniadze",
+      "show_phone": false,
+      "keywords": [
+        "small",
+        "notes"
+      ],
+      "accept": [
+        "small notes",
+        "small notes please"
+      ],
+      "textHash": "1624256e348dd642"
+    },
+    {
+      "id": "a2-37-kantor.p04",
+      "en": "Please help me. The machine has my card.",
+      "pl": "Proszę mi pomóc. Bankomat zatrzymał moją kartę.",
+      "phon": "pliz help mi. de ma-szin hez maj kad",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "help",
+        "machine"
+      ],
+      "accept": [
+        "help machine card",
+        "machine has card"
+      ],
+      "replies": [
+        {
+          "en": "Which machine?",
+          "pl": "Który bankomat?"
+        },
+        {
+          "en": "Do not worry. Call this number.",
+          "pl": "Proszę się nie martwić. Proszę zadzwonić pod ten numer."
+        }
+      ],
+      "textHash": "75ac4f964b27a3bb"
+    },
+    {
+      "id": "a2-37-kantor.p05",
+      "en": "Can I have a receipt, please?",
+      "pl": "Czy mogę prosić o paragon?",
+      "phon": "ken aj hew e ry-sit, pliz",
+      "category": "pieniadze",
+      "show_phone": false,
+      "keywords": [
+        "receipt"
+      ],
+      "accept": [
+        "receipt please",
+        "a receipt please"
+      ],
+      "textHash": "513ddc0f179d840e"
+    },
+    {
+      "id": "a2-37-kantor.p06",
+      "en": "Count it again, please.",
+      "pl": "Proszę przeliczyć jeszcze raz.",
+      "phon": "kałnt yt e-gen, pliz",
+      "category": "pieniadze",
+      "show_phone": false,
+      "keywords": [
+        "again"
+      ],
+      "accept": [
+        "count again",
+        "again please"
+      ],
+      "textHash": "1c3b7b20b733f7eb"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-37-kantor.g01",
+      "en": "Take your card.",
+      "pl": "Proszę wziąć kartę.",
+      "phon": "tejk jo kad",
+      "textHash": "6983c764595d415f"
+    },
+    {
+      "id": "a2-37-kantor.g02",
+      "en": "Please wait here.",
+      "pl": "Proszę tu zaczekać.",
+      "phon": "pliz łejt hije",
+      "textHash": "965381c4fc4793bc"
+    },
+    {
+      "id": "a2-37-kantor.g03",
+      "en": "Do not forget your receipt.",
+      "pl": "Nie zapomnij o paragonie.",
+      "phon": "du not fe-get jo ry-sit",
+      "textHash": "ec66595a60642fdb"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-37-kantor.p01",
+      "hint": "Change this ..."
+    },
+    {
+      "item": "a2-37-kantor.p05",
+      "hint": "Can I have a ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-37-kantor.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. How can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "e43e5a36e61f0482"
+    },
+    {
+      "id": "a2-37-kantor.d02",
+      "who": "learner",
+      "expect": [
+        "a2-37-kantor.p01"
+      ],
+      "hint_pl": "Poproś o wymianę pieniędzy.",
+      "options": [
+        {
+          "item": "a2-37-kantor.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-37-kantor.p04",
+          "ok": false,
+          "feedback_pl": "To na wypadek kłopotu z bankomatem. Tu chcesz wymienić pieniądze."
+        },
+        {
+          "item": "a2-37-kantor.p05",
+          "ok": false,
+          "feedback_pl": "Paragon poprosisz na końcu."
+        }
+      ]
+    },
+    {
+      "id": "a2-37-kantor.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. Big notes or small notes?",
+      "pl": "Oczywiście. Duże czy drobne banknoty?",
+      "textHash": "18f7a882ba99bb6a"
+    },
+    {
+      "id": "a2-37-kantor.d04",
+      "who": "learner",
+      "expect": [
+        "a2-37-kantor.p03"
+      ],
+      "hint_pl": "Poproś o drobne banknoty.",
+      "options": [
+        {
+          "item": "a2-37-kantor.p02",
+          "ok": false,
+          "feedback_pl": "Kurs możesz sprawdzić na ekranie. Tu odpowiadasz na pytanie o banknoty."
+        },
+        {
+          "item": "a2-37-kantor.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-37-kantor.p06",
+          "ok": false,
+          "feedback_pl": "Przeliczać będziesz, gdy dostaniesz pieniądze."
+        }
+      ]
+    },
+    {
+      "id": "a2-37-kantor.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here is your money. One hundred pounds.",
+      "pl": "Oto pieniądze. Sto funtów.",
+      "textHash": "894b23290fd33467"
+    },
+    {
+      "id": "a2-37-kantor.d06",
+      "who": "learner",
+      "expect": [
+        "a2-37-kantor.p05"
+      ],
+      "hint_pl": "Poproś o paragon.",
+      "options": [
+        {
+          "item": "a2-37-kantor.p06",
+          "ok": false,
+          "feedback_pl": "Przeliczanie to inna prośba. Tu poproś o paragon."
+        },
+        {
+          "item": "a2-37-kantor.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-37-kantor.p01",
+          "ok": false,
+          "feedback_pl": "Pieniądze już wymieniłeś. Teraz poproś o paragon."
+        }
+      ]
+    },
+    {
+      "id": "a2-37-kantor.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here is your receipt. Anything else?",
+      "pl": "Oto paragon. Coś jeszcze?",
+      "textHash": "266841d87aeb5460"
+    },
+    {
+      "id": "a2-37-kantor.d08",
+      "who": "learner",
+      "expect": [
+        "a2-37-kantor.p04"
+      ],
+      "hint_pl": "Powiedz, że bankomat zatrzymał Twoją kartę.",
+      "options": [
+        {
+          "item": "a2-37-kantor.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-37-kantor.p02",
+          "ok": false,
+          "feedback_pl": "Kurs już znasz. Teraz masz problem z kartą."
+        },
+        {
+          "item": "a2-37-kantor.p06",
+          "ok": false,
+          "feedback_pl": "Liczenie pieniędzy nie rozwiąże problemu z kartą."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-37-kantor.p01",
+      "a2-37-kantor.p02",
+      "a2-37-kantor.p03",
+      "a2-37-kantor.p05",
+      "a2-37-kantor.p06"
+    ],
+    "rescue": "a2-37-kantor.p04",
+    "tip_pl": "W kantorze zapytaj o kurs, zanim oddasz pieniądze. Bankomat zwykle bywa tańszy niż kantor na lotnisku."
+  },
+  "external": {}
+}

@@ -1,0 +1,358 @@
+{
+  "id": "a2-35-przyrostki",
+  "level": "A2",
+  "order": 35,
+  "free": false,
+  "title_pl": "Przyrostki: -er, -ful, -less, -ly",
+  "title_en": "Suffixes: -er, -ful, -less, -ly",
+  "situation": "Jedziesz taksówką po obcym mieście. Dzięki czterem krótkim końcówkom zrozumiesz i ułożysz wiele nowych słów.",
+  "scene": "scene.study-desk",
+  "grammar": "g-suffixes",
+  "goals": [
+    "Umiem zrobić z czasownika osobę, np. drive i driver.",
+    "Umiem zrozumieć słowa z końcówkami -ful i -less.",
+    "Umiem zrobić przysłówek z końcówką -ly, np. slow i slowly.",
+    "Umiem poprosić o ostrożną i szybką pomoc."
+  ],
+  "vocab": [
+    {
+      "id": "a2-35-przyrostki.w01",
+      "en": "driver",
+      "pl": "kierowca (drive + er)",
+      "phon": "draj-we",
+      "sprite": "obj.driver",
+      "category": "podstawy",
+      "textHash": "b4def8217cadae26"
+    },
+    {
+      "id": "a2-35-przyrostki.w02",
+      "en": "helpful",
+      "pl": "pomocny (help + ful)",
+      "phon": "help-ful",
+      "sprite": "obj.helping-hand",
+      "category": "podstawy",
+      "textHash": "8678e47531eae3d2"
+    },
+    {
+      "id": "a2-35-przyrostki.w03",
+      "en": "useless",
+      "pl": "bezużyteczny (use + less)",
+      "phon": "ju-sles",
+      "sprite": "obj.cross",
+      "category": "podstawy",
+      "textHash": "16a41d9ce114db96"
+    },
+    {
+      "id": "a2-35-przyrostki.w04",
+      "en": "careful",
+      "pl": "ostrożny (care + ful)",
+      "phon": "kej-ful",
+      "sprite": "obj.warning",
+      "category": "podstawy",
+      "textHash": "191c415261817259"
+    },
+    {
+      "id": "a2-35-przyrostki.w05",
+      "en": "quickly",
+      "pl": "szybko (quick + ly)",
+      "phon": "kłyk-li",
+      "sprite": "obj.stopwatch",
+      "category": "podstawy",
+      "textHash": "a093d3f5ecffec65"
+    },
+    {
+      "id": "a2-35-przyrostki.w06",
+      "en": "slowly",
+      "pl": "wolno (slow + ly)",
+      "phon": "słoł-li",
+      "sprite": "obj.snail",
+      "category": "podstawy",
+      "textHash": "793080bb3a187fca"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-35-przyrostki.p01",
+      "en": "Thank you, you are very helpful.",
+      "pl": "Dziękuję, jest Pan/Pani bardzo pomocny/pomocna.",
+      "phon": "senk ju, ju a we-ri help-ful",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "helpful"
+      ],
+      "accept": [
+        "you helpful",
+        "very helpful",
+        "you are helpful"
+      ],
+      "replies": [
+        {
+          "en": "You are welcome.",
+          "pl": "Proszę bardzo."
+        },
+        {
+          "en": "My pleasure.",
+          "pl": "Cała przyjemność po mojej stronie."
+        }
+      ],
+      "textHash": "71e493778e14cce3"
+    },
+    {
+      "id": "a2-35-przyrostki.p02",
+      "en": "Please drive carefully.",
+      "pl": "Proszę jechać ostrożnie.",
+      "phon": "pliz drajw kej-fu-li",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "carefully"
+      ],
+      "accept": [
+        "drive careful",
+        "carefully please",
+        "careful please"
+      ],
+      "replies": [
+        {
+          "en": "Of course.",
+          "pl": "Oczywiście."
+        },
+        {
+          "en": "Do not worry.",
+          "pl": "Proszę się nie martwić."
+        }
+      ],
+      "textHash": "d0f9f06c029df6a4"
+    },
+    {
+      "id": "a2-35-przyrostki.p03",
+      "en": "My phone is useless here.",
+      "pl": "Mój telefon tu nic nie działa.",
+      "phon": "maj fołn yz ju-sles hije",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "phone",
+        "useless"
+      ],
+      "accept": [
+        "phone useless",
+        "my phone no work"
+      ],
+      "textHash": "7de14460586a7c72"
+    },
+    {
+      "id": "a2-35-przyrostki.p04",
+      "en": "I am a visitor here.",
+      "pl": "Jestem tu turystą.",
+      "phon": "aj em e wy-zy-te hije",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "visitor"
+      ],
+      "accept": [
+        "I visitor",
+        "I am visitor",
+        "I am a tourist"
+      ],
+      "textHash": "e20b8a53fc945d66"
+    },
+    {
+      "id": "a2-35-przyrostki.p05",
+      "en": "Please come quickly!",
+      "pl": "Proszę szybko przyjść!",
+      "phon": "pliz kam kłyk-li",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "quickly"
+      ],
+      "accept": [
+        "come quick",
+        "quickly please",
+        "please come quick"
+      ],
+      "replies": [
+        {
+          "en": "What is the problem?",
+          "pl": "Co się stało?"
+        },
+        {
+          "en": "I am coming.",
+          "pl": "Już idę."
+        }
+      ],
+      "textHash": "66450fde31799efd"
+    },
+    {
+      "id": "a2-35-przyrostki.p06",
+      "en": "Be careful, it is hot!",
+      "pl": "Uwaga, to jest gorące!",
+      "phon": "bi kej-ful, yt yz hot",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "careful",
+        "hot"
+      ],
+      "accept": [
+        "careful hot",
+        "be careful"
+      ],
+      "textHash": "52973b14e55276a3"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-35-przyrostki.g01",
+      "en": "He is a good driver.",
+      "pl": "On jest dobrym kierowcą.",
+      "phon": "hi yz e gud draj-we",
+      "textHash": "cd7b7ccc74dbec5b"
+    },
+    {
+      "id": "a2-35-przyrostki.g02",
+      "en": "She is very helpful.",
+      "pl": "Ona jest bardzo pomocna.",
+      "phon": "szi yz we-ri help-ful",
+      "textHash": "89f3b9d540813b2e"
+    },
+    {
+      "id": "a2-35-przyrostki.g03",
+      "en": "He walks slowly.",
+      "pl": "On chodzi wolno.",
+      "phon": "hi łoks słoł-li",
+      "textHash": "d63af023670f0635"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-35-przyrostki.p02",
+      "hint": "Please drive ..."
+    },
+    {
+      "item": "a2-35-przyrostki.p05",
+      "hint": "Please come ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-35-przyrostki.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Are you from this town?",
+      "pl": "Dzień dobry. Czy jest Pan/Pani stąd?",
+      "textHash": "73774875cd8fe196"
+    },
+    {
+      "id": "a2-35-przyrostki.d02",
+      "who": "learner",
+      "expect": [
+        "a2-35-przyrostki.p04"
+      ],
+      "hint_pl": "Powiedz, że jesteś tu turystą.",
+      "options": [
+        {
+          "item": "a2-35-przyrostki.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-35-przyrostki.p05",
+          "ok": false,
+          "feedback_pl": "To wołanie o pomoc. Tu pytają tylko, czy jesteś stąd."
+        },
+        {
+          "item": "a2-35-przyrostki.p01",
+          "ok": false,
+          "feedback_pl": "Podziękujesz później, gdy kierowca Ci pomoże."
+        }
+      ]
+    },
+    {
+      "id": "a2-35-przyrostki.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Welcome! Your hotel is near. I can drive you.",
+      "pl": "Witamy! Pana/Pani hotel jest blisko. Mogę Pana/Panią zawieźć.",
+      "textHash": "aed1ec2f2280ea30"
+    },
+    {
+      "id": "a2-35-przyrostki.d04",
+      "who": "learner",
+      "expect": [
+        "a2-35-przyrostki.p02"
+      ],
+      "hint_pl": "Poproś o ostrożną jazdę.",
+      "options": [
+        {
+          "item": "a2-35-przyrostki.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-35-przyrostki.p05",
+          "ok": false,
+          "feedback_pl": "Prosisz o pośpiech, a chcesz jechać spokojnie. Wybierz ostrożnie."
+        },
+        {
+          "item": "a2-35-przyrostki.p06",
+          "ok": false,
+          "feedback_pl": "To ostrzeżenie o gorącym przedmiocie. Tu prosisz o ostrożną jazdę."
+        }
+      ]
+    },
+    {
+      "id": "a2-35-przyrostki.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. Here is your hotel.",
+      "pl": "Oczywiście. To jest Pana/Pani hotel.",
+      "textHash": "2c92fa6b3c7482a8"
+    },
+    {
+      "id": "a2-35-przyrostki.d06",
+      "who": "learner",
+      "expect": [
+        "a2-35-przyrostki.p01"
+      ],
+      "hint_pl": "Podziękuj i powiedz, że kierowca był bardzo pomocny.",
+      "options": [
+        {
+          "item": "a2-35-przyrostki.p03",
+          "ok": false,
+          "feedback_pl": "To zdanie jest o telefonie. Kierowca Ci pomógł, więc podziękuj."
+        },
+        {
+          "item": "a2-35-przyrostki.p04",
+          "ok": false,
+          "feedback_pl": "Już powiedziałeś, że jesteś turystą. Teraz podziękuj."
+        },
+        {
+          "item": "a2-35-przyrostki.p01",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-35-przyrostki.p01",
+      "a2-35-przyrostki.p02",
+      "a2-35-przyrostki.p04",
+      "a2-35-przyrostki.p05",
+      "a2-35-przyrostki.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Gdy nie znasz słowa, dodaj końcówkę. Z help zrobisz helpful, a ze slow zrobisz slowly. Zrozumieją Cię."
+  },
+  "external": {
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "id": "a1-15-pogoda",
+  "level": "A1",
+  "order": 15,
+  "free": false,
+  "title_pl": "Pogoda i krótka rozmowa",
+  "title_en": "The weather and small talk",
+  "situation": "Siedzisz w parku i ktoś zagaduje o pogodę. Pogoda to najłatwiejszy temat na krótką, miłą rozmowę.",
+  "scene": "scene.park",
+  "grammar": "g-present-continuous",
+  "goals": [
+    "Umiem powiedzieć, że pada deszcz lub świeci słońce.",
+    "Umiem powiedzieć, że jest ładna pogoda.",
+    "Umiem zapytać, czy jest zimno.",
+    "Umiem powiedzieć, że potrzebuję parasola."
+  ],
+  "vocab": [
+    {
+      "id": "a1-15-pogoda.w01",
+      "en": "sun",
+      "pl": "słońce",
+      "phon": "san",
+      "sprite": "obj.sun",
+      "category": "podstawy",
+      "textHash": "27756f050e14a1cb"
+    },
+    {
+      "id": "a1-15-pogoda.w02",
+      "en": "rain",
+      "pl": "deszcz",
+      "phon": "rejn",
+      "sprite": "obj.rain",
+      "category": "podstawy",
+      "textHash": "319b44c570a417ff"
+    },
+    {
+      "id": "a1-15-pogoda.w03",
+      "en": "wind",
+      "pl": "wiatr",
+      "phon": "łynd",
+      "sprite": "obj.wind",
+      "category": "podstawy",
+      "textHash": "9b58e68145a79ca0"
+    },
+    {
+      "id": "a1-15-pogoda.w04",
+      "en": "cloud",
+      "pl": "chmura",
+      "phon": "kłaud",
+      "sprite": "obj.cloud",
+      "category": "podstawy",
+      "textHash": "56681010b753e1ab"
+    },
+    {
+      "id": "a1-15-pogoda.w05",
+      "en": "snow",
+      "pl": "śnieg",
+      "phon": "snoł",
+      "sprite": "obj.snow",
+      "category": "podstawy",
+      "textHash": "a746222f09d85605"
+    },
+    {
+      "id": "a1-15-pogoda.w06",
+      "en": "umbrella",
+      "pl": "parasol",
+      "phon": "am-bre-le",
+      "sprite": "obj.umbrella",
+      "category": "podstawy",
+      "textHash": "2974744982f08b20"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-15-pogoda.p01",
+      "en": "It is raining.",
+      "pl": "Pada deszcz.",
+      "phon": "yt yz rej-ning",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "raining"
+      ],
+      "accept": [
+        "raining",
+        "it raining"
+      ],
+      "textHash": "686e9dc0157a364f"
+    },
+    {
+      "id": "a1-15-pogoda.p02",
+      "en": "The sun is shining.",
+      "pl": "Świeci słońce.",
+      "phon": "de san yz szaj-ning",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "sun",
+        "shining"
+      ],
+      "accept": [
+        "sun shining",
+        "the sun shining"
+      ],
+      "textHash": "6205bf7bf9a44b7b"
+    },
+    {
+      "id": "a1-15-pogoda.p03",
+      "en": "Nice weather today.",
+      "pl": "Ładna dziś pogoda.",
+      "phon": "najs łe-de tu-dej",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "weather"
+      ],
+      "accept": [
+        "nice weather",
+        "weather today"
+      ],
+      "replies": [
+        {
+          "en": "Yes, lovely.",
+          "pl": "Tak, cudowna."
+        },
+        {
+          "en": "Yes, a beautiful day.",
+          "pl": "Tak, piękny dzień."
+        }
+      ],
+      "textHash": "c0dcecec3269d73d"
+    },
+    {
+      "id": "a1-15-pogoda.p04",
+      "en": "Is it cold today?",
+      "pl": "Czy dziś jest zimno?",
+      "phon": "yz yt kołld tu-dej",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "cold"
+      ],
+      "accept": [
+        "it cold",
+        "is cold today"
+      ],
+      "replies": [
+        {
+          "en": "No, it is warm.",
+          "pl": "Nie, jest ciepło."
+        },
+        {
+          "en": "Yes, a bit.",
+          "pl": "Tak, trochę."
+        }
+      ],
+      "textHash": "0180ca64f72e15e7"
+    },
+    {
+      "id": "a1-15-pogoda.p05",
+      "en": "I am just walking.",
+      "pl": "Po prostu spaceruję.",
+      "phon": "aj em dżast ło-king",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "walking"
+      ],
+      "accept": [
+        "just walking",
+        "I walking"
+      ],
+      "textHash": "38153f79b6314353"
+    },
+    {
+      "id": "a1-15-pogoda.p06",
+      "en": "I need an umbrella.",
+      "pl": "Potrzebuję parasola.",
+      "phon": "aj nid en am-bre-le",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "umbrella"
+      ],
+      "accept": [
+        "an umbrella",
+        "need umbrella"
+      ],
+      "textHash": "2997d1ebcd834b0c"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-15-pogoda.g01",
+      "en": "It is raining.",
+      "pl": "Pada deszcz.",
+      "phon": "yt yz rej-ning",
+      "textHash": "686e9dc0157a364f"
+    },
+    {
+      "id": "a1-15-pogoda.g02",
+      "en": "I am walking in the park.",
+      "pl": "Spaceruję po parku.",
+      "phon": "aj em ło-king yn de pak",
+      "textHash": "3e65d43b1db08ed9"
+    },
+    {
+      "id": "a1-15-pogoda.g03",
+      "en": "They are sitting here.",
+      "pl": "Oni siedzą tutaj.",
+      "phon": "dej a sy-ting hije",
+      "textHash": "dce1adab2ec10d55"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-15-pogoda.p01",
+      "hint": "It is ..."
+    },
+    {
+      "item": "a1-15-pogoda.p06",
+      "hint": "I need an ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-15-pogoda.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello! Nice day, isn't it?",
+      "pl": "Dzień dobry! Ładny dzień, prawda?",
+      "textHash": "1fbd3e9e85e9bd22"
+    },
+    {
+      "id": "a1-15-pogoda.d02",
+      "who": "learner",
+      "expect": [
+        "a1-15-pogoda.p03"
+      ],
+      "hint_pl": "Zgódź się, że pogoda jest ładna.",
+      "options": [
+        {
+          "item": "a1-15-pogoda.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-15-pogoda.p01",
+          "ok": false,
+          "feedback_pl": "Tu świeci słońce, nie pada."
+        },
+        {
+          "item": "a1-15-pogoda.p06",
+          "ok": false,
+          "feedback_pl": "Parasol nie jest teraz potrzebny. Jest ładnie."
+        }
+      ]
+    },
+    {
+      "id": "a1-15-pogoda.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes. What are you doing here?",
+      "pl": "Tak. Co Pan/Pani tu robi?",
+      "textHash": "ba9f4d226175734f"
+    },
+    {
+      "id": "a1-15-pogoda.d04",
+      "who": "learner",
+      "expect": [
+        "a1-15-pogoda.p05"
+      ],
+      "hint_pl": "Powiedz, że po prostu spacerujesz.",
+      "options": [
+        {
+          "item": "a1-15-pogoda.p04",
+          "ok": false,
+          "feedback_pl": "To pytanie o pogodę. Tu pytają, co robisz."
+        },
+        {
+          "item": "a1-15-pogoda.p02",
+          "ok": false,
+          "feedback_pl": "Słońce świeci, ale pytają o Ciebie."
+        },
+        {
+          "item": "a1-15-pogoda.p05",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a1-15-pogoda.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Look! It is raining!",
+      "pl": "Proszę spojrzeć! Pada deszcz!",
+      "textHash": "d56c2515ea2918e9"
+    },
+    {
+      "id": "a1-15-pogoda.d06",
+      "who": "learner",
+      "expect": [
+        "a1-15-pogoda.p06"
+      ],
+      "hint_pl": "Powiedz, że potrzebujesz parasola.",
+      "options": [
+        {
+          "item": "a1-15-pogoda.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-15-pogoda.p02",
+          "ok": false,
+          "feedback_pl": "Słońce już zniknęło. Teraz pada."
+        },
+        {
+          "item": "a1-15-pogoda.p03",
+          "ok": false,
+          "feedback_pl": "Pogoda przestała być ładna. Teraz szukasz parasola."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-15-pogoda.p01",
+      "a1-15-pogoda.p02",
+      "a1-15-pogoda.p03",
+      "a1-15-pogoda.p04",
+      "a1-15-pogoda.p06"
+    ],
+    "rescue": "a1-15-pogoda.p05",
+    "tip_pl": "Zacznij od „Nice weather”. Brytyjczycy lubią rozmawiać o pogodzie i chętnie odpowiedzą."
+  },
+  "external": {}
+}

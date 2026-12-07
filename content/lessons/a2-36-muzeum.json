@@ -1,0 +1,399 @@
+{
+  "id": "a2-36-muzeum",
+  "level": "A2",
+  "order": 36,
+  "free": false,
+  "title_pl": "Muzeum i bilety wstępu",
+  "title_en": "The museum and tickets",
+  "situation": "Zwiedzasz muzeum. Kupujesz bilety, zostawiasz torbę w szatni i pytasz, czy możesz robić zdjęcia.",
+  "scene": "scene.museum",
+  "grammar": "g-can",
+  "goals": [
+    "Umiem kupić bilety wstępu.",
+    "Umiem zapytać, czy mogę zostawić torbę.",
+    "Umiem zapytać o audioprzewodnik i o zdjęcia.",
+    "Umiem poprosić o mapę i zapytać o godzinę zamknięcia."
+  ],
+  "vocab": [
+    {
+      "id": "a2-36-muzeum.w01",
+      "en": "ticket",
+      "pl": "bilet",
+      "phon": "ty-kyt",
+      "sprite": "obj.ticket",
+      "category": "miasto",
+      "textHash": "14069429150abcbf"
+    },
+    {
+      "id": "a2-36-muzeum.w02",
+      "en": "museum",
+      "pl": "muzeum",
+      "phon": "mju-zi-em",
+      "sprite": "place.museum",
+      "category": "miasto",
+      "textHash": "4919063719e8c388"
+    },
+    {
+      "id": "a2-36-muzeum.w03",
+      "en": "audio guide",
+      "pl": "audioprzewodnik",
+      "phon": "o-di-oł gajd",
+      "sprite": "obj.audio-guide",
+      "category": "miasto",
+      "textHash": "5304013323322655"
+    },
+    {
+      "id": "a2-36-muzeum.w04",
+      "en": "map",
+      "pl": "mapa, plan",
+      "phon": "mep",
+      "sprite": "obj.map",
+      "category": "miasto",
+      "textHash": "60be9861750facbf"
+    },
+    {
+      "id": "a2-36-muzeum.w05",
+      "en": "camera",
+      "pl": "aparat fotograficzny",
+      "phon": "ke-me-re",
+      "sprite": "obj.camera",
+      "category": "miasto",
+      "textHash": "89e8b9518d922794"
+    },
+    {
+      "id": "a2-36-muzeum.w06",
+      "en": "cloakroom",
+      "pl": "szatnia",
+      "phon": "kłołk-rum",
+      "sprite": "place.cloakroom",
+      "category": "miasto",
+      "textHash": "0f08c850624aaff7"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-36-muzeum.p01",
+      "en": "Two tickets, please.",
+      "pl": "Dwa bilety, proszę.",
+      "phon": "tu ty-kyts, pliz",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "tickets"
+      ],
+      "accept": [
+        "two tickets",
+        "tickets please",
+        "two ticket please"
+      ],
+      "replies": [
+        {
+          "en": "That is twenty pounds.",
+          "pl": "To dwadzieścia funtów."
+        },
+        {
+          "en": "Adult or child?",
+          "pl": "Dorosły czy dziecko?"
+        }
+      ],
+      "textHash": "edf9e9dd175b3d7b"
+    },
+    {
+      "id": "a2-36-muzeum.p02",
+      "en": "Can I take photos here?",
+      "pl": "Czy mogę tu robić zdjęcia?",
+      "phon": "ken aj tejk fo-tołz hije",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "photos"
+      ],
+      "accept": [
+        "take photos",
+        "photos here",
+        "can I photo"
+      ],
+      "replies": [
+        {
+          "en": "Yes, but no flash.",
+          "pl": "Tak, ale bez lampy błyskowej."
+        },
+        {
+          "en": "No, I am sorry.",
+          "pl": "Nie, przepraszam."
+        },
+        {
+          "en": "Yes, you can.",
+          "pl": "Tak, można."
+        }
+      ],
+      "textHash": "bf1bb41d7b5924a1"
+    },
+    {
+      "id": "a2-36-muzeum.p03",
+      "en": "Can I leave my bag here?",
+      "pl": "Czy mogę tu zostawić torbę?",
+      "phon": "ken aj liw maj beg hije",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "bag"
+      ],
+      "accept": [
+        "leave bag",
+        "leave my bag",
+        "bag here"
+      ],
+      "replies": [
+        {
+          "en": "Yes, in the cloakroom.",
+          "pl": "Tak, w szatni."
+        },
+        {
+          "en": "Yes, please give it to me.",
+          "pl": "Tak, proszę mi ją dać."
+        }
+      ],
+      "textHash": "e0701e284734367d"
+    },
+    {
+      "id": "a2-36-muzeum.p04",
+      "en": "Is there an audio guide in Polish?",
+      "pl": "Czy jest audioprzewodnik po polsku?",
+      "phon": "yz der en o-di-oł gajd yn poł-lysz",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "audio",
+        "guide"
+      ],
+      "accept": [
+        "audio guide Polish",
+        "guide in Polish"
+      ],
+      "textHash": "1eebef44773a556f"
+    },
+    {
+      "id": "a2-36-muzeum.p05",
+      "en": "Can I have a map, please?",
+      "pl": "Czy mogę prosić o mapę?",
+      "phon": "ken aj hew e mep, pliz",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "map"
+      ],
+      "accept": [
+        "map please",
+        "a map please"
+      ],
+      "textHash": "e703492b6bfefbc7"
+    },
+    {
+      "id": "a2-36-muzeum.p06",
+      "en": "What time does it close?",
+      "pl": "O której to zamykają?",
+      "phon": "łot tajm daz yt kłołz",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "close"
+      ],
+      "accept": [
+        "what time close",
+        "when close"
+      ],
+      "textHash": "2edf8d7bdaefa6d9"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-36-muzeum.g01",
+      "en": "I can see the picture.",
+      "pl": "Widzę ten obraz.",
+      "phon": "aj ken si de pyk-cze",
+      "textHash": "360e864211855ce8"
+    },
+    {
+      "id": "a2-36-muzeum.g02",
+      "en": "She can take a photo.",
+      "pl": "Ona może zrobić zdjęcie.",
+      "phon": "szi ken tejk e foł-toł",
+      "textHash": "6c535a7b76dd426a"
+    },
+    {
+      "id": "a2-36-muzeum.g03",
+      "en": "You cannot touch it.",
+      "pl": "Nie wolno tego dotykać.",
+      "phon": "ju ke-not tacz yt",
+      "textHash": "113401a587498333"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-36-muzeum.p01",
+      "hint": "Two tickets, ..."
+    },
+    {
+      "item": "a2-36-muzeum.p02",
+      "hint": "Can I take ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-36-muzeum.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "f4931995aed0b8d4"
+    },
+    {
+      "id": "a2-36-muzeum.d02",
+      "who": "learner",
+      "expect": [
+        "a2-36-muzeum.p01"
+      ],
+      "hint_pl": "Poproś o dwa bilety.",
+      "options": [
+        {
+          "item": "a2-36-muzeum.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-36-muzeum.p05",
+          "ok": false,
+          "feedback_pl": "Mapę poprosisz po kupnie biletów."
+        },
+        {
+          "item": "a2-11-pamiatki.p01",
+          "ok": false,
+          "feedback_pl": "Pytanie o cenę przedmiotu jest w sklepie z pamiątkami. Tu kupujesz bilety."
+        }
+      ]
+    },
+    {
+      "id": "a2-36-muzeum.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here you are. Anything else?",
+      "pl": "Proszę bardzo. Coś jeszcze?",
+      "textHash": "23c8106e95497ea4"
+    },
+    {
+      "id": "a2-36-muzeum.d04",
+      "who": "learner",
+      "expect": [
+        "a2-36-muzeum.p03"
+      ],
+      "hint_pl": "Zapytaj, czy możesz zostawić torbę.",
+      "options": [
+        {
+          "item": "a2-36-muzeum.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-36-muzeum.p04",
+          "ok": false,
+          "feedback_pl": "To pytanie o przewodnik. Tu chcesz zostawić torbę."
+        },
+        {
+          "item": "a2-36-muzeum.p06",
+          "ok": false,
+          "feedback_pl": "Godzinę zamknięcia zapytasz później. Teraz zapytaj o torbę."
+        }
+      ]
+    },
+    {
+      "id": "a2-36-muzeum.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, the cloakroom is on the left.",
+      "pl": "Tak, szatnia jest po lewej.",
+      "textHash": "8e8ad77db29565b1"
+    },
+    {
+      "id": "a2-36-muzeum.d06",
+      "who": "learner",
+      "expect": [
+        "a2-36-muzeum.p04"
+      ],
+      "hint_pl": "Zapytaj o audioprzewodnik po polsku.",
+      "options": [
+        {
+          "item": "a2-36-muzeum.p03",
+          "ok": false,
+          "feedback_pl": "Torbę już zostawiłeś. Teraz zapytaj o przewodnik."
+        },
+        {
+          "item": "a2-36-muzeum.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-36-muzeum.p01",
+          "ok": false,
+          "feedback_pl": "Bilety już masz. Teraz zapytaj o audioprzewodnik."
+        }
+      ]
+    },
+    {
+      "id": "a2-36-muzeum.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, it costs five pounds. Here is a map.",
+      "pl": "Tak, kosztuje pięć funtów. Oto mapa.",
+      "textHash": "1f43ee4c1c8ee1db"
+    },
+    {
+      "id": "a2-36-muzeum.d08",
+      "who": "learner",
+      "expect": [
+        "a2-36-muzeum.p02"
+      ],
+      "hint_pl": "Zapytaj, czy możesz robić zdjęcia.",
+      "options": [
+        {
+          "item": "a2-36-muzeum.p05",
+          "ok": false,
+          "feedback_pl": "Mapę już dostałeś. Teraz zapytaj o zdjęcia."
+        },
+        {
+          "item": "a2-36-muzeum.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o godzinę zamknięcia. Teraz chcesz zapytać o zdjęcia."
+        },
+        {
+          "item": "a2-36-muzeum.p02",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-36-muzeum.p01",
+      "a2-36-muzeum.p02",
+      "a2-36-muzeum.p03",
+      "a2-36-muzeum.p04",
+      "a2-36-muzeum.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Przy wejściu zapytaj o szatnię. Duże torby i plecaki w muzeum często trzeba zostawić."
+  },
+  "external": {
+    "a2-11-pamiatki.p01": {
+      "id": "a2-11-pamiatki.p01",
+      "en": "How much is this?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz dys",
+      "textHash": "c71b1e6dc0159c83"
+    },
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

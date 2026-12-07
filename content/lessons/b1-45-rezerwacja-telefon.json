@@ -1,0 +1,384 @@
+{
+  "id": "b1-45-rezerwacja-telefon",
+  "level": "B1",
+  "order": 45,
+  "free": false,
+  "title_pl": "Rezerwacja przez telefon",
+  "title_en": "Booking by phone",
+  "situation": "Dzwonisz do hotelu, żeby zarezerwować pokój. Przez telefon trudniej zrozumieć rozmówcę, więc prosisz grzecznie o powtórzenie.",
+  "scene": "scene.living-room",
+  "grammar": "g-polite-requests",
+  "goals": [
+    "Umiem zadzwonić i powiedzieć, że chcę zarezerwować pokój.",
+    "Umiem zapytać o pokój dwuosobowy na dwie noce.",
+    "Umiem poprosić o powtórzenie ceny.",
+    "Umiem zapytać, czy śniadanie jest w cenie."
+  ],
+  "vocab": [
+    {
+      "id": "b1-45-rezerwacja-telefon.w01",
+      "en": "phone",
+      "pl": "telefon",
+      "phon": "fołn",
+      "sprite": "obj.phone",
+      "category": "hotel",
+      "textHash": "45569da57f4b7bf4"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.w02",
+      "en": "date",
+      "pl": "data",
+      "phon": "dejt",
+      "sprite": "obj.calendar",
+      "category": "hotel",
+      "textHash": "0e87632cd46bd490"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.w03",
+      "en": "double room",
+      "pl": "pokój dwuosobowy",
+      "phon": "da-bl rum",
+      "sprite": "obj.bed",
+      "category": "hotel",
+      "textHash": "e8ff96390434558a"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.w04",
+      "en": "breakfast",
+      "pl": "śniadanie",
+      "phon": "brek-fest",
+      "sprite": "obj.breakfast",
+      "category": "hotel",
+      "textHash": "7c58ea253628feed"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.w05",
+      "en": "price",
+      "pl": "cena",
+      "phon": "prajs",
+      "sprite": "obj.price-tag",
+      "category": "hotel",
+      "textHash": "683b531f41ec88a2"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.w06",
+      "en": "credit card",
+      "pl": "karta kredytowa",
+      "phon": "kre-dyt kad",
+      "sprite": "obj.card",
+      "category": "hotel",
+      "textHash": "c59faf336a20d9bb"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-45-rezerwacja-telefon.p01",
+      "en": "Hello, I would like to book a room.",
+      "pl": "Dzień dobry, chciałbym zarezerwować pokój.",
+      "phon": "he-loł, aj łud lajk tu buk e rum",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "book",
+        "room"
+      ],
+      "accept": [
+        "book a room",
+        "I want to book a room"
+      ],
+      "replies": [
+        {
+          "en": "Of course. For which dates?",
+          "pl": "Oczywiście. Na jakie dni?"
+        },
+        {
+          "en": "How many people?",
+          "pl": "Dla ilu osób?"
+        }
+      ],
+      "textHash": "53a60d2d705664d5"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.p02",
+      "en": "Do you have a double room for two nights?",
+      "pl": "Czy macie pokój dwuosobowy na dwie noce?",
+      "phon": "du ju hew e da-bl rum fo tu najts",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "double",
+        "room",
+        "nights"
+      ],
+      "accept": [
+        "double room two nights",
+        "double room"
+      ],
+      "textHash": "c5e1e7af31205cdd"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.p03",
+      "en": "Could you tell me the price, please?",
+      "pl": "Czy może Pan/Pani podać cenę?",
+      "phon": "kud ju tel mi de prajs, pliz",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "tell",
+        "price"
+      ],
+      "accept": [
+        "the price please",
+        "tell me price"
+      ],
+      "replies": [
+        {
+          "en": "It is one hundred and twenty pounds per night.",
+          "pl": "To sto dwadzieścia funtów za noc."
+        },
+        {
+          "en": "I will write it in an email.",
+          "pl": "Napiszę to w e-mailu."
+        }
+      ],
+      "textHash": "096b3d4e4e603de4"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.p04",
+      "en": "Is breakfast included?",
+      "pl": "Czy śniadanie jest w cenie?",
+      "phon": "yz brek-fest yn-klu-dyd",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "breakfast",
+        "included"
+      ],
+      "accept": [
+        "breakfast included",
+        "is breakfast in price"
+      ],
+      "textHash": "94cef1326966a7fd"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.p05",
+      "en": "Would you mind repeating that, please?",
+      "pl": "Czy mógłby Pan/Pani to powtórzyć?",
+      "phon": "łud ju majnd ri-pi-ting det, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "mind",
+        "repeating"
+      ],
+      "accept": [
+        "repeat please",
+        "would you repeat that"
+      ],
+      "replies": [
+        {
+          "en": "Of course. I will say it again.",
+          "pl": "Oczywiście. Powtórzę."
+        },
+        {
+          "en": "No problem. I will speak more slowly.",
+          "pl": "Nie ma problemu. Będę mówić wolniej."
+        }
+      ],
+      "textHash": "ab2d18f2e3e2e2e0"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.p06",
+      "en": "Could I pay by card when I arrive?",
+      "pl": "Czy mogę zapłacić kartą po przyjeździe?",
+      "phon": "kud aj pej baj kad łen aj e-rajw",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "pay",
+        "card",
+        "arrive"
+      ],
+      "accept": [
+        "pay by card",
+        "pay card arrive"
+      ],
+      "textHash": "341169106364097a"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-45-rezerwacja-telefon.g01",
+      "en": "Could I book a room?",
+      "pl": "Czy mogę zarezerwować pokój?",
+      "phon": "kud aj buk e rum",
+      "textHash": "7ae9eee70200d598"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.g02",
+      "en": "Would you spell your name, please?",
+      "pl": "Czy może Pan/Pani przeliterować nazwisko?",
+      "phon": "łud ju spel jo nejm, pliz",
+      "textHash": "2284a6065cc8d6a9"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.g03",
+      "en": "Would you mind speaking slowly?",
+      "pl": "Czy mógłby Pan/Pani mówić powoli?",
+      "phon": "łud ju majnd spik-ing słoł-li",
+      "textHash": "fd510859d127fceb"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-45-rezerwacja-telefon.p01",
+      "hint": "Hello, I would like ..."
+    },
+    {
+      "item": "b1-45-rezerwacja-telefon.p04",
+      "hint": "Is breakfast ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-45-rezerwacja-telefon.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello, Sunrise Hotel. How can I help you?",
+      "pl": "Dzień dobry, hotel Sunrise. W czym mogę pomóc?",
+      "textHash": "5ff1f3ae448bd5e7"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.d02",
+      "who": "learner",
+      "expect": [
+        "b1-45-rezerwacja-telefon.p01"
+      ],
+      "hint_pl": "Powiedz, że chcesz zarezerwować pokój.",
+      "options": [
+        {
+          "item": "b1-45-rezerwacja-telefon.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p06",
+          "ok": false,
+          "feedback_pl": "Płatność omówisz na końcu. Najpierw powiedz, że chcesz pokój."
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p03",
+          "ok": false,
+          "feedback_pl": "Cena będzie potem. Najpierw powiedz, po co dzwonisz."
+        }
+      ]
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. What kind of room would you like?",
+      "pl": "Oczywiście. Jaki pokój Pan/Pani sobie życzy?",
+      "textHash": "29c1f331e479617a"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.d04",
+      "who": "learner",
+      "expect": [
+        "b1-45-rezerwacja-telefon.p02"
+      ],
+      "hint_pl": "Zapytaj o pokój dwuosobowy na dwie noce.",
+      "options": [
+        {
+          "item": "b1-45-rezerwacja-telefon.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p04",
+          "ok": false,
+          "feedback_pl": "To pytanie o śniadanie. Najpierw powiedz, jaki pokój chcesz."
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p05",
+          "ok": false,
+          "feedback_pl": "Jeszcze nie ma czego powtarzać. Odpowiedz, jaki pokój chcesz."
+        }
+      ]
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, we do. That is one hundred and twenty pounds per night.",
+      "pl": "Tak, mamy. To sto dwadzieścia funtów za noc.",
+      "textHash": "448d0c5e50f7d880"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.d06",
+      "who": "learner",
+      "expect": [
+        "b1-45-rezerwacja-telefon.p05"
+      ],
+      "hint_pl": "Poproś grzecznie o powtórzenie.",
+      "options": [
+        {
+          "item": "b1-45-rezerwacja-telefon.p01",
+          "ok": false,
+          "feedback_pl": "Rezerwację już zacząłeś. Teraz nie zrozumiałeś ceny."
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p05",
+          "ok": true
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p04",
+          "ok": false,
+          "feedback_pl": "To pytanie jest dobre, ale najpierw upewnij się, że rozumiesz cenę."
+        }
+      ]
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. One hundred and twenty pounds per night.",
+      "pl": "Oczywiście. Sto dwadzieścia funtów za noc.",
+      "textHash": "22525c51bc3e78e2"
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon.d08",
+      "who": "learner",
+      "expect": [
+        "b1-45-rezerwacja-telefon.p04"
+      ],
+      "hint_pl": "Zapytaj, czy śniadanie jest w cenie.",
+      "options": [
+        {
+          "item": "b1-45-rezerwacja-telefon.p03",
+          "ok": false,
+          "feedback_pl": "Cenę już usłyszałeś. Teraz zapytaj o śniadanie."
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-45-rezerwacja-telefon.p06",
+          "ok": false,
+          "feedback_pl": "Płatność omówisz później. Teraz zapytaj o śniadanie."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-45-rezerwacja-telefon.p01",
+      "b1-45-rezerwacja-telefon.p02",
+      "b1-45-rezerwacja-telefon.p03",
+      "b1-45-rezerwacja-telefon.p04",
+      "b1-45-rezerwacja-telefon.p06"
+    ],
+    "rescue": "b1-45-rezerwacja-telefon.p05",
+    "tip_pl": "Przez telefon poproś o potwierdzenie e-mailem. Zapisz imię rozmówcy, datę i cenę."
+  },
+  "external": {}
+}

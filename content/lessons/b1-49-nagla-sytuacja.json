@@ -1,0 +1,383 @@
+{
+  "id": "b1-49-nagla-sytuacja",
+  "level": "B1",
+  "order": 49,
+  "free": false,
+  "title_pl": "Nagła sytuacja w nocy",
+  "title_en": "An emergency at night",
+  "situation": "W nocy ktoś potrzebuje pomocy. W całej Europie dzwonisz pod numer alarmowy 112 i krótko mówisz, co się stało i gdzie jesteś.",
+  "scene": "scene.night-street",
+  "grammar": "g-must-have-to",
+  "goals": [
+    "Umiem powiedzieć, że dzwonię pod numer alarmowy 112.",
+    "Umiem poprosić o karetkę.",
+    "Umiem powiedzieć, gdzie jestem i kto jest ranny.",
+    "Umiem poprosić o pośpiech."
+  ],
+  "vocab": [
+    {
+      "id": "b1-49-nagla-sytuacja.w01",
+      "en": "emergency",
+      "pl": "nagły wypadek",
+      "phon": "y-me-dżen-si",
+      "sprite": "obj.siren",
+      "category": "pomoc",
+      "textHash": "b955e6cd0808744c"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.w02",
+      "en": "ambulance",
+      "pl": "karetka",
+      "phon": "em-bju-lens",
+      "sprite": "obj.ambulance",
+      "category": "pomoc",
+      "textHash": "efdfcc0967c1b7cf"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.w03",
+      "en": "police",
+      "pl": "policja",
+      "phon": "pe-lis",
+      "sprite": "obj.police-car",
+      "category": "pomoc",
+      "textHash": "1366fac71146793a"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.w04",
+      "en": "fire",
+      "pl": "pożar",
+      "phon": "faj-e",
+      "sprite": "obj.fire",
+      "category": "pomoc",
+      "textHash": "dc9f28b12dd1818e"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.w05",
+      "en": "hospital",
+      "pl": "szpital",
+      "phon": "hos-py-tl",
+      "sprite": "place.hospital",
+      "category": "pomoc",
+      "textHash": "8afe3c83decffdf6"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.w06",
+      "en": "phone",
+      "pl": "telefon",
+      "phon": "fołn",
+      "sprite": "obj.phone",
+      "category": "pomoc",
+      "textHash": "45569da57f4b7bf4"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-49-nagla-sytuacja.p01",
+      "en": "Please call 112. It is an emergency.",
+      "pl": "Proszę zadzwonić pod 112. To nagły wypadek.",
+      "phon": "pliz kol łan łan tu. yt yz en y-me-dżen-si",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "call",
+        "emergency"
+      ],
+      "accept": [
+        "call one one two",
+        "it is an emergency"
+      ],
+      "replies": [
+        {
+          "en": "Yes, I am calling now.",
+          "pl": "Tak, dzwonię teraz."
+        },
+        {
+          "en": "What is the problem?",
+          "pl": "Co się stało?"
+        }
+      ],
+      "textHash": "2234c67c14283bd4"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.p02",
+      "en": "I need an ambulance.",
+      "pl": "Potrzebuję karetki.",
+      "phon": "aj nid en em-bju-lens",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "need",
+        "ambulance"
+      ],
+      "accept": [
+        "ambulance please",
+        "I want an ambulance"
+      ],
+      "replies": [
+        {
+          "en": "Where are you?",
+          "pl": "Gdzie Pan/Pani jest?"
+        },
+        {
+          "en": "What is wrong with the person?",
+          "pl": "Co jest tej osobie?"
+        }
+      ],
+      "textHash": "69a8e3bd44a5f717"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.p03",
+      "en": "My friend is hurt. He cannot walk.",
+      "pl": "Mój znajomy jest ranny. Nie może chodzić.",
+      "phon": "maj frend yz het. hi ke-not łok",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "friend",
+        "hurt"
+      ],
+      "accept": [
+        "my friend hurt",
+        "he cannot walk"
+      ],
+      "textHash": "b6d75957c4ed5cad"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.p04",
+      "en": "Please hurry. He must see a doctor.",
+      "pl": "Proszę się pospieszyć. On musi zobaczyć lekarza.",
+      "phon": "pliz ha-ri. hi mast si e dok-te",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "hurry",
+        "doctor"
+      ],
+      "accept": [
+        "please hurry",
+        "he must see doctor"
+      ],
+      "textHash": "6286313ce9c487fb"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.p05",
+      "en": "There is a fire in the building.",
+      "pl": "W budynku jest pożar.",
+      "phon": "der yz e faj-e yn de byl-ding",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "fire",
+        "building"
+      ],
+      "accept": [
+        "fire in building",
+        "there is fire"
+      ],
+      "textHash": "170c44302a400ec9"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.p06",
+      "en": "I am at the bus station. Please come quickly.",
+      "pl": "Jestem na dworcu autobusowym. Proszę szybko przyjechać.",
+      "phon": "aj em et de bas stej-szyn. pliz kam kłyk-li",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "bus",
+        "station",
+        "quickly"
+      ],
+      "accept": [
+        "I am at the bus station",
+        "come quickly"
+      ],
+      "replies": [
+        {
+          "en": "Stay there. Help is coming.",
+          "pl": "Proszę zostać na miejscu. Pomoc jedzie."
+        },
+        {
+          "en": "Which station?",
+          "pl": "Który dworzec?"
+        }
+      ],
+      "textHash": "6a868ff337ad50f4"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-49-nagla-sytuacja.g01",
+      "en": "You must call 112.",
+      "pl": "Musisz zadzwonić pod 112.",
+      "phon": "ju mast kol łan łan tu",
+      "textHash": "d36cfa570d61fc8c"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.g02",
+      "en": "We have to wait here.",
+      "pl": "Musimy tu poczekać.",
+      "phon": "łi hew tu łejt hije",
+      "textHash": "1cbcd3500b68b437"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.g03",
+      "en": "You do not have to pay.",
+      "pl": "Nie musisz płacić.",
+      "phon": "ju du not hew tu pej",
+      "textHash": "75f63e48edf94fec"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-49-nagla-sytuacja.p01",
+      "hint": "Please call 112. It is ..."
+    },
+    {
+      "item": "b1-49-nagla-sytuacja.p02",
+      "hint": "I need an ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-49-nagla-sytuacja.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Emergency services. Which service do you need?",
+      "pl": "Służby ratunkowe. Jakiej pomocy Pan/Pani potrzebuje?",
+      "textHash": "2392b6455a4bb892"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.d02",
+      "who": "learner",
+      "expect": [
+        "b1-49-nagla-sytuacja.p02"
+      ],
+      "hint_pl": "Powiedz, że potrzebujesz karetki.",
+      "options": [
+        {
+          "item": "b1-49-nagla-sytuacja.p01",
+          "ok": false,
+          "feedback_pl": "Już dzwonisz pod 112. To zdanie jest do poproszenia kogoś o telefon."
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p05",
+          "ok": false,
+          "feedback_pl": "To zdanie jest o pożarze. Tu potrzebna jest karetka."
+        }
+      ]
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Where are you?",
+      "pl": "Gdzie Pan/Pani jest?",
+      "textHash": "0217318f31feb0d8"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.d04",
+      "who": "learner",
+      "expect": [
+        "b1-49-nagla-sytuacja.p06"
+      ],
+      "hint_pl": "Powiedz, że jesteś na dworcu autobusowym.",
+      "options": [
+        {
+          "item": "b1-49-nagla-sytuacja.p03",
+          "ok": false,
+          "feedback_pl": "To powiesz za chwilę. Teraz pytają, gdzie jesteś."
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p06",
+          "ok": true
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p04",
+          "ok": false,
+          "feedback_pl": "Poprosisz o pośpiech potem. Najpierw podaj miejsce."
+        }
+      ]
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "What is wrong with the person?",
+      "pl": "Co jest tej osobie?",
+      "textHash": "52c2d647ec887bba"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.d06",
+      "who": "learner",
+      "expect": [
+        "b1-49-nagla-sytuacja.p03"
+      ],
+      "hint_pl": "Powiedz, że znajomy jest ranny i nie może chodzić.",
+      "options": [
+        {
+          "item": "b1-49-nagla-sytuacja.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p05",
+          "ok": false,
+          "feedback_pl": "To zdanie dotyczy pożaru, a nie rannej osoby."
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p02",
+          "ok": false,
+          "feedback_pl": "O karetkę już poprosiłeś. Teraz opisz, co się stało."
+        }
+      ]
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Stay calm. Do not move him. The ambulance is coming.",
+      "pl": "Proszę zachować spokój. Nie ruszać go. Karetka jedzie.",
+      "textHash": "32ca4bec0f701ae2"
+    },
+    {
+      "id": "b1-49-nagla-sytuacja.d08",
+      "who": "learner",
+      "expect": [
+        "b1-49-nagla-sytuacja.p04"
+      ],
+      "hint_pl": "Poproś o pośpiech.",
+      "options": [
+        {
+          "item": "b1-49-nagla-sytuacja.p01",
+          "ok": false,
+          "feedback_pl": "Już rozmawiasz z numerem alarmowym. Teraz poproś o pośpiech."
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p06",
+          "ok": false,
+          "feedback_pl": "Miejsce już podałeś. Teraz poproś o pośpiech."
+        },
+        {
+          "item": "b1-49-nagla-sytuacja.p04",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-49-nagla-sytuacja.p02",
+      "b1-49-nagla-sytuacja.p03",
+      "b1-49-nagla-sytuacja.p04",
+      "b1-49-nagla-sytuacja.p05",
+      "b1-49-nagla-sytuacja.p06"
+    ],
+    "rescue": "b1-49-nagla-sytuacja.p01",
+    "tip_pl": "112 to europejski numer alarmowy, bezpłatny w całej Unii Europejskiej. W Wielkiej Brytanii działa też 999. Najpierw powiedz, gdzie jesteś."
+  },
+  "external": {}
+}

@@ -1,0 +1,381 @@
+{
+  "id": "b1-47-wycieczka",
+  "level": "B1",
+  "order": 47,
+  "free": false,
+  "title_pl": "Wycieczka z przewodnikiem",
+  "title_en": "A guided tour",
+  "situation": "Jesteś na starym mieście i idziesz na wycieczkę z przewodnikiem. Pytasz o czas, cenę i prosisz o głośniejsze mówienie.",
+  "scene": "scene.old-town",
+  "grammar": "g-comparatives",
+  "goals": [
+    "Umiem zapytać, jak długo trwa wycieczka.",
+    "Umiem porównać dwie wycieczki albo dwa miejsca.",
+    "Umiem poprosić, żeby przewodnik mówił głośniej.",
+    "Umiem zapytać, czy mogę zrobić zdjęcie."
+  ],
+  "vocab": [
+    {
+      "id": "b1-47-wycieczka.w01",
+      "en": "guide",
+      "pl": "przewodnik",
+      "phon": "gajd",
+      "sprite": "obj.guide",
+      "category": "miasto",
+      "textHash": "83ca68be6227af2f"
+    },
+    {
+      "id": "b1-47-wycieczka.w02",
+      "en": "ticket",
+      "pl": "bilet",
+      "phon": "ty-kit",
+      "sprite": "obj.ticket",
+      "category": "miasto",
+      "textHash": "14069429150abcbf"
+    },
+    {
+      "id": "b1-47-wycieczka.w03",
+      "en": "castle",
+      "pl": "zamek",
+      "phon": "ka-sl",
+      "sprite": "place.castle",
+      "category": "miasto",
+      "textHash": "913a53d7df2fad65"
+    },
+    {
+      "id": "b1-47-wycieczka.w04",
+      "en": "church",
+      "pl": "kościół",
+      "phon": "czecz",
+      "sprite": "place.church",
+      "category": "miasto",
+      "textHash": "badb8f127e03a5f5"
+    },
+    {
+      "id": "b1-47-wycieczka.w05",
+      "en": "map",
+      "pl": "mapa",
+      "phon": "mep",
+      "sprite": "obj.map",
+      "category": "miasto",
+      "textHash": "60be9861750facbf"
+    },
+    {
+      "id": "b1-47-wycieczka.w06",
+      "en": "camera",
+      "pl": "aparat fotograficzny",
+      "phon": "ke-me-re",
+      "sprite": "obj.camera",
+      "category": "miasto",
+      "textHash": "89e8b9518d922794"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-47-wycieczka.p01",
+      "en": "How long is the tour?",
+      "pl": "Jak długo trwa wycieczka?",
+      "phon": "hał long yz de tu-e",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "long",
+        "tour"
+      ],
+      "accept": [
+        "how long tour",
+        "how long is tour"
+      ],
+      "replies": [
+        {
+          "en": "About two hours.",
+          "pl": "Około dwóch godzin."
+        },
+        {
+          "en": "One hour and a half.",
+          "pl": "Półtorej godziny."
+        }
+      ],
+      "textHash": "7969a7118bd4bbed"
+    },
+    {
+      "id": "b1-47-wycieczka.p02",
+      "en": "Is this tour cheaper than the other one?",
+      "pl": "Czy ta wycieczka jest tańsza od tamtej?",
+      "phon": "yz dys tu-e czi-pe den di a-de łan",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "cheaper",
+        "other"
+      ],
+      "accept": [
+        "cheaper than other",
+        "this tour cheaper"
+      ],
+      "textHash": "06a63941c820b86e"
+    },
+    {
+      "id": "b1-47-wycieczka.p03",
+      "en": "Which is the oldest church in the town?",
+      "pl": "Który kościół w mieście jest najstarszy?",
+      "phon": "łycz yz di oł-dyst czecz yn de tałn",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "oldest",
+        "church"
+      ],
+      "accept": [
+        "oldest church",
+        "which church oldest"
+      ],
+      "textHash": "7f8ca51ad2d4235d"
+    },
+    {
+      "id": "b1-47-wycieczka.p04",
+      "en": "Could you speak a little louder, please?",
+      "pl": "Czy może Pan/Pani mówić trochę głośniej?",
+      "phon": "kud ju spik e ly-tl łał-de, pliz",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "louder"
+      ],
+      "accept": [
+        "speak louder",
+        "louder please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course. Can you hear me now?",
+          "pl": "Tak, oczywiście. Czy teraz mnie słychać?"
+        },
+        {
+          "en": "Sorry. Please come closer.",
+          "pl": "Przepraszam. Proszę podejść bliżej."
+        }
+      ],
+      "textHash": "f866a691b0190dd0"
+    },
+    {
+      "id": "b1-47-wycieczka.p05",
+      "en": "The castle is bigger than I expected.",
+      "pl": "Zamek jest większy, niż się spodziewałem.",
+      "phon": "de ka-sl yz by-ge den aj yk-spek-tyd",
+      "category": "miasto",
+      "show_phone": false,
+      "keywords": [
+        "castle",
+        "bigger"
+      ],
+      "accept": [
+        "castle bigger",
+        "castle is big"
+      ],
+      "textHash": "eeff318a38c0e389"
+    },
+    {
+      "id": "b1-47-wycieczka.p06",
+      "en": "Can I take a photo here?",
+      "pl": "Czy mogę tu zrobić zdjęcie?",
+      "phon": "ken aj tejk e fo-toł hijer",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "photo",
+        "here"
+      ],
+      "accept": [
+        "take photo",
+        "can I photo"
+      ],
+      "replies": [
+        {
+          "en": "Yes, you can.",
+          "pl": "Tak, można."
+        },
+        {
+          "en": "No photos inside, sorry.",
+          "pl": "W środku nie wolno, przepraszam."
+        }
+      ],
+      "textHash": "a286d266348c2d7c"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-47-wycieczka.g01",
+      "en": "This tour is cheaper.",
+      "pl": "Ta wycieczka jest tańsza.",
+      "phon": "dys tu-e yz czi-pe",
+      "textHash": "26ddce08f4ad3ccf"
+    },
+    {
+      "id": "b1-47-wycieczka.g02",
+      "en": "This church is older than the castle.",
+      "pl": "Ten kościół jest starszy niż zamek.",
+      "phon": "dys czecz yz oł-de den de ka-sl",
+      "textHash": "0373972c2dea9fd1"
+    },
+    {
+      "id": "b1-47-wycieczka.g03",
+      "en": "This is the best view in town.",
+      "pl": "To najlepszy widok w mieście.",
+      "phon": "dys yz de best wju yn tałn",
+      "textHash": "5252425aedc93577"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-47-wycieczka.p01",
+      "hint": "How long is ..."
+    },
+    {
+      "item": "b1-47-wycieczka.p06",
+      "hint": "Can I take ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-47-wycieczka.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello! Welcome. Are you here for the tour?",
+      "pl": "Dzień dobry! Witamy. Czy jest Pan/Pani na wycieczkę?",
+      "textHash": "f1b9ea5cbc3e22a2"
+    },
+    {
+      "id": "b1-47-wycieczka.d02",
+      "who": "learner",
+      "expect": [
+        "b1-47-wycieczka.p01"
+      ],
+      "hint_pl": "Zapytaj, jak długo trwa wycieczka.",
+      "options": [
+        {
+          "item": "b1-47-wycieczka.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-47-wycieczka.p05",
+          "ok": false,
+          "feedback_pl": "To zdanie pasuje przy zamku, a teraz dopiero zaczynacie."
+        },
+        {
+          "item": "b1-47-wycieczka.p06",
+          "ok": false,
+          "feedback_pl": "Zdjęcia będą później. Teraz zapytaj o czas."
+        }
+      ]
+    },
+    {
+      "id": "b1-47-wycieczka.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "About two hours. It is shorter than the evening tour.",
+      "pl": "Około dwóch godzin. Jest krótsza niż wycieczka wieczorna.",
+      "textHash": "86f1553e45d57ce7"
+    },
+    {
+      "id": "b1-47-wycieczka.d04",
+      "who": "learner",
+      "expect": [
+        "b1-47-wycieczka.p02"
+      ],
+      "hint_pl": "Zapytaj, czy ta wycieczka jest tańsza od tamtej.",
+      "options": [
+        {
+          "item": "b1-47-wycieczka.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie o kościół pasuje w trakcie wycieczki."
+        },
+        {
+          "item": "b1-47-wycieczka.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-47-wycieczka.p04",
+          "ok": false,
+          "feedback_pl": "Prośba o głośniej pasuje później. Teraz porównaj ceny."
+        }
+      ]
+    },
+    {
+      "id": "b1-47-wycieczka.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, a little. Now, here we are at the castle.",
+      "pl": "Tak, trochę. A teraz jesteśmy przy zamku.",
+      "textHash": "3f3ac4a07bfea868"
+    },
+    {
+      "id": "b1-47-wycieczka.d06",
+      "who": "learner",
+      "expect": [
+        "b1-47-wycieczka.p05"
+      ],
+      "hint_pl": "Powiedz, że zamek jest większy, niż myślałeś.",
+      "options": [
+        {
+          "item": "b1-47-wycieczka.p05",
+          "ok": true
+        },
+        {
+          "item": "b1-47-wycieczka.p01",
+          "ok": false,
+          "feedback_pl": "Czas już znasz. Teraz skomentuj zamek."
+        },
+        {
+          "item": "b1-47-wycieczka.p04",
+          "ok": false,
+          "feedback_pl": "Prośba o głośniej jest dobra, ale tu skomentuj zamek."
+        }
+      ]
+    },
+    {
+      "id": "b1-47-wycieczka.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, it is the biggest in the region. Any questions?",
+      "pl": "Tak, to największy zamek w regionie. Czy są pytania?",
+      "textHash": "343fd2b52842667b"
+    },
+    {
+      "id": "b1-47-wycieczka.d08",
+      "who": "learner",
+      "expect": [
+        "b1-47-wycieczka.p06"
+      ],
+      "hint_pl": "Zapytaj, czy możesz zrobić zdjęcie.",
+      "options": [
+        {
+          "item": "b1-47-wycieczka.p06",
+          "ok": true
+        },
+        {
+          "item": "b1-47-wycieczka.p02",
+          "ok": false,
+          "feedback_pl": "Ceny już omówione. Teraz zapytaj o zdjęcie."
+        },
+        {
+          "item": "b1-47-wycieczka.p03",
+          "ok": false,
+          "feedback_pl": "Pytanie o kościół jest dobre, ale tu chodzi o zamek i zdjęcie."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-47-wycieczka.p01",
+      "b1-47-wycieczka.p02",
+      "b1-47-wycieczka.p03",
+      "b1-47-wycieczka.p05",
+      "b1-47-wycieczka.p06"
+    ],
+    "rescue": "b1-47-wycieczka.p04",
+    "tip_pl": "Stań blisko przewodnika, wtedy lepiej go słychać. Zapytaj o zdjęcia, zanim wejdziesz do muzeum albo kościoła."
+  },
+  "external": {}
+}

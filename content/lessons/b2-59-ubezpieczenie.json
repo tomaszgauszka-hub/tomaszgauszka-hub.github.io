@@ -1,0 +1,392 @@
+{
+  "id": "b2-59-ubezpieczenie",
+  "level": "B2",
+  "order": 59,
+  "free": false,
+  "title_pl": "Zdrowie i ubezpieczenie podróżne",
+  "title_en": "Health and travel insurance",
+  "situation": "Zostałeś ugryziony przez psa i jesteś w przychodni. Musisz opisać, co się stało, i zapytać, czy ubezpieczenie pokryje leczenie.",
+  "scene": "scene.doctor",
+  "grammar": "g-passive",
+  "goals": [
+    "Umiem opisać wypadek w stronie biernej: „I was bitten by a dog”.",
+    "Umiem powiedzieć, że mam ubezpieczenie podróżne, i zapytać, czy leczenie jest pokryte.",
+    "Umiem poprosić o rachunek dla ubezpieczyciela.",
+    "Umiem poprosić o wezwanie lekarza."
+  ],
+  "vocab": [
+    {
+      "id": "b2-59-ubezpieczenie.w01",
+      "en": "insurance",
+      "pl": "ubezpieczenie",
+      "phon": "yn-szo-rens",
+      "sprite": "obj.insurance-card",
+      "category": "zdrowie",
+      "textHash": "64e8937abc6d71cf"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.w02",
+      "en": "doctor",
+      "pl": "lekarz",
+      "phon": "dok-te",
+      "sprite": "obj.stethoscope",
+      "category": "zdrowie",
+      "textHash": "72f4be89d6ebab14"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.w03",
+      "en": "medicine",
+      "pl": "lekarstwo",
+      "phon": "med-syn",
+      "sprite": "obj.medicine",
+      "category": "zdrowie",
+      "textHash": "a82ce870f999b01b"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.w04",
+      "en": "prescription",
+      "pl": "recepta",
+      "phon": "pry-skryp-szyn",
+      "sprite": "obj.prescription",
+      "category": "zdrowie",
+      "textHash": "758768c3ca261d85"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.w05",
+      "en": "hospital",
+      "pl": "szpital",
+      "phon": "hos-py-tl",
+      "sprite": "place.hospital",
+      "category": "zdrowie",
+      "textHash": "8afe3c83decffdf6"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.w06",
+      "en": "receipt",
+      "pl": "rachunek, paragon",
+      "phon": "ry-sit",
+      "sprite": "obj.receipt",
+      "category": "zdrowie",
+      "textHash": "6f32860910ca0fb2"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-59-ubezpieczenie.p01",
+      "en": "I have travel insurance.",
+      "pl": "Mam ubezpieczenie podróżne.",
+      "phon": "aj hew tre-wl yn-szo-rens",
+      "category": "zdrowie",
+      "show_phone": false,
+      "keywords": [
+        "travel",
+        "insurance"
+      ],
+      "accept": [
+        "I have insurance",
+        "my insurance"
+      ],
+      "textHash": "a04127ed8d2ac17e"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.p02",
+      "en": "Is this treatment covered by my insurance?",
+      "pl": "Czy to leczenie jest pokryte przez moje ubezpieczenie?",
+      "phon": "yz dys trit-ment ka-wed baj maj yn-szo-rens",
+      "category": "zdrowie",
+      "show_phone": true,
+      "keywords": [
+        "covered",
+        "insurance"
+      ],
+      "accept": [
+        "is it covered",
+        "covered by insurance"
+      ],
+      "replies": [
+        {
+          "en": "Yes, it is covered.",
+          "pl": "Tak, jest pokryte."
+        },
+        {
+          "en": "No, you must pay first.",
+          "pl": "Nie, najpierw trzeba zapłacić."
+        },
+        {
+          "en": "Let me check.",
+          "pl": "Sprawdzę to."
+        }
+      ],
+      "textHash": "6db473fc0903f4c1"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.p03",
+      "en": "I was told to come back tomorrow.",
+      "pl": "Powiedziano mi, żebym wrócił jutro.",
+      "phon": "aj łoz tołd tu kam bek tu-mo-roł",
+      "category": "zdrowie",
+      "show_phone": false,
+      "keywords": [
+        "told",
+        "tomorrow"
+      ],
+      "accept": [
+        "come back tomorrow"
+      ],
+      "textHash": "b9e6f24628469938"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.p04",
+      "en": "I need a receipt for the insurance company.",
+      "pl": "Potrzebuję rachunku dla firmy ubezpieczeniowej.",
+      "phon": "aj nid e ry-sit fo de yn-szo-rens kam-pe-ni",
+      "category": "zdrowie",
+      "show_phone": true,
+      "keywords": [
+        "receipt",
+        "insurance"
+      ],
+      "accept": [
+        "I need a receipt",
+        "receipt please"
+      ],
+      "replies": [
+        {
+          "en": "Of course.",
+          "pl": "Oczywiście."
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        },
+        {
+          "en": "It will be ready in a minute.",
+          "pl": "Będzie gotowy za chwilę."
+        }
+      ],
+      "textHash": "58cf133ee267e334"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.p05",
+      "en": "I was bitten by a dog.",
+      "pl": "Ugryzł mnie pies.",
+      "phon": "aj łoz by-tn baj e dog",
+      "category": "zdrowie",
+      "show_phone": false,
+      "keywords": [
+        "bitten",
+        "dog"
+      ],
+      "accept": [
+        "a dog bit me",
+        "dog bitten"
+      ],
+      "textHash": "3f93ec405008bd6e"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.p06",
+      "en": "Can you call a doctor, please?",
+      "pl": "Czy może Pan/Pani wezwać lekarza?",
+      "phon": "ken ju kol e dok-te, pliz",
+      "category": "zdrowie",
+      "show_phone": true,
+      "keywords": [
+        "call",
+        "doctor"
+      ],
+      "accept": [
+        "call a doctor",
+        "doctor please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, right away.",
+          "pl": "Tak, od razu."
+        },
+        {
+          "en": "Please wait here.",
+          "pl": "Proszę tu poczekać."
+        },
+        {
+          "en": "What is wrong?",
+          "pl": "Co się stało?"
+        }
+      ],
+      "textHash": "db261bb159a04b05"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-59-ubezpieczenie.g01",
+      "en": "The bill is paid by the insurance.",
+      "pl": "Rachunek jest płacony przez ubezpieczenie.",
+      "phon": "de byl yz pejd baj de yn-szo-rens",
+      "textHash": "faf32de69e8421e6"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.g02",
+      "en": "My bag was stolen yesterday.",
+      "pl": "Moja torba została wczoraj skradziona.",
+      "phon": "maj beg łoz stoł-len jes-te-dej",
+      "textHash": "f64c02c4d51f8de1"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.g03",
+      "en": "You will be examined by a doctor.",
+      "pl": "Zbada Pana/Panią lekarz.",
+      "phon": "ju łyl bi yg-ze-mynd baj e dok-te",
+      "textHash": "37a67a4b5048e149"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-59-ubezpieczenie.p01",
+      "hint": "I have travel ..."
+    },
+    {
+      "item": "b2-59-ubezpieczenie.p04",
+      "hint": "I need a receipt ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-59-ubezpieczenie.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. What seems to be the problem?",
+      "pl": "Dzień dobry. Co się stało?",
+      "textHash": "1f98f1e16df28c43"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.d02",
+      "who": "learner",
+      "expect": [
+        "b2-59-ubezpieczenie.p05"
+      ],
+      "hint_pl": "Powiedz, że ugryzł Cię pies.",
+      "options": [
+        {
+          "item": "b2-59-ubezpieczenie.p01",
+          "ok": false,
+          "feedback_pl": "Ubezpieczenie przyda się za chwilę. Najpierw opisz, co się stało."
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p05",
+          "ok": true
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p06",
+          "ok": false,
+          "feedback_pl": "Lekarz już tu jest. Powiedz mu, co się stało."
+        }
+      ]
+    },
+    {
+      "id": "b2-59-ubezpieczenie.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am sorry to hear that. Do you have any travel insurance?",
+      "pl": "Przykro mi to słyszeć. Czy ma Pan/Pani ubezpieczenie podróżne?",
+      "textHash": "8aebea5c81c7c68c"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.d04",
+      "who": "learner",
+      "expect": [
+        "b2-59-ubezpieczenie.p01"
+      ],
+      "hint_pl": "Powiedz, że masz ubezpieczenie podróżne.",
+      "options": [
+        {
+          "item": "b2-59-ubezpieczenie.p04",
+          "ok": false,
+          "feedback_pl": "Rachunek będzie potrzebny na końcu. Teraz odpowiedz na pytanie."
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p01",
+          "ok": true
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p03",
+          "ok": false,
+          "feedback_pl": "To zdanie opisuje, co Ci powiedziano. Tu pytają o ubezpieczenie."
+        }
+      ]
+    },
+    {
+      "id": "b2-59-ubezpieczenie.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good. The wound will be cleaned and checked by the doctor.",
+      "pl": "Dobrze. Rana zostanie oczyszczona i obejrzana przez lekarza.",
+      "textHash": "bb78b11d5d551a4b"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.d06",
+      "who": "learner",
+      "expect": [
+        "b2-59-ubezpieczenie.p02"
+      ],
+      "hint_pl": "Zapytaj, czy leczenie pokryje ubezpieczenie.",
+      "options": [
+        {
+          "item": "b2-59-ubezpieczenie.p02",
+          "ok": true
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p05",
+          "ok": false,
+          "feedback_pl": "O psie już mówiłeś. Teraz zapytaj o koszty."
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p06",
+          "ok": false,
+          "feedback_pl": "Lekarz już się Tobą zajmie. Zapytaj o koszty."
+        }
+      ]
+    },
+    {
+      "id": "b2-59-ubezpieczenie.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, it is covered. Please come back tomorrow for a check.",
+      "pl": "Tak, jest pokryte. Proszę wrócić jutro na kontrolę.",
+      "textHash": "8a4bbdb20c0a3ba2"
+    },
+    {
+      "id": "b2-59-ubezpieczenie.d08",
+      "who": "learner",
+      "expect": [
+        "b2-59-ubezpieczenie.p04"
+      ],
+      "hint_pl": "Poproś o rachunek dla ubezpieczyciela.",
+      "options": [
+        {
+          "item": "b2-59-ubezpieczenie.p03",
+          "ok": false,
+          "feedback_pl": "To Ci właśnie powiedziano. Teraz potrzebujesz papieru dla ubezpieczyciela."
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p05",
+          "ok": false,
+          "feedback_pl": "To już wiadomo. Poproś o rachunek."
+        },
+        {
+          "item": "b2-59-ubezpieczenie.p04",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-59-ubezpieczenie.p01",
+      "b2-59-ubezpieczenie.p02",
+      "b2-59-ubezpieczenie.p04",
+      "b2-59-ubezpieczenie.p05"
+    ],
+    "rescue": "b2-59-ubezpieczenie.p06",
+    "tip_pl": "Zrób zdjęcie polisy i numeru alarmowego ubezpieczyciela. Zawsze zachowaj rachunki, bo bez nich nie odzyskasz pieniędzy."
+  },
+  "external": {}
+}

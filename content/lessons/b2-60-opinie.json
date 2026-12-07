@@ -1,0 +1,391 @@
+{
+  "id": "b2-60-opinie",
+  "level": "B2",
+  "order": 60,
+  "free": false,
+  "title_pl": "Wyrażanie opinii: I think, I agree",
+  "title_en": "Giving opinions: I think, I agree",
+  "situation": "Jesteś na kolacji ze znajomymi i planujecie następny dzień. Chcesz powiedzieć, co myślisz, zgodzić się albo grzecznie się nie zgodzić.",
+  "scene": "scene.dinner-table",
+  "grammar": "g-opinions",
+  "goals": [
+    "Umiem powiedzieć, co myślę, i zgodzić się z kimś.",
+    "Umiem grzecznie powiedzieć, że się nie zgadzam.",
+    "Umiem powiedzieć, że nie jestem pewien.",
+    "Umiem zapytać drugą osobę o zdanie."
+  ],
+  "vocab": [
+    {
+      "id": "b2-60-opinie.w01",
+      "en": "agree",
+      "pl": "zgadzać się",
+      "phon": "e-gri",
+      "sprite": "obj.thumbs-up",
+      "category": "podstawy",
+      "textHash": "94d5c9d960257160"
+    },
+    {
+      "id": "b2-60-opinie.w02",
+      "en": "disagree",
+      "pl": "nie zgadzać się",
+      "phon": "dys-e-gri",
+      "sprite": "obj.thumbs-down",
+      "category": "podstawy",
+      "textHash": "67656def000fb9af"
+    },
+    {
+      "id": "b2-60-opinie.w03",
+      "en": "opinion",
+      "pl": "opinia, zdanie",
+      "phon": "e-py-nien",
+      "sprite": "obj.speech-bubble",
+      "category": "podstawy",
+      "textHash": "4379105aca40fc3c"
+    },
+    {
+      "id": "b2-60-opinie.w04",
+      "en": "maybe",
+      "pl": "może",
+      "phon": "mej-bi",
+      "sprite": "obj.question",
+      "category": "podstawy",
+      "textHash": "dcfff5eb40423f05"
+    },
+    {
+      "id": "b2-60-opinie.w05",
+      "en": "delicious",
+      "pl": "pyszny",
+      "phon": "dy-ly-szes",
+      "sprite": "obj.face-happy",
+      "category": "podstawy",
+      "textHash": "3c29fc3464377a28"
+    },
+    {
+      "id": "b2-60-opinie.w06",
+      "en": "awful",
+      "pl": "okropny",
+      "phon": "o-ful",
+      "sprite": "obj.face-sad",
+      "category": "podstawy",
+      "textHash": "87e1315329cf22c9"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-60-opinie.p01",
+      "en": "I think it is a good idea.",
+      "pl": "Myślę, że to dobry pomysł.",
+      "phon": "aj synk yt yz e gud aj-dije",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "think",
+        "idea"
+      ],
+      "accept": [
+        "good idea",
+        "I think good idea"
+      ],
+      "textHash": "20d5939f7a1f105a"
+    },
+    {
+      "id": "b2-60-opinie.p02",
+      "en": "I agree with you.",
+      "pl": "Zgadzam się z Panem/Panią.",
+      "phon": "aj e-gri łyd ju",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "agree"
+      ],
+      "accept": [
+        "I agree",
+        "agree with you"
+      ],
+      "textHash": "5afba10f4f125d97"
+    },
+    {
+      "id": "b2-60-opinie.p03",
+      "en": "I am not sure about that.",
+      "pl": "Nie jestem tego pewien.",
+      "phon": "aj em not szor e-bałt det",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "not",
+        "sure"
+      ],
+      "accept": [
+        "not sure",
+        "I not sure"
+      ],
+      "textHash": "1b19492607688876"
+    },
+    {
+      "id": "b2-60-opinie.p04",
+      "en": "In my opinion, it is too expensive.",
+      "pl": "Moim zdaniem to za drogo.",
+      "phon": "yn maj e-py-nien, yt yz tu yk-spen-syw",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "opinion",
+        "expensive"
+      ],
+      "accept": [
+        "too expensive",
+        "it is expensive"
+      ],
+      "replies": [
+        {
+          "en": "I understand.",
+          "pl": "Rozumiem."
+        },
+        {
+          "en": "It is a fair price.",
+          "pl": "To uczciwa cena."
+        },
+        {
+          "en": "I can give you a discount.",
+          "pl": "Mogę dać zniżkę."
+        }
+      ],
+      "textHash": "62f87a6c649556a1"
+    },
+    {
+      "id": "b2-60-opinie.p05",
+      "en": "I am sorry, but I do not agree.",
+      "pl": "Przepraszam, ale się nie zgadzam.",
+      "phon": "aj em so-ri, bat aj du not e-gri",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "sorry",
+        "agree"
+      ],
+      "accept": [
+        "I do not agree",
+        "I disagree"
+      ],
+      "replies": [
+        {
+          "en": "That is all right.",
+          "pl": "W porządku."
+        },
+        {
+          "en": "Why not?",
+          "pl": "Dlaczego nie?"
+        },
+        {
+          "en": "Let us talk about it.",
+          "pl": "Porozmawiajmy o tym."
+        }
+      ],
+      "textHash": "b7b12a515c2c6234"
+    },
+    {
+      "id": "b2-60-opinie.p06",
+      "en": "What do you think?",
+      "pl": "Co Pan/Pani o tym myśli?",
+      "phon": "łot du ju synk",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "think"
+      ],
+      "accept": [
+        "what you think",
+        "your opinion"
+      ],
+      "replies": [
+        {
+          "en": "I think it is great.",
+          "pl": "Myślę, że to świetne."
+        },
+        {
+          "en": "I am not sure.",
+          "pl": "Nie jestem pewien."
+        },
+        {
+          "en": "I like it.",
+          "pl": "Podoba mi się."
+        }
+      ],
+      "textHash": "330ccaae6ae8da16"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-60-opinie.g01",
+      "en": "I think the soup is good.",
+      "pl": "Myślę, że zupa jest dobra.",
+      "phon": "aj synk de sup yz gud",
+      "textHash": "72e423394eaa19b1"
+    },
+    {
+      "id": "b2-60-opinie.g02",
+      "en": "I agree with her.",
+      "pl": "Zgadzam się z nią.",
+      "phon": "aj e-gri łyd he",
+      "textHash": "5e01d3abd331351b"
+    },
+    {
+      "id": "b2-60-opinie.g03",
+      "en": "In my opinion, they are right.",
+      "pl": "Moim zdaniem oni mają rację.",
+      "phon": "yn maj e-py-nien, dej a rajt",
+      "textHash": "f609668d0d35ac31"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-60-opinie.p02",
+      "hint": "I agree ..."
+    },
+    {
+      "item": "b2-60-opinie.p04",
+      "hint": "In my opinion, ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-60-opinie.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Tomorrow we can visit the castle or go to the market. What do you think?",
+      "pl": "Jutro możemy zwiedzić zamek albo pójść na targ. Co Pan/Pani myśli?",
+      "textHash": "267eb27447004010"
+    },
+    {
+      "id": "b2-60-opinie.d02",
+      "who": "learner",
+      "expect": [
+        "b2-60-opinie.p01"
+      ],
+      "hint_pl": "Powiedz, że uważasz, że to dobry pomysł.",
+      "options": [
+        {
+          "item": "b2-60-opinie.p05",
+          "ok": false,
+          "feedback_pl": "Tu nie ma się z czym nie zgadzać. Pomysł jest dobry."
+        },
+        {
+          "item": "b2-60-opinie.p01",
+          "ok": true
+        },
+        {
+          "item": "b2-60-opinie.p03",
+          "ok": false,
+          "feedback_pl": "Można tak powiedzieć, ale tu chcesz wyrazić zdanie."
+        }
+      ]
+    },
+    {
+      "id": "b2-60-opinie.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Great. The restaurant near the castle is very good, but a bit expensive.",
+      "pl": "Świetnie. Restauracja przy zamku jest bardzo dobra, ale trochę droga.",
+      "textHash": "cf3abb176f8956d1"
+    },
+    {
+      "id": "b2-60-opinie.d04",
+      "who": "learner",
+      "expect": [
+        "b2-60-opinie.p04"
+      ],
+      "hint_pl": "Powiedz swoje zdanie o cenie.",
+      "options": [
+        {
+          "item": "b2-60-opinie.p02",
+          "ok": false,
+          "feedback_pl": "Grzeczne, ale tu chcesz powiedzieć własną opinię o cenie."
+        },
+        {
+          "item": "b2-60-opinie.p04",
+          "ok": true
+        },
+        {
+          "item": "b2-60-opinie.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie do drugiej osoby. Tu najpierw mówisz, co myślisz."
+        }
+      ]
+    },
+    {
+      "id": "b2-60-opinie.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Really? I think the price is fair. The food is excellent.",
+      "pl": "Naprawdę? Myślę, że cena jest uczciwa. Jedzenie jest świetne.",
+      "textHash": "03c480414baa8778"
+    },
+    {
+      "id": "b2-60-opinie.d06",
+      "who": "learner",
+      "expect": [
+        "b2-60-opinie.p05"
+      ],
+      "hint_pl": "Grzecznie powiedz, że się nie zgadzasz.",
+      "options": [
+        {
+          "item": "b2-60-opinie.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie wyraża zgodę na pomysł. Tu masz inne zdanie."
+        },
+        {
+          "item": "b2-60-opinie.p05",
+          "ok": true
+        },
+        {
+          "item": "b2-60-opinie.p02",
+          "ok": false,
+          "feedback_pl": "Tu się nie zgadzasz, więc to zdanie nie pasuje."
+        }
+      ]
+    },
+    {
+      "id": "b2-60-opinie.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "That is all right. Everyone has an opinion. Are you sure it is too expensive?",
+      "pl": "W porządku. Każdy ma swoje zdanie. Czy na pewno jest za drogo?",
+      "textHash": "ead7b277a30ceb9b"
+    },
+    {
+      "id": "b2-60-opinie.d08",
+      "who": "learner",
+      "expect": [
+        "b2-60-opinie.p03"
+      ],
+      "hint_pl": "Powiedz, że nie jesteś pewien.",
+      "options": [
+        {
+          "item": "b2-60-opinie.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie do innych. Teraz Ty odpowiadasz."
+        },
+        {
+          "item": "b2-60-opinie.p02",
+          "ok": false,
+          "feedback_pl": "Zgoda nie pasuje, bo nie jesteś pewien."
+        },
+        {
+          "item": "b2-60-opinie.p03",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-60-opinie.p01",
+      "b2-60-opinie.p02",
+      "b2-60-opinie.p04",
+      "b2-60-opinie.p05"
+    ],
+    "rescue": "b2-60-opinie.p03",
+    "tip_pl": "„I am sorry, but...” łagodzi każde „nie”. Gdy nie wiesz, co powiedzieć, uśmiechnij się i powiedz „I am not sure”."
+  },
+  "external": {}
+}

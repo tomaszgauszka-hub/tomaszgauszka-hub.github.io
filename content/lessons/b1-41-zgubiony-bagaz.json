@@ -1,0 +1,392 @@
+{
+  "id": "b1-41-zgubiony-bagaz",
+  "level": "B1",
+  "order": 41,
+  "free": false,
+  "title_pl": "Zgubiony bagaż",
+  "title_en": "Lost luggage",
+  "situation": "Wylądowałeś, ale Twojej walizki nie ma na taśmie. Idziesz do okienka z bagażem zgubionym i tłumaczysz, co się stało.",
+  "scene": "scene.airport",
+  "grammar": "g-present-perfect",
+  "goals": [
+    "Umiem powiedzieć, że mój bagaż nie dotarł.",
+    "Umiem opisać walizkę i podać numer z metki.",
+    "Umiem poprosić o wysłanie bagażu do hotelu.",
+    "Umiem poprosić, żeby ktoś coś zapisał."
+  ],
+  "vocab": [
+    {
+      "id": "b1-41-zgubiony-bagaz.w01",
+      "en": "luggage",
+      "pl": "bagaż",
+      "phon": "la-gydż",
+      "sprite": "obj.suitcase",
+      "category": "lotnisko",
+      "us_en": "baggage",
+      "textHash": "f59e7a4ed324acd6"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.w02",
+      "en": "baggage tag",
+      "pl": "metka z numerem bagażu",
+      "phon": "be-gydż teg",
+      "sprite": "obj.bag-tag",
+      "category": "lotnisko",
+      "textHash": "57a77e884ed38b16"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.w03",
+      "en": "form",
+      "pl": "formularz",
+      "phon": "fom",
+      "sprite": "obj.form",
+      "category": "lotnisko",
+      "textHash": "07397d633f25a710"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.w04",
+      "en": "boarding pass",
+      "pl": "karta pokładowa",
+      "phon": "bo-ding pas",
+      "sprite": "obj.boarding-pass",
+      "category": "lotnisko",
+      "textHash": "cb5cb6d2cd8500c9"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.w05",
+      "en": "phone",
+      "pl": "telefon",
+      "phon": "fołn",
+      "sprite": "obj.phone",
+      "category": "lotnisko",
+      "textHash": "45569da57f4b7bf4"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.w06",
+      "en": "hotel",
+      "pl": "hotel",
+      "phon": "hoł-tel",
+      "sprite": "place.hotel",
+      "category": "lotnisko",
+      "textHash": "8d53a3e3672946bd"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-41-zgubiony-bagaz.p01",
+      "en": "My luggage has not arrived.",
+      "pl": "Mój bagaż nie dotarł.",
+      "phon": "maj la-gydż hez not e-rajwd",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "luggage",
+        "arrived"
+      ],
+      "accept": [
+        "my luggage not arrived",
+        "luggage not arrived"
+      ],
+      "replies": [
+        {
+          "en": "I am sorry. What does it look like?",
+          "pl": "Przykro mi. Jak wygląda?"
+        },
+        {
+          "en": "Do you have your baggage tag?",
+          "pl": "Czy ma Pan/Pani metkę z bagażu?"
+        },
+        {
+          "en": "Please fill in this form.",
+          "pl": "Proszę wypełnić ten formularz."
+        }
+      ],
+      "textHash": "782d229ae78c7c60"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.p02",
+      "en": "It is a big black suitcase.",
+      "pl": "To duża czarna walizka.",
+      "phon": "yt yz e byg blek sut-kejs",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "big",
+        "black",
+        "suitcase"
+      ],
+      "accept": [
+        "black suitcase",
+        "big black bag"
+      ],
+      "textHash": "f63fc72bac181510"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.p03",
+      "en": "Here is my baggage tag.",
+      "pl": "Oto moja metka z bagażu.",
+      "phon": "hijer yz maj be-gydż teg",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "baggage",
+        "tag"
+      ],
+      "accept": [
+        "my tag",
+        "here my tag"
+      ],
+      "textHash": "504331ba6c4e6fff"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.p04",
+      "en": "Please send it to my hotel.",
+      "pl": "Proszę wysłać go do mojego hotelu.",
+      "phon": "pliz send yt tu maj hoł-tel",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "send",
+        "hotel"
+      ],
+      "accept": [
+        "send it hotel",
+        "send to hotel"
+      ],
+      "replies": [
+        {
+          "en": "What is the name of the hotel?",
+          "pl": "Jak nazywa się hotel?"
+        },
+        {
+          "en": "Yes, of course. What is the address?",
+          "pl": "Tak, oczywiście. Jaki jest adres?"
+        },
+        {
+          "en": "We will call you when we find it.",
+          "pl": "Zadzwonimy, gdy go znajdziemy."
+        }
+      ],
+      "textHash": "a7ad4eb1e1804906"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.p05",
+      "en": "Have you found it yet?",
+      "pl": "Czy już Pan/Pani to znalazł/znalazła?",
+      "phon": "hew ju fałnd yt jet",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "found",
+        "yet"
+      ],
+      "accept": [
+        "found it",
+        "you found it"
+      ],
+      "textHash": "d3aae959912e1273"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.p06",
+      "en": "Could you write it down, please?",
+      "pl": "Czy może Pan/Pani to zapisać?",
+      "phon": "kud ju rajt yt dałn, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "write",
+        "down"
+      ],
+      "accept": [
+        "write it",
+        "write down please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        }
+      ],
+      "textHash": "ae69e7218b3ad4b8"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-41-zgubiony-bagaz.g01",
+      "en": "I have lost my bag.",
+      "pl": "Zgubiłem swoją torbę.",
+      "phon": "aj hew lost maj beg",
+      "textHash": "020d17c58dbd95ef"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.g02",
+      "en": "She has lost her passport.",
+      "pl": "Ona zgubiła paszport.",
+      "phon": "szi hez lost he pas-pot",
+      "textHash": "b840db9e66b47e41"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.g03",
+      "en": "The bag has not arrived.",
+      "pl": "Torba nie dotarła.",
+      "phon": "de beg hez not e-rajwd",
+      "textHash": "de19ff4199887218"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-41-zgubiony-bagaz.p01",
+      "hint": "My luggage has ..."
+    },
+    {
+      "item": "b1-41-zgubiony-bagaz.p04",
+      "hint": "Please send it ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-41-zgubiony-bagaz.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good evening. How can I help you?",
+      "pl": "Dobry wieczór. W czym mogę pomóc?",
+      "textHash": "b27d00ddef5264f7"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.d02",
+      "who": "learner",
+      "expect": [
+        "b1-41-zgubiony-bagaz.p01"
+      ],
+      "hint_pl": "Powiedz, że Twój bagaż nie dotarł.",
+      "options": [
+        {
+          "item": "b1-41-zgubiony-bagaz.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie na później. Najpierw wyjaśnij, co się stało."
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p04",
+          "ok": false,
+          "feedback_pl": "Prośba o wysłanie bagażu jest za wcześnie. Najpierw powiedz, że go nie ma."
+        }
+      ]
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am sorry about that. What does it look like?",
+      "pl": "Przykro mi. Jak wygląda?",
+      "textHash": "27c0af46816b3077"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.d04",
+      "who": "learner",
+      "expect": [
+        "b1-41-zgubiony-bagaz.p02"
+      ],
+      "hint_pl": "Opisz walizkę: duża i czarna.",
+      "options": [
+        {
+          "item": "b1-41-zgubiony-bagaz.p03",
+          "ok": false,
+          "feedback_pl": "Metka przyda się za chwilę. Teraz pytają, jak wygląda walizka."
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p06",
+          "ok": false,
+          "feedback_pl": "Ta prośba jest dobra, ale teraz trzeba opisać walizkę."
+        }
+      ]
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Thank you. Do you have your baggage tag?",
+      "pl": "Dziękuję. Czy ma Pan/Pani metkę z bagażu?",
+      "textHash": "d376e84ffc19929a"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.d06",
+      "who": "learner",
+      "expect": [
+        "b1-41-zgubiony-bagaz.p03"
+      ],
+      "hint_pl": "Podaj metkę z bagażu.",
+      "options": [
+        {
+          "item": "b1-41-zgubiony-bagaz.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p02",
+          "ok": false,
+          "feedback_pl": "Walizkę już opisałeś. Teraz pokaż metkę."
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie pasuje później, gdy minie trochę czasu."
+        }
+      ]
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "We will find it. Where should we send it?",
+      "pl": "Znajdziemy go. Dokąd mamy go wysłać?",
+      "textHash": "59d8554389606375"
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz.d08",
+      "who": "learner",
+      "expect": [
+        "b1-41-zgubiony-bagaz.p04"
+      ],
+      "hint_pl": "Poproś o wysłanie bagażu do hotelu.",
+      "options": [
+        {
+          "item": "b1-41-zgubiony-bagaz.p01",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz pytają, dokąd wysłać bagaż."
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-41-zgubiony-bagaz.p06",
+          "ok": false,
+          "feedback_pl": "Prośba o zapisanie jest dobra, ale teraz odpowiedz, dokąd wysłać bagaż."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-41-zgubiony-bagaz.p01",
+      "b1-41-zgubiony-bagaz.p02",
+      "b1-41-zgubiony-bagaz.p03",
+      "b1-41-zgubiony-bagaz.p04",
+      "b1-41-zgubiony-bagaz.p05"
+    ],
+    "rescue": "b1-41-zgubiony-bagaz.p06",
+    "tip_pl": "Zrób zdjęcie metki z bagażu i zapisz numer zgłoszenia. Podaj adres hotelu na kartce, żeby nie było pomyłki."
+  },
+  "external": {}
+}

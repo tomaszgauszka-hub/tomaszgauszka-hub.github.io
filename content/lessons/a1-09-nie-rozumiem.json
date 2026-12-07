@@ -1,0 +1,380 @@
+{
+  "id": "a1-09-nie-rozumiem",
+  "level": "A1",
+  "order": 9,
+  "free": true,
+  "title_pl": "„Nie rozumiem, proszę wolniej”",
+  "title_en": "\"Sorry, I don't understand\"",
+  "situation": "Ktoś mówi do Ciebie za szybko. Nie panikuj, kilka zdań ratunkowych rozwiąże problem.",
+  "scene": "scene.tourist-info",
+  "grammar": "g-imperative",
+  "goals": [
+    "Umiem powiedzieć, że nie rozumiem.",
+    "Umiem poprosić, żeby ktoś mówił wolniej.",
+    "Umiem poprosić o powtórzenie.",
+    "Umiem poprosić, żeby ktoś mi to napisał."
+  ],
+  "vocab": [
+    {
+      "id": "a1-09-nie-rozumiem.w01",
+      "en": "sorry",
+      "pl": "przepraszam",
+      "phon": "so-ri",
+      "sprite": "obj.face-sad",
+      "category": "pomoc",
+      "textHash": "484aab2f2cd0f77b"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.w02",
+      "en": "understand",
+      "pl": "rozumieć",
+      "phon": "an-de-stend",
+      "sprite": "obj.brain",
+      "category": "pomoc",
+      "textHash": "f9dc689e6d50ad6f"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.w03",
+      "en": "repeat",
+      "pl": "powtórzyć",
+      "phon": "ri-pit",
+      "sprite": "obj.repeat",
+      "category": "pomoc",
+      "textHash": "25e2b6b106523880"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.w04",
+      "en": "slowly",
+      "pl": "wolno",
+      "phon": "słoł-li",
+      "sprite": "obj.snail",
+      "category": "pomoc",
+      "textHash": "793080bb3a187fca"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.w05",
+      "en": "write",
+      "pl": "pisać",
+      "phon": "rajt",
+      "sprite": "obj.pen",
+      "category": "pomoc",
+      "textHash": "10fd874b68dad080"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.w06",
+      "en": "word",
+      "pl": "słowo",
+      "phon": "łed",
+      "sprite": "obj.speech-bubble",
+      "category": "pomoc",
+      "textHash": "98c1eb4ee9347674"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-09-nie-rozumiem.p01",
+      "en": "Sorry, I don't understand.",
+      "pl": "Przepraszam, nie rozumiem.",
+      "phon": "so-ri, aj dołnt an-de-stend",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "understand"
+      ],
+      "accept": [
+        "I don't understand",
+        "don't understand"
+      ],
+      "replies": [
+        {
+          "en": "OK, I will speak slowly.",
+          "pl": "Dobrze, powiem wolniej."
+        },
+        {
+          "en": "Do you speak English?",
+          "pl": "Czy mówi Pan/Pani po angielsku?"
+        },
+        {
+          "en": "No problem.",
+          "pl": "Nie ma problemu."
+        }
+      ],
+      "textHash": "59aa74179114f417"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.p02",
+      "en": "Speak slowly, please.",
+      "pl": "Proszę mówić wolniej.",
+      "phon": "spik słoł-li, pliz",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "slowly"
+      ],
+      "accept": [
+        "slowly please",
+        "speak slowly"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "No problem.",
+          "pl": "Nie ma problemu."
+        }
+      ],
+      "textHash": "bf8dc494e9c6ac0f"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.p03",
+      "en": "Please repeat that.",
+      "pl": "Proszę to powtórzyć.",
+      "phon": "pliz ri-pit det",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "repeat"
+      ],
+      "accept": [
+        "repeat please",
+        "please repeat"
+      ],
+      "textHash": "eb1ef80187db5482"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.p04",
+      "en": "Please write it down.",
+      "pl": "Proszę to zapisać.",
+      "phon": "pliz rajt yt dałn",
+      "category": "pomoc",
+      "show_phone": true,
+      "keywords": [
+        "write"
+      ],
+      "accept": [
+        "write it down",
+        "write please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, one moment.",
+          "pl": "Tak, chwileczkę."
+        },
+        {
+          "en": "OK, I will write it.",
+          "pl": "Dobrze, napiszę to."
+        }
+      ],
+      "textHash": "9a38676fa7cbf704"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.p05",
+      "en": "Say it again, please.",
+      "pl": "Proszę powiedzieć jeszcze raz.",
+      "phon": "sej yt e-gen, pliz",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "again"
+      ],
+      "accept": [
+        "again please",
+        "say again"
+      ],
+      "textHash": "08183a37fbf69db8"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.p06",
+      "en": "OK, I understand.",
+      "pl": "Dobrze, rozumiem.",
+      "phon": "oł-kej, aj an-de-stend",
+      "category": "pomoc",
+      "show_phone": false,
+      "keywords": [
+        "understand"
+      ],
+      "accept": [
+        "I understand",
+        "okay I understand"
+      ],
+      "textHash": "4091e59f55348fd4"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-09-nie-rozumiem.g01",
+      "en": "Speak slowly.",
+      "pl": "Mów wolno.",
+      "phon": "spik słoł-li",
+      "textHash": "78e72739fdbeffc7"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.g02",
+      "en": "Write it down.",
+      "pl": "Zapisz to.",
+      "phon": "rajt yt dałn",
+      "textHash": "b541a8cd5b6f792d"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.g03",
+      "en": "Don't worry.",
+      "pl": "Nie martw się.",
+      "phon": "dołnt ła-ri",
+      "textHash": "86f88d3682401e3c"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-09-nie-rozumiem.p02",
+      "hint": "Speak ..."
+    },
+    {
+      "item": "a1-09-nie-rozumiem.p04",
+      "hint": "Please write ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-09-nie-rozumiem.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "The museum is next to the station. Turn left at the bank.",
+      "pl": "Muzeum jest obok dworca. Przy banku w lewo.",
+      "textHash": "0971bc95248a39af"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.d02",
+      "who": "learner",
+      "expect": [
+        "a1-09-nie-rozumiem.p01"
+      ],
+      "hint_pl": "Powiedz, że nie rozumiesz.",
+      "options": [
+        {
+          "item": "a1-09-nie-rozumiem.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p06",
+          "ok": false,
+          "feedback_pl": "Tak mówisz, gdy już rozumiesz. Teraz jeszcze nie."
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p05",
+          "ok": false,
+          "feedback_pl": "To dobra prośba, ale najpierw powiedz, że nie rozumiesz."
+        }
+      ]
+    },
+    {
+      "id": "a1-09-nie-rozumiem.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Oh, sorry. I speak fast.",
+      "pl": "Och, przepraszam. Mówię szybko.",
+      "textHash": "3bb57a8e8a67b2d6"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.d04",
+      "who": "learner",
+      "expect": [
+        "a1-09-nie-rozumiem.p02"
+      ],
+      "hint_pl": "Poproś, żeby mówił wolniej.",
+      "options": [
+        {
+          "item": "a1-09-nie-rozumiem.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p04",
+          "ok": false,
+          "feedback_pl": "Pisanie przyda się za chwilę. Teraz poproś o wolniejsze tempo."
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p06",
+          "ok": false,
+          "feedback_pl": "Nadal nie rozumiesz, więc nie mów, że rozumiesz."
+        }
+      ]
+    },
+    {
+      "id": "a1-09-nie-rozumiem.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. Go straight. Then turn left.",
+      "pl": "Oczywiście. Proszę iść prosto. Potem w lewo.",
+      "textHash": "27fe3a3e54a15d62"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.d06",
+      "who": "learner",
+      "expect": [
+        "a1-09-nie-rozumiem.p05"
+      ],
+      "hint_pl": "Poproś o powtórzenie.",
+      "options": [
+        {
+          "item": "a1-09-nie-rozumiem.p04",
+          "ok": false,
+          "feedback_pl": "Dobry pomysł na później. Teraz poproś o powtórzenie."
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p05",
+          "ok": true
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p01",
+          "ok": false,
+          "feedback_pl": "Rozumiesz już część. Poproś po prostu o powtórzenie."
+        }
+      ]
+    },
+    {
+      "id": "a1-09-nie-rozumiem.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Straight, then left. Left at the bank.",
+      "pl": "Prosto, potem w lewo. W lewo przy banku.",
+      "textHash": "0aaef1d72b902c7e"
+    },
+    {
+      "id": "a1-09-nie-rozumiem.d08",
+      "who": "learner",
+      "expect": [
+        "a1-09-nie-rozumiem.p06"
+      ],
+      "hint_pl": "Powiedz, że teraz rozumiesz.",
+      "options": [
+        {
+          "item": "a1-09-nie-rozumiem.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p02",
+          "ok": false,
+          "feedback_pl": "Już mówi wolno. Możesz podziękować i powiedzieć, że rozumiesz."
+        },
+        {
+          "item": "a1-09-nie-rozumiem.p03",
+          "ok": false,
+          "feedback_pl": "Powtórzył już dwa razy. Teraz powiedz, że rozumiesz."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-09-nie-rozumiem.p01",
+      "a1-09-nie-rozumiem.p02",
+      "a1-09-nie-rozumiem.p03",
+      "a1-09-nie-rozumiem.p04",
+      "a1-09-nie-rozumiem.p05"
+    ],
+    "rescue": "a1-09-nie-rozumiem.p01",
+    "tip_pl": "Nie wstydź się prosić o powtórzenie. Zwykle ludzie chętnie mówią wolniej i prościej."
+  },
+  "external": {}
+}

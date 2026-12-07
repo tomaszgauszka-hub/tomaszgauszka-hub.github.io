@@ -1,0 +1,394 @@
+{
+  "id": "a2-31-sklep-spozywczy",
+  "level": "A2",
+  "order": 31,
+  "free": false,
+  "title_pl": "Sklep spożywczy",
+  "title_en": "At the grocery shop",
+  "situation": "Robisz zakupy w małym sklepie spożywczym. Szukasz produktów, pytasz o torbę i płacisz kartą.",
+  "scene": "scene.grocery",
+  "grammar": "g-present-continuous",
+  "goals": [
+    "Umiem powiedzieć, czego szukam w sklepie.",
+    "Umiem zapytać, gdzie jest mleko albo inny produkt.",
+    "Umiem powiedzieć, co kupuję.",
+    "Umiem poprosić o torbę i zapłacić kartą."
+  ],
+  "vocab": [
+    {
+      "id": "a2-31-sklep-spozywczy.w01",
+      "en": "bread",
+      "pl": "chleb",
+      "phon": "bred",
+      "sprite": "obj.bread",
+      "category": "sklep",
+      "textHash": "985604c2b6024312"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.w02",
+      "en": "milk",
+      "pl": "mleko",
+      "phon": "mylk",
+      "sprite": "obj.milk",
+      "category": "sklep",
+      "textHash": "8825e76530f87ff5"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.w03",
+      "en": "cheese",
+      "pl": "ser",
+      "phon": "czyz",
+      "sprite": "obj.cheese",
+      "category": "sklep",
+      "textHash": "873ac9ffea4dd04f"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.w04",
+      "en": "apple",
+      "pl": "jabłko",
+      "phon": "e-pl",
+      "sprite": "obj.apple",
+      "category": "sklep",
+      "textHash": "3a7bd3e2360a3d29"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.w05",
+      "en": "water",
+      "pl": "woda",
+      "phon": "ło-te",
+      "sprite": "obj.water",
+      "category": "sklep",
+      "textHash": "0f4168490e38b844"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.w06",
+      "en": "basket",
+      "pl": "koszyk",
+      "phon": "bas-kyt",
+      "sprite": "obj.basket",
+      "category": "sklep",
+      "textHash": "fa76d99ad957d952"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-31-sklep-spozywczy.p01",
+      "en": "I am looking for bread.",
+      "pl": "Szukam chleba.",
+      "phon": "aj em luk-ing fo bred",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "bread"
+      ],
+      "accept": [
+        "looking for bread",
+        "I look for bread",
+        "I looking for bread"
+      ],
+      "textHash": "507410a5c267604c"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.p02",
+      "en": "Where is the milk?",
+      "pl": "Gdzie jest mleko?",
+      "phon": "łer yz de mylk",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "milk"
+      ],
+      "accept": [
+        "where milk",
+        "milk where"
+      ],
+      "replies": [
+        {
+          "en": "It's over there, on the right.",
+          "pl": "Jest tam, po prawej."
+        },
+        {
+          "en": "It's in the next aisle.",
+          "pl": "Jest w następnej alejce."
+        }
+      ],
+      "textHash": "55615b21f1676173"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.p03",
+      "en": "I am buying some cheese.",
+      "pl": "Kupuję trochę sera.",
+      "phon": "aj em baj-ing sam czyz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "cheese"
+      ],
+      "accept": [
+        "buying cheese",
+        "I buy some cheese",
+        "I buy cheese"
+      ],
+      "textHash": "2a2ebcdcfbe15140"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.p04",
+      "en": "I need a bag, please.",
+      "pl": "Potrzebuję torby, proszę.",
+      "phon": "aj nid e beg, pliz",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "bag"
+      ],
+      "accept": [
+        "a bag please",
+        "bag please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, it costs ten pence.",
+          "pl": "Tak, kosztuje dziesięć pensów."
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        }
+      ],
+      "textHash": "ba428d9e33cbf2a7"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.p05",
+      "en": "I am paying by card.",
+      "pl": "Płacę kartą.",
+      "phon": "aj em pej-ing baj kad",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "card"
+      ],
+      "accept": [
+        "by card",
+        "card please",
+        "I pay by card"
+      ],
+      "replies": [
+        {
+          "en": "Please put your card here.",
+          "pl": "Proszę przyłożyć kartę tutaj."
+        },
+        {
+          "en": "Cash or card?",
+          "pl": "Gotówka czy karta?"
+        }
+      ],
+      "textHash": "14c760f5d2e5e8e7"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.p06",
+      "en": "Is this bread fresh?",
+      "pl": "Czy ten chleb jest świeży?",
+      "phon": "yz dys bred fresz",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "fresh"
+      ],
+      "accept": [
+        "bread fresh",
+        "is it fresh"
+      ],
+      "textHash": "ffe51f1505a4b0b5"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-31-sklep-spozywczy.g01",
+      "en": "I am buying bread.",
+      "pl": "Kupuję chleb.",
+      "phon": "aj em baj-ing bred",
+      "textHash": "e56e9d71dfa1ff54"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.g02",
+      "en": "She is buying milk.",
+      "pl": "Ona kupuje mleko.",
+      "phon": "szi yz baj-ing mylk",
+      "textHash": "3d2b3fb51ffbb4df"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.g03",
+      "en": "They are paying now.",
+      "pl": "Oni teraz płacą.",
+      "phon": "dej a pej-ing nał",
+      "textHash": "f6c8bf139d1349ec"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-31-sklep-spozywczy.p01",
+      "hint": "I am looking for ..."
+    },
+    {
+      "item": "a2-31-sklep-spozywczy.p03",
+      "hint": "I am buying some ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-31-sklep-spozywczy.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Are you looking for something?",
+      "pl": "Dzień dobry. Czy czegoś Pan/Pani szuka?",
+      "textHash": "08604af9e21e8628"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.d02",
+      "who": "learner",
+      "expect": [
+        "a2-31-sklep-spozywczy.p01"
+      ],
+      "hint_pl": "Powiedz, że szukasz chleba.",
+      "options": [
+        {
+          "item": "a2-31-sklep-spozywczy.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-31-sklep-spozywczy.p05",
+          "ok": false,
+          "feedback_pl": "Płacenie dopiero przy kasie. Teraz mówisz, czego szukasz."
+        },
+        {
+          "item": "a2-31-sklep-spozywczy.p04",
+          "ok": false,
+          "feedback_pl": "O torbę poprosisz później. Teraz powiedz, czego szukasz."
+        }
+      ]
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "The bread is over there, next to the milk.",
+      "pl": "Chleb jest tam, obok mleka.",
+      "textHash": "ed0059e04bc700ab"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.d04",
+      "who": "learner",
+      "expect": [
+        "a2-31-sklep-spozywczy.p03"
+      ],
+      "hint_pl": "Powiedz, że kupujesz ser.",
+      "options": [
+        {
+          "item": "a2-31-sklep-spozywczy.p02",
+          "ok": false,
+          "feedback_pl": "Pytanie o mleko już znasz. Tu mówisz, co kupujesz."
+        },
+        {
+          "item": "a2-31-sklep-spozywczy.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-31-sklep-spozywczy.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o świeżość. Teraz powiedz, że kupujesz ser."
+        }
+      ]
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Do you need a bag?",
+      "pl": "Czy potrzebuje Pan/Pani torby?",
+      "textHash": "780c20aea46df747"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.d06",
+      "who": "learner",
+      "expect": [
+        "a2-31-sklep-spozywczy.p04"
+      ],
+      "hint_pl": "Powiedz, że potrzebujesz torby.",
+      "options": [
+        {
+          "item": "a2-31-sklep-spozywczy.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o świeżość. Tu pytają o torbę."
+        },
+        {
+          "item": "a2-31-sklep-spozywczy.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-31-sklep-spozywczy.p03",
+          "ok": false,
+          "feedback_pl": "Ser już kupujesz. Teraz chodzi o torbę."
+        }
+      ]
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Cash or card?",
+      "pl": "Gotówka czy karta?",
+      "textHash": "77683a5821548424"
+    },
+    {
+      "id": "a2-31-sklep-spozywczy.d08",
+      "who": "learner",
+      "expect": [
+        "a2-31-sklep-spozywczy.p05"
+      ],
+      "hint_pl": "Powiedz, że płacisz kartą.",
+      "options": [
+        {
+          "item": "a2-31-sklep-spozywczy.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-31-sklep-spozywczy.p04",
+          "ok": false,
+          "feedback_pl": "O torbę już poprosiłeś. Teraz wybierasz sposób płatności."
+        },
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "Rachunek jest w restauracji. Tu płacisz przy kasie."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-31-sklep-spozywczy.p01",
+      "a2-31-sklep-spozywczy.p02",
+      "a2-31-sklep-spozywczy.p03",
+      "a2-31-sklep-spozywczy.p04",
+      "a2-31-sklep-spozywczy.p05"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Weź własną torbę na zakupy. W Wielkiej Brytanii za torbę w sklepie się płaci."
+  },
+  "external": {
+    "a2-09-restauracja.p05": {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "textHash": "31b7ae75f7c30a86"
+    },
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

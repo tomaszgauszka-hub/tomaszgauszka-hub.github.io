@@ -1,0 +1,391 @@
+{
+  "id": "b1-44-reklamacja",
+  "level": "B1",
+  "order": 44,
+  "free": false,
+  "title_pl": "Reklamacja",
+  "title_en": "Making a complaint",
+  "situation": "W pokoju hotelowym coś nie działa i prosiłeś już o pomoc. Idziesz do recepcji i spokojnie, ale stanowczo zgłaszasz problem.",
+  "scene": "scene.hotel-lobby",
+  "grammar": "g-present-perfect",
+  "goals": [
+    "Umiem powiedzieć, co w pokoju nie działa i od jak dawna.",
+    "Umiem powiedzieć, że już o to prosiłem.",
+    "Umiem poprosić o rozmowę z kierownikiem.",
+    "Umiem poprosić o inny pokój."
+  ],
+  "vocab": [
+    {
+      "id": "b1-44-reklamacja.w01",
+      "en": "reception",
+      "pl": "recepcja",
+      "phon": "ri-sep-szyn",
+      "sprite": "place.reception",
+      "category": "hotel",
+      "textHash": "066a4a70376da00e"
+    },
+    {
+      "id": "b1-44-reklamacja.w02",
+      "en": "towel",
+      "pl": "ręcznik",
+      "phon": "tał-elz",
+      "sprite": "obj.towel",
+      "category": "hotel",
+      "textHash": "10ca50a8a7148afd"
+    },
+    {
+      "id": "b1-44-reklamacja.w03",
+      "en": "air conditioning",
+      "pl": "klimatyzacja",
+      "phon": "er kon-dy-szy-nyng",
+      "sprite": "obj.air-conditioner",
+      "category": "hotel",
+      "textHash": "21f471a9fe3358c0"
+    },
+    {
+      "id": "b1-44-reklamacja.w04",
+      "en": "key card",
+      "pl": "karta do pokoju",
+      "phon": "ki kad",
+      "sprite": "obj.key-card",
+      "category": "hotel",
+      "textHash": "47edce64a7b2bdeb"
+    },
+    {
+      "id": "b1-44-reklamacja.w05",
+      "en": "shower",
+      "pl": "prysznic",
+      "phon": "szał-e",
+      "sprite": "obj.shower",
+      "category": "hotel",
+      "textHash": "528159b45697166b"
+    },
+    {
+      "id": "b1-44-reklamacja.w06",
+      "en": "refund",
+      "pl": "zwrot pieniędzy",
+      "phon": "ri-fand",
+      "sprite": "obj.cash",
+      "category": "hotel",
+      "textHash": "1d630127108f1fea"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-44-reklamacja.p01",
+      "en": "The air conditioning has not worked since yesterday.",
+      "pl": "Klimatyzacja nie działa od wczoraj.",
+      "phon": "de er kon-dy-szy-nyng hez not łekt syns jes-te-dej",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "air",
+        "conditioning",
+        "yesterday"
+      ],
+      "accept": [
+        "air conditioning not working",
+        "air conditioning broken"
+      ],
+      "textHash": "8ed799f6cebff0f6"
+    },
+    {
+      "id": "b1-44-reklamacja.p02",
+      "en": "The shower has been broken for two days.",
+      "pl": "Prysznic jest zepsuty od dwóch dni.",
+      "phon": "de szał-e hez bin brołk-en fo tu dejz",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "shower",
+        "broken"
+      ],
+      "accept": [
+        "shower broken",
+        "shower is broken"
+      ],
+      "replies": [
+        {
+          "en": "I am very sorry. I will send someone.",
+          "pl": "Bardzo przepraszam. Wyślę kogoś."
+        },
+        {
+          "en": "What is your room number?",
+          "pl": "Jaki jest numer pokoju?"
+        },
+        {
+          "en": "We will fix it today.",
+          "pl": "Naprawimy to dzisiaj."
+        }
+      ],
+      "textHash": "8f45f3b314790e62"
+    },
+    {
+      "id": "b1-44-reklamacja.p03",
+      "en": "I have already told you twice.",
+      "pl": "Już dwa razy o tym mówiłem.",
+      "phon": "aj hew ol-re-di tołd ju tłajs",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "already",
+        "twice"
+      ],
+      "accept": [
+        "told you twice",
+        "I told you twice"
+      ],
+      "textHash": "acfb81f974423d3e"
+    },
+    {
+      "id": "b1-44-reklamacja.p04",
+      "en": "Could I speak to the manager, please?",
+      "pl": "Czy mogę porozmawiać z kierownikiem?",
+      "phon": "kud aj spik tu de me-ny-dże, pliz",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "speak",
+        "manager"
+      ],
+      "accept": [
+        "speak to manager",
+        "I want the manager"
+      ],
+      "replies": [
+        {
+          "en": "Yes, one moment, please.",
+          "pl": "Tak, chwileczkę."
+        },
+        {
+          "en": "The manager is not here now.",
+          "pl": "Kierownika teraz nie ma."
+        },
+        {
+          "en": "He will be here at nine.",
+          "pl": "Będzie o dziewiątej."
+        }
+      ],
+      "textHash": "e34f608df27ef766"
+    },
+    {
+      "id": "b1-44-reklamacja.p05",
+      "en": "Can you fix it today?",
+      "pl": "Czy może to Pan/Pani naprawić dzisiaj?",
+      "phon": "ken ju fyks yt tu-dej",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "fix",
+        "today"
+      ],
+      "accept": [
+        "fix today",
+        "fix it"
+      ],
+      "textHash": "e790dbbaf14dc174"
+    },
+    {
+      "id": "b1-44-reklamacja.p06",
+      "en": "I would like a different room.",
+      "pl": "Chciałbym inny pokój.",
+      "phon": "aj łud lajk e dy-fe-rent rum",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "different",
+        "room"
+      ],
+      "accept": [
+        "another room",
+        "different room please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, we have another room.",
+          "pl": "Tak, mamy inny pokój."
+        },
+        {
+          "en": "I am sorry, the hotel is full.",
+          "pl": "Przykro mi, hotel jest pełny."
+        }
+      ],
+      "textHash": "9d8bd804fcd5e157"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-44-reklamacja.g01",
+      "en": "I have asked twice.",
+      "pl": "Prosiłem dwa razy.",
+      "phon": "aj hew askt tłajs",
+      "textHash": "4b0b685cc01f0959"
+    },
+    {
+      "id": "b1-44-reklamacja.g02",
+      "en": "He has called the manager.",
+      "pl": "On zadzwonił do kierownika.",
+      "phon": "hi hez kold de me-ny-dże",
+      "textHash": "14a32da6d9d897f4"
+    },
+    {
+      "id": "b1-44-reklamacja.g03",
+      "en": "We have waited for an hour.",
+      "pl": "Czekamy już godzinę.",
+      "phon": "łi hew łej-tyd fo en ał-e",
+      "textHash": "3e4dfbff47b8bb7f"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-44-reklamacja.p02",
+      "hint": "The shower has ..."
+    },
+    {
+      "item": "b1-44-reklamacja.p04",
+      "hint": "Could I speak ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-44-reklamacja.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good evening. How can I help you?",
+      "pl": "Dobry wieczór. W czym mogę pomóc?",
+      "textHash": "b27d00ddef5264f7"
+    },
+    {
+      "id": "b1-44-reklamacja.d02",
+      "who": "learner",
+      "expect": [
+        "b1-44-reklamacja.p01"
+      ],
+      "hint_pl": "Powiedz, że klimatyzacja nie działa od wczoraj.",
+      "options": [
+        {
+          "item": "b1-44-reklamacja.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-44-reklamacja.p04",
+          "ok": false,
+          "feedback_pl": "Kierownik jest dobrym pomysłem, ale najpierw opisz problem."
+        },
+        {
+          "item": "b1-44-reklamacja.p06",
+          "ok": false,
+          "feedback_pl": "Prośba o inny pokój pasuje później. Najpierw powiedz, co nie działa."
+        }
+      ]
+    },
+    {
+      "id": "b1-44-reklamacja.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am sorry. Have you told us before?",
+      "pl": "Przykro mi. Czy zgłaszał to Pan/Pani już wcześniej?",
+      "textHash": "5f0582d2c91cc53f"
+    },
+    {
+      "id": "b1-44-reklamacja.d04",
+      "who": "learner",
+      "expect": [
+        "b1-44-reklamacja.p03"
+      ],
+      "hint_pl": "Powiedz, że już dwa razy mówiłeś.",
+      "options": [
+        {
+          "item": "b1-44-reklamacja.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie jest dobre, ale tu pytają, czy zgłaszałeś już problem."
+        },
+        {
+          "item": "b1-44-reklamacja.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-44-reklamacja.p02",
+          "ok": false,
+          "feedback_pl": "Prysznic to inny problem. Tu odpowiedz na pytanie o zgłoszenie."
+        }
+      ]
+    },
+    {
+      "id": "b1-44-reklamacja.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "I will send someone now. Is there anything else?",
+      "pl": "Wyślę kogoś teraz. Czy coś jeszcze?",
+      "textHash": "0ae05732e6a07d5f"
+    },
+    {
+      "id": "b1-44-reklamacja.d06",
+      "who": "learner",
+      "expect": [
+        "b1-44-reklamacja.p02"
+      ],
+      "hint_pl": "Powiedz, że prysznic jest zepsuty od dwóch dni.",
+      "options": [
+        {
+          "item": "b1-44-reklamacja.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-44-reklamacja.p01",
+          "ok": false,
+          "feedback_pl": "Klimatyzację już zgłosiłeś. Teraz dodaj drugi problem."
+        },
+        {
+          "item": "b1-44-reklamacja.p05",
+          "ok": false,
+          "feedback_pl": "Najpierw powiedz, co jeszcze jest zepsute."
+        }
+      ]
+    },
+    {
+      "id": "b1-44-reklamacja.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am very sorry. We can offer you another room.",
+      "pl": "Bardzo przepraszam. Możemy zaproponować inny pokój.",
+      "textHash": "745b48fcba5a5148"
+    },
+    {
+      "id": "b1-44-reklamacja.d08",
+      "who": "learner",
+      "expect": [
+        "b1-44-reklamacja.p06"
+      ],
+      "hint_pl": "Powiedz, że chcesz inny pokój.",
+      "options": [
+        {
+          "item": "b1-44-reklamacja.p04",
+          "ok": false,
+          "feedback_pl": "Kierownik przyda się, gdy nic nie pomaga. Tu proponują inny pokój."
+        },
+        {
+          "item": "b1-44-reklamacja.p06",
+          "ok": true
+        },
+        {
+          "item": "b1-44-reklamacja.p03",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz odpowiedz na propozycję."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-44-reklamacja.p01",
+      "b1-44-reklamacja.p02",
+      "b1-44-reklamacja.p03",
+      "b1-44-reklamacja.p05",
+      "b1-44-reklamacja.p06"
+    ],
+    "rescue": "b1-44-reklamacja.p04",
+    "tip_pl": "Mów spokojnie i konkretnie: co nie działa i od kiedy. Zrób zdjęcie usterki i zapisz imię osoby z recepcji."
+  },
+  "external": {}
+}

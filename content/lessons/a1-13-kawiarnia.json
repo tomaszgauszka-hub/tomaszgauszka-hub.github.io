@@ -1,0 +1,381 @@
+{
+  "id": "a1-13-kawiarnia",
+  "level": "A1",
+  "order": 13,
+  "free": true,
+  "title_pl": "W kawiarni",
+  "title_en": "At the café",
+  "situation": "Wchodzisz do kawiarni. Zamówisz kawę lub herbatę, coś do jedzenia i zapłacisz.",
+  "scene": "scene.street-cafe",
+  "grammar": "g-would-like",
+  "goals": [
+    "Umiem zamówić kawę lub herbatę.",
+    "Umiem powiedzieć, czy chcę mleko.",
+    "Umiem zapytać, czy jest ciasto.",
+    "Umiem poprosić o rachunek i zapytać, jak zapłacić."
+  ],
+  "vocab": [
+    {
+      "id": "a1-13-kawiarnia.w01",
+      "en": "coffee",
+      "pl": "kawa",
+      "phon": "ko-fi",
+      "sprite": "obj.coffee",
+      "category": "restauracja",
+      "textHash": "37290d74ac4d186e"
+    },
+    {
+      "id": "a1-13-kawiarnia.w02",
+      "en": "tea",
+      "pl": "herbata",
+      "phon": "ti",
+      "sprite": "obj.tea",
+      "category": "restauracja",
+      "textHash": "a9f74d1ec36ebdeb"
+    },
+    {
+      "id": "a1-13-kawiarnia.w03",
+      "en": "milk",
+      "pl": "mleko",
+      "phon": "mylk",
+      "sprite": "obj.milk",
+      "category": "restauracja",
+      "textHash": "8825e76530f87ff5"
+    },
+    {
+      "id": "a1-13-kawiarnia.w04",
+      "en": "cake",
+      "pl": "ciasto",
+      "phon": "kejk",
+      "sprite": "obj.cake",
+      "category": "restauracja",
+      "textHash": "32cdb61919620005"
+    },
+    {
+      "id": "a1-13-kawiarnia.w05",
+      "en": "water",
+      "pl": "woda",
+      "phon": "ło-te",
+      "sprite": "obj.water",
+      "category": "restauracja",
+      "textHash": "0f4168490e38b844"
+    },
+    {
+      "id": "a1-13-kawiarnia.w06",
+      "en": "bill",
+      "pl": "rachunek",
+      "phon": "byl",
+      "sprite": "obj.bill",
+      "category": "restauracja",
+      "textHash": "623210167553939c"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-13-kawiarnia.p01",
+      "en": "I would like a coffee.",
+      "pl": "Poproszę kawę.",
+      "phon": "aj łud lajk e ko-fi",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "coffee"
+      ],
+      "accept": [
+        "a coffee",
+        "I want a coffee",
+        "coffee please"
+      ],
+      "replies": [
+        {
+          "en": "Of course.",
+          "pl": "Oczywiście."
+        },
+        {
+          "en": "Small or large?",
+          "pl": "Mała czy duża?"
+        },
+        {
+          "en": "Anything to eat?",
+          "pl": "Coś do jedzenia?"
+        }
+      ],
+      "textHash": "ec0a42b540c9d2b6"
+    },
+    {
+      "id": "a1-13-kawiarnia.p02",
+      "en": "With milk, please.",
+      "pl": "Z mlekiem, proszę.",
+      "phon": "łyd mylk, pliz",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "milk"
+      ],
+      "accept": [
+        "milk please",
+        "with milk"
+      ],
+      "textHash": "ee8bd1a874b73f60"
+    },
+    {
+      "id": "a1-13-kawiarnia.p03",
+      "en": "Do you have cake?",
+      "pl": "Czy mają Państwo ciasto?",
+      "phon": "du ju hew kejk",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "cake"
+      ],
+      "accept": [
+        "you have cake",
+        "have cake"
+      ],
+      "replies": [
+        {
+          "en": "Yes, we do.",
+          "pl": "Tak, mamy."
+        },
+        {
+          "en": "Sorry, no cake today.",
+          "pl": "Przepraszam, dziś nie ma ciasta."
+        }
+      ],
+      "textHash": "aaa46eb655f5a0ea"
+    },
+    {
+      "id": "a1-13-kawiarnia.p04",
+      "en": "Just water, please.",
+      "pl": "Tylko woda, poproszę.",
+      "phon": "dżast ło-te, pliz",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "water"
+      ],
+      "accept": [
+        "water please",
+        "just water"
+      ],
+      "textHash": "28f0c318945159d2"
+    },
+    {
+      "id": "a1-13-kawiarnia.p05",
+      "en": "Can I pay here?",
+      "pl": "Czy mogę zapłacić tutaj?",
+      "phon": "ken aj pej hije",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "pay"
+      ],
+      "accept": [
+        "I pay here",
+        "pay here"
+      ],
+      "textHash": "c09f43340d90cc2e"
+    },
+    {
+      "id": "a1-13-kawiarnia.p06",
+      "en": "The bill, please.",
+      "pl": "Poproszę rachunek.",
+      "phon": "de byl, pliz",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "bill"
+      ],
+      "accept": [
+        "bill please",
+        "the bill"
+      ],
+      "replies": [
+        {
+          "en": "Yes, one moment.",
+          "pl": "Tak, chwileczkę."
+        },
+        {
+          "en": "Cash or card?",
+          "pl": "Gotówka czy karta?"
+        }
+      ],
+      "textHash": "31b7ae75f7c30a86"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-13-kawiarnia.g01",
+      "en": "I would like a coffee.",
+      "pl": "Chciałbym kawę.",
+      "phon": "aj łud lajk e ko-fi",
+      "textHash": "ec0a42b540c9d2b6"
+    },
+    {
+      "id": "a1-13-kawiarnia.g02",
+      "en": "Would you like milk?",
+      "pl": "Czy chce Pan/Pani mleko?",
+      "phon": "łud ju lajk mylk",
+      "textHash": "80dbd36cdd0e8ea8"
+    },
+    {
+      "id": "a1-13-kawiarnia.g03",
+      "en": "We would like two teas.",
+      "pl": "Chcielibyśmy dwie herbaty.",
+      "phon": "łi łud lajk tu tiz",
+      "textHash": "1c9a61f2a4ee7e47"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-13-kawiarnia.p01",
+      "hint": "I would like ..."
+    },
+    {
+      "item": "a1-13-kawiarnia.p06",
+      "hint": "The bill ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-13-kawiarnia.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. What would you like?",
+      "pl": "Dzień dobry. Co podać?",
+      "textHash": "14b1a76fcef167b1"
+    },
+    {
+      "id": "a1-13-kawiarnia.d02",
+      "who": "learner",
+      "expect": [
+        "a1-13-kawiarnia.p01"
+      ],
+      "hint_pl": "Zamów kawę.",
+      "options": [
+        {
+          "item": "a1-13-kawiarnia.p01",
+          "ok": true
+        },
+        {
+          "item": "a1-13-kawiarnia.p06",
+          "ok": false,
+          "feedback_pl": "Rachunek będzie na końcu. Teraz zamawiasz."
+        },
+        {
+          "item": "a1-13-kawiarnia.p05",
+          "ok": false,
+          "feedback_pl": "Płacenie przyjdzie później. Najpierw zamów coś do picia."
+        }
+      ]
+    },
+    {
+      "id": "a1-13-kawiarnia.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Would you like milk?",
+      "pl": "Czy chce Pan/Pani mleko?",
+      "textHash": "80dbd36cdd0e8ea8"
+    },
+    {
+      "id": "a1-13-kawiarnia.d04",
+      "who": "learner",
+      "expect": [
+        "a1-13-kawiarnia.p02"
+      ],
+      "hint_pl": "Poproś o mleko.",
+      "options": [
+        {
+          "item": "a1-13-kawiarnia.p04",
+          "ok": false,
+          "feedback_pl": "To odpowiedź w stylu „tylko woda”. Tu chcesz kawę z mlekiem."
+        },
+        {
+          "item": "a1-13-kawiarnia.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-13-kawiarnia.p03",
+          "ok": false,
+          "feedback_pl": "O ciasto zapytamy za chwilę."
+        }
+      ]
+    },
+    {
+      "id": "a1-13-kawiarnia.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Anything to eat?",
+      "pl": "Coś do jedzenia?",
+      "textHash": "1344f6a27c61e9a0"
+    },
+    {
+      "id": "a1-13-kawiarnia.d06",
+      "who": "learner",
+      "expect": [
+        "a1-13-kawiarnia.p03"
+      ],
+      "hint_pl": "Zapytaj, czy jest ciasto.",
+      "options": [
+        {
+          "item": "a1-13-kawiarnia.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-13-kawiarnia.p02",
+          "ok": false,
+          "feedback_pl": "Mleko już zamówione. Teraz zapytaj o ciasto."
+        },
+        {
+          "item": "a1-13-kawiarnia.p06",
+          "ok": false,
+          "feedback_pl": "Jeszcze nic nie zjadłeś. Rachunek na końcu."
+        }
+      ]
+    },
+    {
+      "id": "a1-13-kawiarnia.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, we do. That is six pounds.",
+      "pl": "Tak, mamy. To będzie sześć funtów.",
+      "textHash": "a0af927dd60ab739"
+    },
+    {
+      "id": "a1-13-kawiarnia.d08",
+      "who": "learner",
+      "expect": [
+        "a1-13-kawiarnia.p05"
+      ],
+      "hint_pl": "Zapytaj, czy możesz zapłacić tutaj.",
+      "options": [
+        {
+          "item": "a1-13-kawiarnia.p01",
+          "ok": false,
+          "feedback_pl": "Kawę już zamówiłeś. Teraz czas płacić."
+        },
+        {
+          "item": "a1-13-kawiarnia.p05",
+          "ok": true
+        },
+        {
+          "item": "a1-13-kawiarnia.p04",
+          "ok": false,
+          "feedback_pl": "Woda to inne zamówienie. Teraz pytasz o płatność."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-13-kawiarnia.p01",
+      "a1-13-kawiarnia.p02",
+      "a1-13-kawiarnia.p03",
+      "a1-13-kawiarnia.p05",
+      "a1-13-kawiarnia.p06"
+    ],
+    "rescue": "a1-13-kawiarnia.p04",
+    "tip_pl": "W wielu kawiarniach najpierw się płaci przy ladzie. Jeśli nie wiesz, zapytaj: „Can I pay here?”."
+  },
+  "external": {}
+}

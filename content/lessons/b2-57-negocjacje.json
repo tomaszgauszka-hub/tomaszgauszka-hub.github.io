@@ -1,0 +1,398 @@
+{
+  "id": "b2-57-negocjacje",
+  "level": "B2",
+  "order": 57,
+  "free": false,
+  "title_pl": "Negocjowanie ceny",
+  "title_en": "Negotiating a price",
+  "situation": "Jesteś na targu i chcesz kupić torbę. Targujesz się grzecznie i używasz zwrotów z „if” i „would”.",
+  "scene": "scene.market",
+  "grammar": "g-second-conditional",
+  "goals": [
+    "Umiem powiedzieć, że cena jest za wysoka.",
+    "Umiem zaproponować własną cenę.",
+    "Umiem poprosić o rabat przy zakupie dwóch rzeczy.",
+    "Umiem powiedzieć, że zapłacę gotówką."
+  ],
+  "vocab": [
+    {
+      "id": "b2-57-negocjacje.w01",
+      "en": "price",
+      "pl": "cena",
+      "phon": "prajs",
+      "sprite": "obj.price-tag",
+      "category": "sklep",
+      "textHash": "683b531f41ec88a2"
+    },
+    {
+      "id": "b2-57-negocjacje.w02",
+      "en": "discount",
+      "pl": "zniżka, rabat",
+      "phon": "dys-kałnt",
+      "sprite": "obj.discount-tag",
+      "category": "sklep",
+      "textHash": "221617318bcf5128"
+    },
+    {
+      "id": "b2-57-negocjacje.w03",
+      "en": "cheaper",
+      "pl": "tańszy",
+      "phon": "czi-pe",
+      "sprite": "obj.arrow-down",
+      "category": "sklep",
+      "textHash": "b0fa1bce872f36c9"
+    },
+    {
+      "id": "b2-57-negocjacje.w04",
+      "en": "deal",
+      "pl": "umowa, dobry interes",
+      "phon": "dil",
+      "sprite": "obj.handshake",
+      "category": "sklep",
+      "textHash": "f96c94f287038f69"
+    },
+    {
+      "id": "b2-57-negocjacje.w05",
+      "en": "cash",
+      "pl": "gotówka",
+      "phon": "kesz",
+      "sprite": "obj.cash",
+      "category": "sklep",
+      "textHash": "ab0fcec08e18a7bc"
+    },
+    {
+      "id": "b2-57-negocjacje.w06",
+      "en": "offer",
+      "pl": "oferta, propozycja",
+      "phon": "o-fe",
+      "sprite": "obj.hand-coins",
+      "category": "sklep",
+      "textHash": "988180bf0c9328c9"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-57-negocjacje.p01",
+      "en": "If I buy two, would you give me a discount?",
+      "pl": "Jeśli kupię dwa, czy da mi Pan/Pani rabat?",
+      "phon": "yf aj baj tu, łud ju gyw mi e dys-kałnt",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "two",
+        "discount"
+      ],
+      "accept": [
+        "buy two discount",
+        "would you give me a discount"
+      ],
+      "replies": [
+        {
+          "en": "Yes, ten percent.",
+          "pl": "Tak, dziesięć procent."
+        },
+        {
+          "en": "Sorry, this is the fixed price.",
+          "pl": "Przepraszam, to cena stała."
+        },
+        {
+          "en": "How many do you want?",
+          "pl": "Ile Pan/Pani chce?"
+        }
+      ],
+      "textHash": "585bd006ff054fe5"
+    },
+    {
+      "id": "b2-57-negocjacje.p02",
+      "en": "If it were cheaper, I would buy it.",
+      "pl": "Gdyby było tańsze, kupiłbym to.",
+      "phon": "yf yt łe czi-pe, aj łud baj yt",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "cheaper",
+        "buy"
+      ],
+      "accept": [
+        "if cheaper I buy it",
+        "if it was cheaper I would buy it"
+      ],
+      "textHash": "6ee145ca7b2ccbfd"
+    },
+    {
+      "id": "b2-57-negocjacje.p03",
+      "en": "Would you take thirty pounds for it?",
+      "pl": "Czy weźmie Pan/Pani trzydzieści funtów za to?",
+      "phon": "łud ju tejk se-ti pałndz for yt",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "thirty",
+        "pounds"
+      ],
+      "accept": [
+        "take thirty pounds",
+        "would you take thirty"
+      ],
+      "replies": [
+        {
+          "en": "No, forty is the lowest.",
+          "pl": "Nie, czterdzieści to najniższa cena."
+        },
+        {
+          "en": "Thirty-five and it is yours.",
+          "pl": "Trzydzieści pięć i jest Pana/Pani."
+        },
+        {
+          "en": "OK, thirty.",
+          "pl": "Dobrze, trzydzieści."
+        }
+      ],
+      "textHash": "c4bb1e0292c0fa66"
+    },
+    {
+      "id": "b2-57-negocjacje.p04",
+      "en": "I can pay in cash, if that helps.",
+      "pl": "Mogę zapłacić gotówką, jeśli to pomoże.",
+      "phon": "aj ken pej yn kesz, yf det helps",
+      "category": "sklep",
+      "show_phone": false,
+      "keywords": [
+        "cash",
+        "pay"
+      ],
+      "accept": [
+        "pay in cash",
+        "I pay cash"
+      ],
+      "textHash": "50e67e23bb242cae"
+    },
+    {
+      "id": "b2-57-negocjacje.p05",
+      "en": "That is more than I wanted to pay.",
+      "pl": "To więcej, niż chciałem zapłacić.",
+      "phon": "det yz mo den aj łon-tyd tu pej",
+      "category": "sklep",
+      "show_phone": true,
+      "keywords": [
+        "more",
+        "pay"
+      ],
+      "accept": [
+        "more than I wanted",
+        "more than I want to pay"
+      ],
+      "replies": [
+        {
+          "en": "How much would you pay?",
+          "pl": "Ile by Pan/Pani zapłacił/a?"
+        },
+        {
+          "en": "This is good quality.",
+          "pl": "To dobra jakość."
+        }
+      ],
+      "textHash": "2c387df5960db08e"
+    },
+    {
+      "id": "b2-57-negocjacje.p06",
+      "en": "Sorry, could you write the price down?",
+      "pl": "Przepraszam, czy może Pan/Pani zapisać cenę?",
+      "phon": "so-ri, kud ju rajt de prajs dałn",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "write",
+        "price"
+      ],
+      "accept": [
+        "write the price",
+        "write price down"
+      ],
+      "textHash": "56fb2bdd04c3999a"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-57-negocjacje.g01",
+      "en": "If I had more money, I would buy it.",
+      "pl": "Gdybym miał więcej pieniędzy, kupiłbym to.",
+      "phon": "yf aj hed mo ma-ni, aj łud baj yt",
+      "textHash": "4a83094785202444"
+    },
+    {
+      "id": "b2-57-negocjacje.g02",
+      "en": "If it were cheaper, I would take two.",
+      "pl": "Gdyby było tańsze, wziąłbym dwa.",
+      "phon": "yf yt łe czi-pe, aj łud tejk tu",
+      "textHash": "12f52f670079fef3"
+    },
+    {
+      "id": "b2-57-negocjacje.g03",
+      "en": "If you gave me a discount, I would buy three.",
+      "pl": "Gdyby dał mi Pan/Pani rabat, kupiłbym trzy.",
+      "phon": "yf ju gejw mi e dys-kałnt, aj łud baj sri",
+      "textHash": "4dd9931afdcdc190"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-57-negocjacje.p01",
+      "hint": "If I buy two, would you ..."
+    },
+    {
+      "item": "b2-57-negocjacje.p03",
+      "hint": "Would you take thirty ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-57-negocjacje.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. These bags are fifty pounds each.",
+      "pl": "Dzień dobry. Te torby kosztują pięćdziesiąt funtów sztuka.",
+      "textHash": "9ef44388e5431923"
+    },
+    {
+      "id": "b2-57-negocjacje.d02",
+      "who": "learner",
+      "expect": [
+        "b2-57-negocjacje.p05"
+      ],
+      "hint_pl": "Powiedz, że to więcej, niż chciałeś zapłacić.",
+      "options": [
+        {
+          "item": "b2-57-negocjacje.p04",
+          "ok": false,
+          "feedback_pl": "Gotówką zapłacisz później. Najpierw powiedz, że cena jest za wysoka."
+        },
+        {
+          "item": "b2-57-negocjacje.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-11-pamiatki.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie jest ze sklepu z pamiątkami."
+        }
+      ]
+    },
+    {
+      "id": "b2-57-negocjacje.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "How much would you like to pay?",
+      "pl": "Ile chciałby Pan/Pani zapłacić?",
+      "textHash": "52a48cf40690f9e5"
+    },
+    {
+      "id": "b2-57-negocjacje.d04",
+      "who": "learner",
+      "expect": [
+        "b2-57-negocjacje.p03"
+      ],
+      "hint_pl": "Zaproponuj trzydzieści funtów.",
+      "options": [
+        {
+          "item": "b2-57-negocjacje.p03",
+          "ok": true
+        },
+        {
+          "item": "b2-57-negocjacje.p01",
+          "ok": false,
+          "feedback_pl": "Rabat przy dwóch torbach zaproponujesz za chwilę."
+        },
+        {
+          "item": "b2-57-negocjacje.p02",
+          "ok": false,
+          "feedback_pl": "To zdanie nie podaje żadnej ceny, a pytają ile."
+        }
+      ]
+    },
+    {
+      "id": "b2-57-negocjacje.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Thirty is too low. Forty, and I will add a small gift.",
+      "pl": "Trzydzieści to za mało. Czterdzieści, a dorzucę mały prezent.",
+      "textHash": "98b95d4c020e309b"
+    },
+    {
+      "id": "b2-57-negocjacje.d06",
+      "who": "learner",
+      "expect": [
+        "b2-57-negocjacje.p01"
+      ],
+      "hint_pl": "Poproś o rabat, jeśli kupisz dwie torby.",
+      "options": [
+        {
+          "item": "b2-57-negocjacje.p02",
+          "ok": false,
+          "feedback_pl": "To dobre zdanie, ale tu chcesz konkretnie zapytać o rabat przy dwóch."
+        },
+        {
+          "item": "b2-57-negocjacje.p01",
+          "ok": true
+        },
+        {
+          "item": "b2-57-negocjacje.p06",
+          "ok": false,
+          "feedback_pl": "Nie ma potrzeby zapisywać ceny. Teraz targujesz się o rabat."
+        }
+      ]
+    },
+    {
+      "id": "b2-57-negocjacje.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "If you buy two, I can do seventy. Cash or card?",
+      "pl": "Jeśli kupi Pan/Pani dwie, zrobię siedemdziesiąt. Gotówka czy karta?",
+      "textHash": "46bed8fcd2806c06"
+    },
+    {
+      "id": "b2-57-negocjacje.d08",
+      "who": "learner",
+      "expect": [
+        "b2-57-negocjacje.p04"
+      ],
+      "hint_pl": "Powiedz, że możesz zapłacić gotówką.",
+      "options": [
+        {
+          "item": "b2-57-negocjacje.p05",
+          "ok": false,
+          "feedback_pl": "Cenę już omówiliście. Teraz pada pytanie o formę płatności."
+        },
+        {
+          "item": "b2-57-negocjacje.p04",
+          "ok": true
+        },
+        {
+          "item": "b2-57-negocjacje.p03",
+          "ok": false,
+          "feedback_pl": "Trzydzieści już proponowałeś. Teraz wybierasz sposób płatności."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-57-negocjacje.p01",
+      "b2-57-negocjacje.p02",
+      "b2-57-negocjacje.p03",
+      "b2-57-negocjacje.p04",
+      "b2-57-negocjacje.p05"
+    ],
+    "rescue": "b2-57-negocjacje.p06",
+    "tip_pl": "Targuj się spokojnie i z uśmiechem. Zacznij od połowy ceny, a gotówka często daje najlepszy rabat."
+  },
+  "external": {
+    "a2-11-pamiatki.p01": {
+      "id": "a2-11-pamiatki.p01",
+      "en": "How much is this?",
+      "pl": "Ile to kosztuje?",
+      "phon": "hał macz yz dys",
+      "textHash": "c71b1e6dc0159c83"
+    }
+  }
+}

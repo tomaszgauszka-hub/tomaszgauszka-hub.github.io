@@ -1,0 +1,407 @@
+{
+  "id": "a2-27-autobus",
+  "level": "A2",
+  "order": 27,
+  "free": false,
+  "title_pl": "Autobus i bilet",
+  "title_en": "The bus and a ticket",
+  "situation": "Czekasz na przystanku i wsiadasz do autobusu. Kupujesz bilet u kierowcy.",
+  "scene": "scene.bus-stop",
+  "grammar": "g-present-simple",
+  "goals": [
+    "Umiem zapytać, czy autobus jedzie do centrum.",
+    "Umiem zapytać o godzinę odjazdu.",
+    "Umiem kupić bilet i zapytać o cenę.",
+    "Umiem poprosić, żeby ktoś powiedział, gdzie wysiąść."
+  ],
+  "vocab": [
+    {
+      "id": "a2-27-autobus.w01",
+      "en": "bus",
+      "pl": "autobus",
+      "phon": "bas",
+      "sprite": "obj.bus",
+      "category": "transport",
+      "textHash": "04e027e4990a203f"
+    },
+    {
+      "id": "a2-27-autobus.w02",
+      "en": "bus stop",
+      "pl": "przystanek",
+      "phon": "bas stop",
+      "sprite": "place.bus-stop",
+      "category": "transport",
+      "textHash": "6168d576bc095d58"
+    },
+    {
+      "id": "a2-27-autobus.w03",
+      "en": "ticket",
+      "pl": "bilet",
+      "phon": "ty-kit",
+      "sprite": "obj.ticket",
+      "category": "transport",
+      "textHash": "14069429150abcbf"
+    },
+    {
+      "id": "a2-27-autobus.w04",
+      "en": "driver",
+      "pl": "kierowca",
+      "phon": "draj-we",
+      "sprite": "obj.driver",
+      "category": "transport",
+      "textHash": "b4def8217cadae26"
+    },
+    {
+      "id": "a2-27-autobus.w05",
+      "en": "coin",
+      "pl": "moneta",
+      "phon": "kojn",
+      "sprite": "obj.coin",
+      "category": "transport",
+      "textHash": "b3a1984ba0b1d8ad"
+    },
+    {
+      "id": "a2-27-autobus.w06",
+      "en": "timetable",
+      "pl": "rozkład jazdy",
+      "phon": "tajm-tej-bl",
+      "sprite": "obj.timetable",
+      "category": "transport",
+      "us_en": "schedule",
+      "textHash": "f09390ae1c6aed06"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-27-autobus.p01",
+      "en": "Does this bus go to the centre?",
+      "pl": "Czy ten autobus jedzie do centrum?",
+      "phon": "daz dys bas goł tu de sen-te",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "bus",
+        "centre"
+      ],
+      "accept": [
+        "bus centre",
+        "this bus centre",
+        "go to centre"
+      ],
+      "replies": [
+        {
+          "en": "Yes, it does.",
+          "pl": "Tak, jedzie."
+        },
+        {
+          "en": "No, take bus ten.",
+          "pl": "Nie, proszę wziąć dziesiątkę."
+        },
+        {
+          "en": "No, this bus goes to the airport.",
+          "pl": "Nie, ten autobus jedzie na lotnisko."
+        }
+      ],
+      "textHash": "9bbb5f0a489df964"
+    },
+    {
+      "id": "a2-27-autobus.p02",
+      "en": "What time does the bus leave?",
+      "pl": "O której odjeżdża autobus?",
+      "phon": "łot tajm daz de bas liw",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "time",
+        "bus",
+        "leave"
+      ],
+      "accept": [
+        "what time bus",
+        "bus leave"
+      ],
+      "replies": [
+        {
+          "en": "In five minutes.",
+          "pl": "Za pięć minut."
+        },
+        {
+          "en": "At ten past nine.",
+          "pl": "Dziesięć po dziewiątej."
+        }
+      ],
+      "textHash": "0a56767e1f58aa11"
+    },
+    {
+      "id": "a2-27-autobus.p03",
+      "en": "One ticket, please.",
+      "pl": "Poproszę jeden bilet.",
+      "phon": "łan ty-kit, pliz",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "one",
+        "ticket"
+      ],
+      "accept": [
+        "one ticket",
+        "ticket please"
+      ],
+      "textHash": "5ddd9f1d56aa7fe1"
+    },
+    {
+      "id": "a2-27-autobus.p04",
+      "en": "How much is the ticket?",
+      "pl": "Ile kosztuje bilet?",
+      "phon": "hał macz yz de ty-kit",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "how",
+        "much",
+        "ticket"
+      ],
+      "accept": [
+        "how much ticket",
+        "how much"
+      ],
+      "textHash": "820d9b05b53bc1b0"
+    },
+    {
+      "id": "a2-27-autobus.p05",
+      "en": "Does this bus stop at the station?",
+      "pl": "Czy ten autobus staje przy dworcu?",
+      "phon": "daz dys bas stop et de stej-szn",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "bus",
+        "stop",
+        "station"
+      ],
+      "accept": [
+        "bus stop station",
+        "stop at station"
+      ],
+      "textHash": "91039aa54160bc48"
+    },
+    {
+      "id": "a2-27-autobus.p06",
+      "en": "Please tell me where to get off.",
+      "pl": "Proszę powiedzieć mi, gdzie wysiąść.",
+      "phon": "pliz tel mi łer tu get of",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "tell",
+        "get",
+        "off"
+      ],
+      "accept": [
+        "tell me get off",
+        "where get off"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "OK. I will tell you.",
+          "pl": "Dobrze. Powiem."
+        }
+      ],
+      "textHash": "1577824a1bda93e5"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-27-autobus.g01",
+      "en": "The bus goes to the centre.",
+      "pl": "Autobus jedzie do centrum.",
+      "phon": "de bas gołz tu de sen-te",
+      "textHash": "e6c705b1fb3419b8"
+    },
+    {
+      "id": "a2-27-autobus.g02",
+      "en": "It leaves at nine.",
+      "pl": "Odjeżdża o dziewiątej.",
+      "phon": "yt liwz et najn",
+      "textHash": "acf4da2a3079e02b"
+    },
+    {
+      "id": "a2-27-autobus.g03",
+      "en": "Does it stop here?",
+      "pl": "Czy tu staje?",
+      "phon": "daz yt stop hijer",
+      "textHash": "c4d7f10551f37953"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-27-autobus.p03",
+      "hint": "One ticket, ..."
+    },
+    {
+      "item": "a2-27-autobus.p01",
+      "hint": "Does this bus go ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-27-autobus.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Where to?",
+      "pl": "Dzień dobry. Dokąd?",
+      "textHash": "65a26a71a59a7ae0"
+    },
+    {
+      "id": "a2-27-autobus.d02",
+      "who": "learner",
+      "expect": [
+        "a2-27-autobus.p01"
+      ],
+      "hint_pl": "Zapytaj, czy ten autobus jedzie do centrum.",
+      "options": [
+        {
+          "item": "a2-27-autobus.p03",
+          "ok": false,
+          "feedback_pl": "Bilet kupisz za chwilę. Najpierw upewnij się, że to dobry autobus."
+        },
+        {
+          "item": "a2-27-autobus.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-27-autobus.p02",
+          "ok": false,
+          "feedback_pl": "Teraz ważniejsze jest, dokąd jedzie autobus. Odjazd Cię już nie interesuje, bo stoisz w środku."
+        }
+      ]
+    },
+    {
+      "id": "a2-27-autobus.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, it does. Get in.",
+      "pl": "Tak, jedzie. Proszę wsiadać.",
+      "textHash": "da0daff8c3a0950e"
+    },
+    {
+      "id": "a2-27-autobus.d04",
+      "who": "learner",
+      "expect": [
+        "a2-27-autobus.p04"
+      ],
+      "hint_pl": "Zapytaj, ile kosztuje bilet.",
+      "options": [
+        {
+          "item": "a2-27-autobus.p01",
+          "ok": false,
+          "feedback_pl": "Już wiesz, że autobus jedzie do centrum. Teraz zapytaj o cenę."
+        },
+        {
+          "item": "a2-11-pamiatki.p05",
+          "ok": false,
+          "feedback_pl": "Za gotówkę zapłacisz, ale najpierw zapytaj o cenę."
+        },
+        {
+          "item": "a2-27-autobus.p04",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-27-autobus.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Two pounds fifty.",
+      "pl": "Dwa funty pięćdziesiąt.",
+      "textHash": "63c597a0b3efccc4"
+    },
+    {
+      "id": "a2-27-autobus.d06",
+      "who": "learner",
+      "expect": [
+        "a2-27-autobus.p03"
+      ],
+      "hint_pl": "Poproś o jeden bilet.",
+      "options": [
+        {
+          "item": "a2-27-autobus.p05",
+          "ok": false,
+          "feedback_pl": "To pytanie o przystanek. Teraz kupujesz bilet."
+        },
+        {
+          "item": "a2-27-autobus.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-09-restauracja.p04",
+          "ok": false,
+          "feedback_pl": "To zamówienie z restauracji."
+        }
+      ]
+    },
+    {
+      "id": "a2-27-autobus.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here you are. Take a seat.",
+      "pl": "Proszę bardzo. Proszę usiąść.",
+      "textHash": "4e1be3142d699c72"
+    },
+    {
+      "id": "a2-27-autobus.d08",
+      "who": "learner",
+      "expect": [
+        "a2-27-autobus.p06"
+      ],
+      "hint_pl": "Poproś, żeby kierowca powiedział, gdzie wysiąść.",
+      "options": [
+        {
+          "item": "a2-27-autobus.p02",
+          "ok": false,
+          "feedback_pl": "Chcesz wiedzieć, gdzie wysiąść, a nie kiedy autobus odjeżdża."
+        },
+        {
+          "item": "a2-27-autobus.p03",
+          "ok": false,
+          "feedback_pl": "Bilet już masz."
+        },
+        {
+          "item": "a2-27-autobus.p06",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-27-autobus.p01",
+      "a2-27-autobus.p02",
+      "a2-27-autobus.p03",
+      "a2-27-autobus.p04",
+      "a2-27-autobus.p05"
+    ],
+    "rescue": "a2-27-autobus.p06",
+    "tip_pl": "Miej drobne na bilet, bo nie wszędzie kierowca wyda resztę. Usiądź blisko kierowcy, łatwiej go zapytać."
+  },
+  "external": {
+    "a2-11-pamiatki.p05": {
+      "id": "a2-11-pamiatki.p05",
+      "en": "Can I pay in cash?",
+      "pl": "Czy mogę zapłacić gotówką?",
+      "phon": "ken aj pej yn kesz",
+      "textHash": "6cfbe11e18ad1619"
+    },
+    "a2-09-restauracja.p04": {
+      "id": "a2-09-restauracja.p04",
+      "en": "I will have the chicken.",
+      "pl": "Wezmę kurczaka.",
+      "phon": "aj łyl hew de czy-kin",
+      "textHash": "0bb1324990533e0b"
+    }
+  }
+}

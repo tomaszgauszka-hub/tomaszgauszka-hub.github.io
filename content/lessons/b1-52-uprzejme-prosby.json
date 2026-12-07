@@ -1,0 +1,389 @@
+{
+  "id": "b1-52-uprzejme-prosby",
+  "level": "B1",
+  "order": 52,
+  "free": false,
+  "title_pl": "Uprzejme prośby: could, would",
+  "title_en": "Polite requests: could, would",
+  "situation": "Chcesz o coś poprosić grzecznie, w hotelu, w kawiarni albo na ulicy. Uczysz się zmieniać „daj mi” na „czy mógłbym”.",
+  "scene": "scene.library",
+  "grammar": "g-polite-requests",
+  "goals": [
+    "Umiem uprzejmie poprosić o rzecz, na przykład o wodę.",
+    "Umiem poprosić o drobną przysługę zwrotem „Would you mind...?”.",
+    "Umiem poprosić o pomoc i o wskazanie drogi.",
+    "Umiem poprosić, żeby ktoś powtórzył."
+  ],
+  "vocab": [
+    {
+      "id": "b1-52-uprzejme-prosby.w01",
+      "en": "could",
+      "pl": "czy mógłbym (grzecznie)",
+      "phon": "kud",
+      "sprite": "obj.question",
+      "category": "podstawy",
+      "textHash": "0e031e954a432055"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.w02",
+      "en": "would",
+      "pl": "czy zechciałby",
+      "phon": "łud",
+      "sprite": "obj.speech-bubble",
+      "category": "podstawy",
+      "textHash": "c6323a2117013ed6"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.w03",
+      "en": "mind",
+      "pl": "mieć coś przeciwko",
+      "phon": "majnd",
+      "sprite": "obj.head",
+      "category": "podstawy",
+      "textHash": "1c48f6310f1c849b"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.w04",
+      "en": "help",
+      "pl": "pomoc",
+      "phon": "help",
+      "sprite": "obj.help",
+      "category": "podstawy",
+      "textHash": "106a5842fc5fce6f"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.w05",
+      "en": "favour",
+      "pl": "przysługa",
+      "phon": "fej-we",
+      "sprite": "obj.gift",
+      "category": "podstawy",
+      "us_en": "favor",
+      "textHash": "661666ed532b8188"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.w06",
+      "en": "excuse me",
+      "pl": "przepraszam (zwracając uwagę)",
+      "phon": "yk-skjuz mi",
+      "sprite": "obj.wave",
+      "category": "podstawy",
+      "textHash": "e3b4b8e99bda3a71"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-52-uprzejme-prosby.p01",
+      "en": "Could I have some water, please?",
+      "pl": "Czy mógłbym prosić o wodę?",
+      "phon": "kud aj hew sam ło-te, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "could",
+        "water"
+      ],
+      "accept": [
+        "could I have water",
+        "water please"
+      ],
+      "textHash": "7b4ec1f7e8aaadf4"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.p02",
+      "en": "Would you mind opening the window?",
+      "pl": "Czy zechciałby Pan/Pani otworzyć okno?",
+      "phon": "łud ju majnd oł-pe-ning de łyn-doł",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "mind",
+        "window"
+      ],
+      "accept": [
+        "mind opening window",
+        "you mind open the window"
+      ],
+      "replies": [
+        {
+          "en": "No, not at all.",
+          "pl": "Nie, oczywiście (proszę bardzo)."
+        },
+        {
+          "en": "Sorry, it does not open.",
+          "pl": "Przepraszam, ono się nie otwiera."
+        }
+      ],
+      "textHash": "a6fd79eeb8bc0c1c"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.p03",
+      "en": "Could you help me, please?",
+      "pl": "Czy mógłby mi Pan/Pani pomóc?",
+      "phon": "kud ju help mi, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "help"
+      ],
+      "accept": [
+        "help me please",
+        "could you help"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course. What is the problem?",
+          "pl": "Tak, oczywiście. Jaki jest problem?"
+        },
+        {
+          "en": "One moment, please.",
+          "pl": "Chwileczkę, proszę."
+        }
+      ],
+      "textHash": "6e3a43c8ddb9fbe9"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.p04",
+      "en": "Could you take a photo of us, please?",
+      "pl": "Czy mógłby Pan/Pani zrobić nam zdjęcie?",
+      "phon": "kud ju tejk e fo-toł ow as, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "take",
+        "photo"
+      ],
+      "accept": [
+        "take a photo",
+        "take photo of us"
+      ],
+      "textHash": "59bc5e6ca3bc79c2"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.p05",
+      "en": "Could you tell me the way to the station?",
+      "pl": "Czy może mi Pan/Pani powiedzieć, jak dojść na dworzec?",
+      "phon": "kud ju tel mi de łej tu de stej-szyn",
+      "category": "miasto",
+      "show_phone": true,
+      "keywords": [
+        "way",
+        "station"
+      ],
+      "accept": [
+        "way to station",
+        "tell me the way"
+      ],
+      "replies": [
+        {
+          "en": "Turn left at the corner.",
+          "pl": "Proszę skręcić w lewo na rogu."
+        },
+        {
+          "en": "Go straight ahead.",
+          "pl": "Proszę iść prosto."
+        }
+      ],
+      "textHash": "ce4d36439b6b27f4"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.p06",
+      "en": "Excuse me, could you say that again?",
+      "pl": "Przepraszam, czy może Pan/Pani to powtórzyć?",
+      "phon": "yk-skjuz mi, kud ju sej det e-gen",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "again"
+      ],
+      "accept": [
+        "say again",
+        "excuse me again"
+      ],
+      "textHash": "2f7eba6589184ea4"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-52-uprzejme-prosby.g01",
+      "en": "Can I have the bill?",
+      "pl": "Czy mogę dostać rachunek? (zwykła prośba)",
+      "phon": "ken aj hew de byl",
+      "textHash": "b57f4fc6ff183749"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.g02",
+      "en": "Could I have the bill, please?",
+      "pl": "Czy mógłbym prosić o rachunek? (grzeczniej)",
+      "phon": "kud aj hew de byl, pliz",
+      "textHash": "df41dafb40aaf551"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.g03",
+      "en": "Would you mind waiting a moment?",
+      "pl": "Czy zechciałby Pan/Pani chwilę poczekać?",
+      "phon": "łud ju majnd łej-ting e moł-ment",
+      "textHash": "825909411cae3f5a"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-52-uprzejme-prosby.p01",
+      "hint": "Could I have some ..."
+    },
+    {
+      "item": "b1-52-uprzejme-prosby.p03",
+      "hint": "Could you help ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-52-uprzejme-prosby.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. What can I do for you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "64b7f7dcb46eaafb"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.d02",
+      "who": "learner",
+      "expect": [
+        "b1-52-uprzejme-prosby.p03"
+      ],
+      "hint_pl": "Poproś grzecznie o pomoc.",
+      "options": [
+        {
+          "item": "b1-52-uprzejme-prosby.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-52-uprzejme-prosby.p04",
+          "ok": false,
+          "feedback_pl": "Zdjęcie to inna prośba. Tu zaczynasz od pomocy."
+        },
+        {
+          "item": "a2-05-lotnisko.p01",
+          "ok": false,
+          "feedback_pl": "To zdanie jest z lotniska, przy podawaniu paszportu."
+        }
+      ]
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. What is the problem?",
+      "pl": "Oczywiście. Jaki jest problem?",
+      "textHash": "26a7d0e59eb33fac"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.d04",
+      "who": "learner",
+      "expect": [
+        "b1-52-uprzejme-prosby.p02"
+      ],
+      "hint_pl": "Poproś o otwarcie okna, bo jest gorąco.",
+      "options": [
+        {
+          "item": "b1-52-uprzejme-prosby.p01",
+          "ok": false,
+          "feedback_pl": "To prośba o wodę. Tu jest za gorąco i chodzi o okno."
+        },
+        {
+          "item": "b1-52-uprzejme-prosby.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-52-uprzejme-prosby.p05",
+          "ok": false,
+          "feedback_pl": "Pytanie o drogę przyda się na ulicy, nie w pokoju."
+        }
+      ]
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Certainly. Anything else?",
+      "pl": "Oczywiście. Coś jeszcze?",
+      "textHash": "106eb35ca81a96c3"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.d06",
+      "who": "learner",
+      "expect": [
+        "b1-52-uprzejme-prosby.p05"
+      ],
+      "hint_pl": "Zapytaj, jak dojść na dworzec.",
+      "options": [
+        {
+          "item": "b1-52-uprzejme-prosby.p05",
+          "ok": true
+        },
+        {
+          "item": "b1-52-uprzejme-prosby.p02",
+          "ok": false,
+          "feedback_pl": "Okno już jest otwarte. Teraz pytamy o drogę."
+        },
+        {
+          "item": "b1-52-uprzejme-prosby.p04",
+          "ok": false,
+          "feedback_pl": "Zdjęcie zrobisz później. Teraz potrzebujesz drogi."
+        }
+      ]
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Turn left at the corner. It is five minutes on foot.",
+      "pl": "Proszę skręcić w lewo na rogu. To pięć minut pieszo.",
+      "textHash": "4f31c5336fc51e3d"
+    },
+    {
+      "id": "b1-52-uprzejme-prosby.d08",
+      "who": "learner",
+      "expect": [
+        "b1-52-uprzejme-prosby.p06"
+      ],
+      "hint_pl": "Poproś grzecznie, żeby powtórzył.",
+      "options": [
+        {
+          "item": "b1-52-uprzejme-prosby.p01",
+          "ok": false,
+          "feedback_pl": "Woda jest dobra, ale tu trzeba poprosić o powtórzenie."
+        },
+        {
+          "item": "b1-52-uprzejme-prosby.p06",
+          "ok": true
+        },
+        {
+          "item": "b1-52-uprzejme-prosby.p03",
+          "ok": false,
+          "feedback_pl": "O pomoc już prosiłeś. Teraz chodzi o powtórzenie."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-52-uprzejme-prosby.p01",
+      "b1-52-uprzejme-prosby.p02",
+      "b1-52-uprzejme-prosby.p03",
+      "b1-52-uprzejme-prosby.p04",
+      "b1-52-uprzejme-prosby.p05"
+    ],
+    "rescue": "b1-52-uprzejme-prosby.p06",
+    "tip_pl": "Zacznij od „Could you...?” albo „Could I...?” i dodaj „please”. Brzmi grzecznie i działa wszędzie."
+  },
+  "external": {
+    "a2-05-lotnisko.p01": {
+      "id": "a2-05-lotnisko.p01",
+      "en": "Here is my passport.",
+      "pl": "Oto mój paszport.",
+      "phon": "hijer yz maj pas-pot",
+      "textHash": "f1eb28a1f8a8851f"
+    }
+  }
+}

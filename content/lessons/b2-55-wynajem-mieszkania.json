@@ -1,0 +1,387 @@
+{
+  "id": "b2-55-wynajem-mieszkania",
+  "level": "B2",
+  "order": 55,
+  "free": false,
+  "title_pl": "Wynajem mieszkania na wakacje",
+  "title_en": "Renting a holiday flat",
+  "situation": "Odbierasz klucze do wynajętego mieszkania od właściciela. Pytasz o umowę, opłaty, windę i zasady.",
+  "scene": "scene.apartment",
+  "grammar": "g-must-have-to",
+  "goals": [
+    "Umiem zapytać, czy muszę wpłacić kaucję i podpisać umowę.",
+    "Umiem zapytać, czy rachunki są w cenie czynszu.",
+    "Umiem zapytać o windę i o klucze przy wyjeździe.",
+    "Umiem zrozumieć „must” i „don't have to”."
+  ],
+  "vocab": [
+    {
+      "id": "b2-55-wynajem-mieszkania.w01",
+      "en": "key",
+      "pl": "klucz",
+      "phon": "ki",
+      "sprite": "obj.key",
+      "category": "hotel",
+      "textHash": "2c70e12b7a0646f9"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.w02",
+      "en": "deposit",
+      "pl": "kaucja",
+      "phon": "dy-po-zyt",
+      "sprite": "obj.coin",
+      "category": "hotel",
+      "textHash": "c3b9fb78a452ce2f"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.w03",
+      "en": "rent",
+      "pl": "czynsz",
+      "phon": "rent",
+      "sprite": "obj.price-tag",
+      "category": "hotel",
+      "textHash": "0e9fd1596c4b1dfc"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.w04",
+      "en": "landlord",
+      "pl": "właściciel mieszkania",
+      "phon": "lend-lod",
+      "sprite": "obj.house",
+      "category": "hotel",
+      "textHash": "c4a11b3a02a7908b"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.w05",
+      "en": "contract",
+      "pl": "umowa",
+      "phon": "kon-trekt",
+      "sprite": "obj.contract",
+      "category": "hotel",
+      "textHash": "cc8321d6375c494d"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.w06",
+      "en": "bills",
+      "pl": "rachunki",
+      "phon": "bylz",
+      "sprite": "obj.bill",
+      "category": "hotel",
+      "textHash": "a652518c696b409e"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b2-55-wynajem-mieszkania.p01",
+      "en": "Do I have to pay a deposit?",
+      "pl": "Czy muszę wpłacić kaucję?",
+      "phon": "du aj hew tu pej e dy-po-zyt",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "deposit"
+      ],
+      "accept": [
+        "have to pay deposit",
+        "pay a deposit"
+      ],
+      "textHash": "466cfcb9c116fe92"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.p02",
+      "en": "Are the bills included in the rent?",
+      "pl": "Czy rachunki są wliczone w czynsz?",
+      "phon": "a de bylz yn-klu-dyd yn de rent",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "bills",
+        "rent"
+      ],
+      "accept": [
+        "bills in the rent",
+        "bills included"
+      ],
+      "replies": [
+        {
+          "en": "Yes, everything is included.",
+          "pl": "Tak, wszystko jest wliczone."
+        },
+        {
+          "en": "No, you pay electricity separately.",
+          "pl": "Nie, prąd płaci się osobno."
+        }
+      ],
+      "textHash": "235e49ef015e4891"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.p03",
+      "en": "Do I have to leave the keys here?",
+      "pl": "Czy muszę zostawić klucze tutaj?",
+      "phon": "du aj hew tu liw de kiz hije",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "keys"
+      ],
+      "accept": [
+        "leave keys here",
+        "leave the keys"
+      ],
+      "replies": [
+        {
+          "en": "Yes, put them on the table.",
+          "pl": "Tak, proszę położyć je na stole."
+        },
+        {
+          "en": "No, leave them in the box.",
+          "pl": "Nie, proszę zostawić je w skrzynce."
+        }
+      ],
+      "textHash": "421e1c032bd028c3"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.p04",
+      "en": "Do I have to sign the contract today?",
+      "pl": "Czy muszę podpisać umowę dzisiaj?",
+      "phon": "du aj hew tu sajn de kon-trekt tu-dej",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "sign",
+        "contract"
+      ],
+      "accept": [
+        "sign contract today",
+        "sign the contract"
+      ],
+      "replies": [
+        {
+          "en": "No, you can sign tomorrow.",
+          "pl": "Nie, może Pan/Pani podpisać jutro."
+        },
+        {
+          "en": "Yes, please sign here.",
+          "pl": "Tak, proszę podpisać tutaj."
+        }
+      ],
+      "textHash": "52ad77aac20e75dc"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.p05",
+      "en": "Is there a lift in the building?",
+      "pl": "Czy w budynku jest winda?",
+      "phon": "yz der e lyft yn de byl-ding",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "lift"
+      ],
+      "accept": [
+        "is there lift",
+        "lift in building"
+      ],
+      "us_en": "Is there an elevator in the building?",
+      "textHash": "7d411a442786bde5"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.p06",
+      "en": "Sorry, could you write that down, please?",
+      "pl": "Przepraszam, czy może Pan/Pani to zapisać?",
+      "phon": "so-ri, kud ju rajt det dałn, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "write"
+      ],
+      "accept": [
+        "write down",
+        "write it down"
+      ],
+      "textHash": "8d92fb835d6b0be2"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b2-55-wynajem-mieszkania.g01",
+      "en": "You must leave the keys here.",
+      "pl": "Musi Pan/Pani zostawić klucze tutaj. (zasada)",
+      "phon": "ju mast liw de kiz hije",
+      "textHash": "7450e014476cc528"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.g02",
+      "en": "I have to pay the deposit today.",
+      "pl": "Muszę dziś wpłacić kaucję. (obowiązek)",
+      "phon": "aj hew tu pej de dy-po-zyt tu-dej",
+      "textHash": "3051fe7c49adc8dd"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.g03",
+      "en": "You don't have to pay in cash.",
+      "pl": "Nie musi Pan/Pani płacić gotówką. (nie ma przymusu)",
+      "phon": "ju dołnt hew tu pej yn kesz",
+      "textHash": "771906cf391c337d"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b2-55-wynajem-mieszkania.p01",
+      "hint": "Do I have to pay ..."
+    },
+    {
+      "item": "b2-55-wynajem-mieszkania.p04",
+      "hint": "Do I have to sign ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b2-55-wynajem-mieszkania.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Welcome. Here are the keys. Please sign the contract.",
+      "pl": "Witamy. Oto klucze. Proszę podpisać umowę.",
+      "textHash": "11c8b653991e3a8c"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.d02",
+      "who": "learner",
+      "expect": [
+        "b2-55-wynajem-mieszkania.p04"
+      ],
+      "hint_pl": "Zapytaj, czy musisz podpisać umowę dzisiaj.",
+      "options": [
+        {
+          "item": "b2-55-wynajem-mieszkania.p04",
+          "ok": true
+        },
+        {
+          "item": "b2-55-wynajem-mieszkania.p05",
+          "ok": false,
+          "feedback_pl": "Pytanie o windę zadasz za chwilę."
+        },
+        {
+          "item": "a2-09-restauracja.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie jest z restauracji."
+        }
+      ]
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "No, tomorrow is fine. Anything else?",
+      "pl": "Nie, jutro też może być. Coś jeszcze?",
+      "textHash": "055bfe0a8487f75f"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.d04",
+      "who": "learner",
+      "expect": [
+        "b2-55-wynajem-mieszkania.p02"
+      ],
+      "hint_pl": "Zapytaj, czy rachunki są w cenie czynszu.",
+      "options": [
+        {
+          "item": "b2-55-wynajem-mieszkania.p03",
+          "ok": false,
+          "feedback_pl": "Klucze oddasz na końcu pobytu. Teraz pytasz o rachunki."
+        },
+        {
+          "item": "b2-55-wynajem-mieszkania.p02",
+          "ok": true
+        },
+        {
+          "item": "b2-55-wynajem-mieszkania.p06",
+          "ok": false,
+          "feedback_pl": "Poprosisz o zapisanie, gdy czegoś nie zrozumiesz."
+        }
+      ]
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, water and electricity are included. The internet is extra.",
+      "pl": "Tak, woda i prąd są wliczone. Internet jest dodatkowo płatny.",
+      "textHash": "b3fd1c973826c667"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.d06",
+      "who": "learner",
+      "expect": [
+        "b2-55-wynajem-mieszkania.p05"
+      ],
+      "hint_pl": "Zapytaj, czy w budynku jest winda.",
+      "options": [
+        {
+          "item": "b2-55-wynajem-mieszkania.p05",
+          "ok": true
+        },
+        {
+          "item": "b2-55-wynajem-mieszkania.p01",
+          "ok": false,
+          "feedback_pl": "O kaucji nikt nie wspomniał. Teraz chodzi o windę."
+        },
+        {
+          "item": "b2-55-wynajem-mieszkania.p04",
+          "ok": false,
+          "feedback_pl": "O umowie już rozmawialiście."
+        }
+      ]
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, it is on the left. And no noise after ten, please.",
+      "pl": "Tak, jest po lewej. I proszę o ciszę po dziesiątej.",
+      "textHash": "c87acb42f42c8a32"
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania.d08",
+      "who": "learner",
+      "expect": [
+        "b2-55-wynajem-mieszkania.p03"
+      ],
+      "hint_pl": "Zapytaj, czy przy wyjeździe masz zostawić klucze tutaj.",
+      "options": [
+        {
+          "item": "b2-55-wynajem-mieszkania.p03",
+          "ok": true
+        },
+        {
+          "item": "b2-55-wynajem-mieszkania.p02",
+          "ok": false,
+          "feedback_pl": "O rachunkach już rozmawialiście."
+        },
+        {
+          "item": "b2-55-wynajem-mieszkania.p05",
+          "ok": false,
+          "feedback_pl": "Winda jest po lewej, o to już zapytałeś."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b2-55-wynajem-mieszkania.p01",
+      "b2-55-wynajem-mieszkania.p02",
+      "b2-55-wynajem-mieszkania.p03",
+      "b2-55-wynajem-mieszkania.p04",
+      "b2-55-wynajem-mieszkania.p05"
+    ],
+    "rescue": "b2-55-wynajem-mieszkania.p06",
+    "tip_pl": "Przed wpłatą kaucji poproś o pokwitowanie i zrób zdjęcie stanu mieszkania. Zapisz, co jest wliczone w czynsz."
+  },
+  "external": {
+    "a2-09-restauracja.p04": {
+      "id": "a2-09-restauracja.p04",
+      "en": "I will have the chicken.",
+      "pl": "Wezmę kurczaka.",
+      "phon": "aj łyl hew de czy-kin",
+      "textHash": "0bb1324990533e0b"
+    }
+  }
+}

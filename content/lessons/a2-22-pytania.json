@@ -1,0 +1,405 @@
+{
+  "id": "a2-22-pytania",
+  "level": "A2",
+  "order": 22,
+  "free": false,
+  "title_pl": "Pytania i szyk zdania",
+  "title_en": "Questions and word order",
+  "situation": "Po angielsku pytanie robisz prostym trikiem. Zmieniasz kolejność słów albo dodajesz „do”.",
+  "scene": "scene.study-desk",
+  "grammar": "g-word-order",
+  "goals": [
+    "Umiem zamienić zdanie na pytanie, np. „It is open” na „Is it open?”.",
+    "Umiem zapytać, czy ktoś mówi po angielsku.",
+    "Umiem zapytać, gdzie jest toaleta.",
+    "Umiem poprosić o powtórzenie."
+  ],
+  "vocab": [
+    {
+      "id": "a2-22-pytania.w01",
+      "en": "question",
+      "pl": "pytanie",
+      "phon": "kłes-czen",
+      "sprite": "obj.question",
+      "category": "podstawy",
+      "textHash": "1f5087db919ced5c"
+    },
+    {
+      "id": "a2-22-pytania.w02",
+      "en": "answer",
+      "pl": "odpowiedź",
+      "phon": "an-se",
+      "sprite": "obj.answer",
+      "category": "podstawy",
+      "textHash": "0db52f4076c08251"
+    },
+    {
+      "id": "a2-22-pytania.w03",
+      "en": "open",
+      "pl": "otwarte",
+      "phon": "oł-pen",
+      "sprite": "obj.sign-open",
+      "category": "podstawy",
+      "textHash": "2348f99874421257"
+    },
+    {
+      "id": "a2-22-pytania.w04",
+      "en": "closed",
+      "pl": "zamknięte",
+      "phon": "kłołzd",
+      "sprite": "obj.sign-closed",
+      "category": "podstawy",
+      "textHash": "c3eefb58d7c42440"
+    },
+    {
+      "id": "a2-22-pytania.w05",
+      "en": "toilet",
+      "pl": "toaleta",
+      "phon": "toj-let",
+      "sprite": "place.toilet",
+      "category": "podstawy",
+      "us_en": "restroom",
+      "textHash": "74f7fd1cf08b145c"
+    },
+    {
+      "id": "a2-22-pytania.w06",
+      "en": "help",
+      "pl": "pomoc",
+      "phon": "help",
+      "sprite": "obj.help",
+      "category": "podstawy",
+      "textHash": "106a5842fc5fce6f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-22-pytania.p01",
+      "en": "Do you speak English?",
+      "pl": "Czy Pan/Pani mówi po angielsku?",
+      "phon": "du ju spik yng-lysz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "speak",
+        "English"
+      ],
+      "accept": [
+        "you speak English",
+        "speak English"
+      ],
+      "replies": [
+        {
+          "en": "Yes, a little.",
+          "pl": "Tak, trochę."
+        },
+        {
+          "en": "Yes. How can I help?",
+          "pl": "Tak. Jak mogę pomóc?"
+        },
+        {
+          "en": "Sorry, no.",
+          "pl": "Niestety nie."
+        }
+      ],
+      "textHash": "1ff92a15a7d374ec"
+    },
+    {
+      "id": "a2-22-pytania.p02",
+      "en": "Is it open now?",
+      "pl": "Czy to jest teraz otwarte?",
+      "phon": "yz yt oł-pen nał",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "open"
+      ],
+      "accept": [
+        "it open",
+        "open now"
+      ],
+      "textHash": "6848572866cfb4bd"
+    },
+    {
+      "id": "a2-22-pytania.p03",
+      "en": "Can I sit here?",
+      "pl": "Czy mogę tu usiąść?",
+      "phon": "ken aj syt hijer",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "sit",
+        "here"
+      ],
+      "accept": [
+        "I sit here",
+        "sit here"
+      ],
+      "textHash": "137179c54cb0ed55"
+    },
+    {
+      "id": "a2-22-pytania.p04",
+      "en": "Where is the toilet?",
+      "pl": "Gdzie jest toaleta?",
+      "phon": "łer yz de toj-let",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "where",
+        "toilet"
+      ],
+      "accept": [
+        "where toilet",
+        "toilet please"
+      ],
+      "replies": [
+        {
+          "en": "Down the stairs, on the left.",
+          "pl": "Na dół schodami, po lewej."
+        },
+        {
+          "en": "It is over there.",
+          "pl": "Jest tam."
+        },
+        {
+          "en": "Go straight ahead.",
+          "pl": "Proszę iść prosto."
+        }
+      ],
+      "textHash": "10c0accd59fdc72c"
+    },
+    {
+      "id": "a2-22-pytania.p05",
+      "en": "Do you have water?",
+      "pl": "Czy macie wodę?",
+      "phon": "du ju hew ło-te",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "have",
+        "water"
+      ],
+      "accept": [
+        "you have water",
+        "have water"
+      ],
+      "textHash": "71847afdc8306880"
+    },
+    {
+      "id": "a2-22-pytania.p06",
+      "en": "Could you say that again?",
+      "pl": "Czy może Pan/Pani powtórzyć?",
+      "phon": "kud ju sej det e-gen",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "say",
+        "again"
+      ],
+      "accept": [
+        "say again",
+        "again please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Sorry. I will say it slowly.",
+          "pl": "Przepraszam. Powiem wolniej."
+        }
+      ],
+      "textHash": "90c9dba0ca3348ba"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-22-pytania.g01",
+      "en": "It is open.",
+      "pl": "To jest otwarte.",
+      "phon": "yt yz oł-pen",
+      "textHash": "da7973d455ab42b3"
+    },
+    {
+      "id": "a2-22-pytania.g02",
+      "en": "Is it open?",
+      "pl": "Czy to jest otwarte?",
+      "phon": "yz yt oł-pen",
+      "textHash": "06930d5f84fbbcf3"
+    },
+    {
+      "id": "a2-22-pytania.g03",
+      "en": "Do you have a map?",
+      "pl": "Czy ma Pan/Pani mapę?",
+      "phon": "du ju hew e mep",
+      "textHash": "d09ba1d7da914e39"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-22-pytania.p01",
+      "hint": "Do you speak ..."
+    },
+    {
+      "item": "a2-22-pytania.p04",
+      "hint": "Where is the ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-22-pytania.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "cbaf61961567443e"
+    },
+    {
+      "id": "a2-22-pytania.d02",
+      "who": "learner",
+      "expect": [
+        "a2-22-pytania.p01"
+      ],
+      "hint_pl": "Zapytaj, czy ta osoba mówi po angielsku.",
+      "options": [
+        {
+          "item": "a2-22-pytania.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-22-pytania.p02",
+          "ok": false,
+          "feedback_pl": "To pytanie o godziny otwarcia. Teraz sprawdzasz, czy się dogadacie."
+        },
+        {
+          "item": "a2-22-pytania.p05",
+          "ok": false,
+          "feedback_pl": "Woda przyda się później. Najpierw sprawdź język."
+        }
+      ]
+    },
+    {
+      "id": "a2-22-pytania.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, a little. What do you need?",
+      "pl": "Tak, trochę. Czego Pan/Pani potrzebuje?",
+      "textHash": "7763a09fab77e664"
+    },
+    {
+      "id": "a2-22-pytania.d04",
+      "who": "learner",
+      "expect": [
+        "a2-22-pytania.p04"
+      ],
+      "hint_pl": "Zapytaj, gdzie jest toaleta.",
+      "options": [
+        {
+          "item": "a2-22-pytania.p03",
+          "ok": false,
+          "feedback_pl": "Tak pytasz o miejsce siedzące. Tu szukasz toalety."
+        },
+        {
+          "item": "a2-22-pytania.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "Rachunek jest w restauracji."
+        }
+      ]
+    },
+    {
+      "id": "a2-22-pytania.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "It is down the stairs, on the left.",
+      "pl": "Jest na dole, po lewej stronie.",
+      "textHash": "f3cff29f25de5057"
+    },
+    {
+      "id": "a2-22-pytania.d06",
+      "who": "learner",
+      "expect": [
+        "a2-22-pytania.p06"
+      ],
+      "hint_pl": "Nie zrozumiałeś. Poproś o powtórzenie.",
+      "options": [
+        {
+          "item": "a2-22-pytania.p06",
+          "ok": true
+        },
+        {
+          "item": "a2-22-pytania.p04",
+          "ok": false,
+          "feedback_pl": "O toaletę już zapytałeś. Teraz poproś, żeby ktoś powtórzył."
+        },
+        {
+          "item": "a2-05-lotnisko.p01",
+          "ok": false,
+          "feedback_pl": "Paszport nie jest tu potrzebny."
+        }
+      ]
+    },
+    {
+      "id": "a2-22-pytania.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Down the stairs. Then left.",
+      "pl": "Na dół schodami. Potem w lewo.",
+      "textHash": "5d183619a15e9f95"
+    },
+    {
+      "id": "a2-22-pytania.d08",
+      "who": "learner",
+      "expect": [
+        "a2-22-pytania.p02"
+      ],
+      "hint_pl": "Zapytaj, czy jest teraz otwarte.",
+      "options": [
+        {
+          "item": "a2-22-pytania.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-22-pytania.p03",
+          "ok": false,
+          "feedback_pl": "Chcesz sprawdzić, czy jest otwarte, a nie usiąść."
+        },
+        {
+          "item": "a2-22-pytania.p05",
+          "ok": false,
+          "feedback_pl": "Tu pytasz o to, czy toaleta jest czynna."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-22-pytania.p01",
+      "a2-22-pytania.p02",
+      "a2-22-pytania.p03",
+      "a2-22-pytania.p04",
+      "a2-22-pytania.p05"
+    ],
+    "rescue": "a2-22-pytania.p06",
+    "tip_pl": "Pytanie zaczynaj od „Do”, „Is” albo „Can”. Nawet samo „Toilet?” z uśmiechem zostanie zrozumiane."
+  },
+  "external": {
+    "a2-09-restauracja.p05": {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "textHash": "31b7ae75f7c30a86"
+    },
+    "a2-05-lotnisko.p01": {
+      "id": "a2-05-lotnisko.p01",
+      "en": "Here is my passport.",
+      "pl": "Oto mój paszport.",
+      "phon": "hijer yz maj pas-pot",
+      "textHash": "f1eb28a1f8a8851f"
+    }
+  }
+}

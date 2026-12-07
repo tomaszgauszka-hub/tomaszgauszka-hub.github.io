@@ -1,0 +1,358 @@
+{
+  "id": "a2-30-przedrostki",
+  "level": "A2",
+  "order": 30,
+  "free": false,
+  "title_pl": "Przedrostki: un-, dis-, im-, re-",
+  "title_en": "Prefixes: un-, dis-, im-, re-",
+  "situation": "Mała końcówka na początku słowa zmienia znaczenie. Z „happy” robi się „unhappy”, z „possible” robi się „impossible”.",
+  "scene": "scene.study-desk",
+  "grammar": "g-prefixes",
+  "goals": [
+    "Umiem zrobić przeciwieństwo słowa dzięki un-, dis-, im-.",
+    "Umiem zrozumieć re- jako „jeszcze raz”.",
+    "Umiem poprosić o powtórzenie i zapytać, czy coś jest możliwe.",
+    "Umiem powiedzieć, że się zgadzam albo nie zgadzam."
+  ],
+  "vocab": [
+    {
+      "id": "a2-30-przedrostki.w01",
+      "en": "pack",
+      "pl": "pakować",
+      "phon": "pek",
+      "sprite": "obj.suitcase",
+      "category": "podstawy",
+      "textHash": "4862f447f2c7f272"
+    },
+    {
+      "id": "a2-30-przedrostki.w02",
+      "en": "unpack",
+      "pl": "rozpakować",
+      "phon": "an-pek",
+      "sprite": "obj.suitcase-open",
+      "category": "podstawy",
+      "textHash": "79a4359f45d3ce97"
+    },
+    {
+      "id": "a2-30-przedrostki.w03",
+      "en": "happy",
+      "pl": "zadowolony",
+      "phon": "hep-i",
+      "sprite": "obj.face-happy",
+      "category": "podstawy",
+      "textHash": "489f719cadf91909"
+    },
+    {
+      "id": "a2-30-przedrostki.w04",
+      "en": "unhappy",
+      "pl": "niezadowolony",
+      "phon": "an-hep-i",
+      "sprite": "obj.face-sad",
+      "category": "podstawy",
+      "textHash": "2e95d0e38d8deda7"
+    },
+    {
+      "id": "a2-30-przedrostki.w05",
+      "en": "agree",
+      "pl": "zgadzać się",
+      "phon": "e-gri",
+      "sprite": "obj.thumbs-up",
+      "category": "podstawy",
+      "textHash": "94d5c9d960257160"
+    },
+    {
+      "id": "a2-30-przedrostki.w06",
+      "en": "disagree",
+      "pl": "nie zgadzać się",
+      "phon": "dys-e-gri",
+      "sprite": "obj.thumbs-down",
+      "category": "podstawy",
+      "textHash": "67656def000fb9af"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-30-przedrostki.p01",
+      "en": "Can you repeat that, please?",
+      "pl": "Czy może Pan/Pani to powtórzyć?",
+      "phon": "ken ju ri-pit det, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "repeat"
+      ],
+      "accept": [
+        "repeat that",
+        "repeat please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Sorry. I will say it slowly.",
+          "pl": "Przepraszam. Powiem wolniej."
+        }
+      ],
+      "textHash": "7835ad7216271043"
+    },
+    {
+      "id": "a2-30-przedrostki.p02",
+      "en": "Is it possible to change rooms?",
+      "pl": "Czy można zmienić pokój?",
+      "phon": "yz yt pos-ybl tu czejndż rumz",
+      "category": "hotel",
+      "show_phone": true,
+      "keywords": [
+        "possible",
+        "change"
+      ],
+      "accept": [
+        "is possible",
+        "possible change room"
+      ],
+      "replies": [
+        {
+          "en": "Yes, it is possible.",
+          "pl": "Tak, to możliwe."
+        },
+        {
+          "en": "Sorry, it is impossible today.",
+          "pl": "Przepraszam, dziś to niemożliwe."
+        },
+        {
+          "en": "Let me check.",
+          "pl": "Sprawdzę."
+        }
+      ],
+      "textHash": "532ecb2c0e250053"
+    },
+    {
+      "id": "a2-30-przedrostki.p03",
+      "en": "I am unhappy with this room.",
+      "pl": "Jestem niezadowolony z tego pokoju.",
+      "phon": "aj em an-hep-i łyd dys rum",
+      "category": "hotel",
+      "show_phone": false,
+      "keywords": [
+        "unhappy",
+        "room"
+      ],
+      "accept": [
+        "unhappy room",
+        "unhappy with room"
+      ],
+      "textHash": "c494ed7997c3fd3a"
+    },
+    {
+      "id": "a2-30-przedrostki.p04",
+      "en": "Yes, I agree. Thank you.",
+      "pl": "Tak, zgadzam się. Dziękuję.",
+      "phon": "jes, aj e-gri. senk ju",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "agree"
+      ],
+      "accept": [
+        "I agree",
+        "agree thank you"
+      ],
+      "textHash": "782df55e879c5939"
+    },
+    {
+      "id": "a2-30-przedrostki.p05",
+      "en": "Can I have a refill, please?",
+      "pl": "Czy mogę prosić o dolewkę?",
+      "phon": "ken aj hew e ri-fyl, pliz",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "refill"
+      ],
+      "accept": [
+        "a refill",
+        "refill please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        }
+      ],
+      "textHash": "2e270d37672e8884"
+    },
+    {
+      "id": "a2-30-przedrostki.p06",
+      "en": "That is impossible, sorry.",
+      "pl": "To niemożliwe, przepraszam.",
+      "phon": "det yz ym-pos-ybl, so-ri",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "impossible"
+      ],
+      "accept": [
+        "impossible sorry",
+        "is impossible"
+      ],
+      "textHash": "c2312b1a03f871aa"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-30-przedrostki.g01",
+      "en": "I am happy.",
+      "pl": "Jestem zadowolony.",
+      "phon": "aj em hep-i",
+      "textHash": "e4383618e44faf25"
+    },
+    {
+      "id": "a2-30-przedrostki.g02",
+      "en": "I am unhappy.",
+      "pl": "Jestem niezadowolony.",
+      "phon": "aj em an-hep-i",
+      "textHash": "8f390c685887a540"
+    },
+    {
+      "id": "a2-30-przedrostki.g03",
+      "en": "Please repeat that.",
+      "pl": "Proszę to powtórzyć.",
+      "phon": "pliz ri-pit det",
+      "textHash": "eb1ef80187db5482"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-30-przedrostki.p01",
+      "hint": "Can you repeat ..."
+    },
+    {
+      "item": "a2-30-przedrostki.p03",
+      "hint": "I am unhappy ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-30-przedrostki.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Your room is on the third floor. The lift is broken.",
+      "pl": "Pana/Pani pokój jest na trzecim piętrze. Winda jest zepsuta.",
+      "textHash": "d24850e1392541ce"
+    },
+    {
+      "id": "a2-30-przedrostki.d02",
+      "who": "learner",
+      "expect": [
+        "a2-30-przedrostki.p01"
+      ],
+      "hint_pl": "Nie zrozumiałeś. Poproś o powtórzenie.",
+      "options": [
+        {
+          "item": "a2-30-przedrostki.p03",
+          "ok": false,
+          "feedback_pl": "Na skargę za wcześnie. Najpierw upewnij się, że rozumiesz."
+        },
+        {
+          "item": "a2-30-przedrostki.p05",
+          "ok": false,
+          "feedback_pl": "Dolewka przyda się w restauracji, nie w hotelu."
+        },
+        {
+          "item": "a2-30-przedrostki.p01",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-30-przedrostki.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "The lift is broken. Please take the stairs.",
+      "pl": "Winda jest zepsuta. Proszę iść schodami.",
+      "textHash": "112bc0f5ac153e85"
+    },
+    {
+      "id": "a2-30-przedrostki.d04",
+      "who": "learner",
+      "expect": [
+        "a2-30-przedrostki.p06"
+      ],
+      "hint_pl": "Masz ciężką walizkę. Powiedz, że to niemożliwe.",
+      "options": [
+        {
+          "item": "a2-30-przedrostki.p04",
+          "ok": false,
+          "feedback_pl": "Tu nie chcesz się zgadzać. Walizka jest za ciężka na schody."
+        },
+        {
+          "item": "a2-30-przedrostki.p06",
+          "ok": true
+        },
+        {
+          "item": "a2-30-przedrostki.p02",
+          "ok": false,
+          "feedback_pl": "To dobre pytanie, ale na później. Najpierw powiedz, że schody to problem."
+        }
+      ]
+    },
+    {
+      "id": "a2-30-przedrostki.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "I am sorry. Would you like a room on the ground floor?",
+      "pl": "Przepraszam. Czy chce Pan/Pani pokój na parterze?",
+      "textHash": "247549820b195dbc"
+    },
+    {
+      "id": "a2-30-przedrostki.d06",
+      "who": "learner",
+      "expect": [
+        "a2-30-przedrostki.p04"
+      ],
+      "hint_pl": "Zgódź się i podziękuj.",
+      "options": [
+        {
+          "item": "a2-30-przedrostki.p06",
+          "ok": false,
+          "feedback_pl": "To była dobra oferta, więc nie mów „niemożliwe”."
+        },
+        {
+          "item": "a2-30-przedrostki.p05",
+          "ok": false,
+          "feedback_pl": "Dolewka jest w restauracji. Tu przyjmujesz propozycję pokoju."
+        },
+        {
+          "item": "a2-30-przedrostki.p04",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-30-przedrostki.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good. Here is your new key.",
+      "pl": "Dobrze. Oto Pana/Pani nowy klucz.",
+      "textHash": "939003f47f65ac84"
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-30-przedrostki.p02",
+      "a2-30-przedrostki.p03",
+      "a2-30-przedrostki.p04",
+      "a2-30-przedrostki.p05",
+      "a2-30-przedrostki.p06"
+    ],
+    "rescue": "a2-30-przedrostki.p01",
+    "tip_pl": "Przedrostek un-, dis-, im- zwykle zmienia słowo na przeciwne, a re- znaczy „jeszcze raz”. Gdy nie znasz słowa, spróbuj dodać „un-”."
+  },
+  "external": {}
+}

@@ -1,0 +1,338 @@
+{
+  "id": "a1-10-tu-teraz",
+  "level": "A1",
+  "order": 10,
+  "free": false,
+  "title_pl": "Tu, tam, teraz, później",
+  "title_en": "Here, there, now, later",
+  "situation": "Jesteś na ulicy i potrzebujesz pomocy. Powiedz, gdzie jest hotel i kiedy chcesz iść.",
+  "scene": "scene.street",
+  "grammar": "g-adverbs-time-place",
+  "goals": [
+    "Umiem powiedzieć „tu” i „tam”.",
+    "Umiem powiedzieć „teraz” i „później”.",
+    "Umiem powiedzieć, że potrzebuję pomocy teraz.",
+    "Umiem pożegnać się słowami „see you later”."
+  ],
+  "vocab": [
+    {
+      "id": "a1-10-tu-teraz.w01",
+      "en": "here",
+      "pl": "tu",
+      "phon": "hije",
+      "sprite": "obj.pin-here",
+      "category": "podstawy",
+      "textHash": "fcec91509759ad99"
+    },
+    {
+      "id": "a1-10-tu-teraz.w02",
+      "en": "there",
+      "pl": "tam",
+      "phon": "de",
+      "sprite": "obj.pin-there",
+      "category": "podstawy",
+      "textHash": "e244f187f696561d"
+    },
+    {
+      "id": "a1-10-tu-teraz.w03",
+      "en": "now",
+      "pl": "teraz",
+      "phon": "nał",
+      "sprite": "obj.clock",
+      "category": "podstawy",
+      "textHash": "ed5eb9a37e2d8231"
+    },
+    {
+      "id": "a1-10-tu-teraz.w04",
+      "en": "later",
+      "pl": "później",
+      "phon": "lej-te",
+      "sprite": "obj.hourglass",
+      "category": "podstawy",
+      "textHash": "1d9283d848ea941a"
+    },
+    {
+      "id": "a1-10-tu-teraz.w05",
+      "en": "today",
+      "pl": "dzisiaj",
+      "phon": "tu-dej",
+      "sprite": "obj.calendar",
+      "category": "podstawy",
+      "textHash": "e0f4f767ac88a930"
+    },
+    {
+      "id": "a1-10-tu-teraz.w06",
+      "en": "tomorrow",
+      "pl": "jutro",
+      "phon": "tu-mo-roł",
+      "sprite": "obj.sunrise",
+      "category": "podstawy",
+      "textHash": "bafd151a86f9a573"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-10-tu-teraz.p01",
+      "en": "Wait here, please.",
+      "pl": "Proszę tu zaczekać.",
+      "phon": "łejt hije, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "wait",
+        "here"
+      ],
+      "accept": [
+        "wait here",
+        "please wait here"
+      ],
+      "textHash": "a8c00397abc5ffbf"
+    },
+    {
+      "id": "a1-10-tu-teraz.p02",
+      "en": "It is over there.",
+      "pl": "To jest tam.",
+      "phon": "yt yz oł-we de",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "over",
+        "there"
+      ],
+      "accept": [
+        "over there",
+        "it over there"
+      ],
+      "textHash": "44dce19e2fdd87d6"
+    },
+    {
+      "id": "a1-10-tu-teraz.p03",
+      "en": "I need help now.",
+      "pl": "Potrzebuję pomocy teraz.",
+      "phon": "aj nid help nał",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "help",
+        "now"
+      ],
+      "accept": [
+        "help now",
+        "need help now"
+      ],
+      "replies": [
+        {
+          "en": "What is the problem?",
+          "pl": "Co się stało?"
+        },
+        {
+          "en": "I will call someone.",
+          "pl": "Zawołam kogoś."
+        }
+      ],
+      "textHash": "6802ebaadd3f9f25"
+    },
+    {
+      "id": "a1-10-tu-teraz.p04",
+      "en": "See you later.",
+      "pl": "Do zobaczenia później.",
+      "phon": "si ju lej-te",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "later"
+      ],
+      "accept": [
+        "see you",
+        "see you later"
+      ],
+      "textHash": "e241648df8201db4"
+    },
+    {
+      "id": "a1-10-tu-teraz.p05",
+      "en": "Now, please.",
+      "pl": "Teraz, proszę.",
+      "phon": "nał, pliz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "now"
+      ],
+      "accept": [
+        "now please",
+        "now"
+      ],
+      "textHash": "cb0715b778515ed9"
+    },
+    {
+      "id": "a1-10-tu-teraz.p06",
+      "en": "Is it here or there?",
+      "pl": "Czy to jest tu, czy tam?",
+      "phon": "yz yt hije o de",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "here",
+        "there"
+      ],
+      "accept": [
+        "here or there",
+        "is it here"
+      ],
+      "replies": [
+        {
+          "en": "It is here.",
+          "pl": "To jest tu."
+        },
+        {
+          "en": "It is over there.",
+          "pl": "To jest tam."
+        }
+      ],
+      "textHash": "cd366cb1aa420bba"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-10-tu-teraz.g01",
+      "en": "I am here now.",
+      "pl": "Jestem tu teraz.",
+      "phon": "aj em hije nał",
+      "textHash": "6d4d6b3392d48204"
+    },
+    {
+      "id": "a1-10-tu-teraz.g02",
+      "en": "The bus is there.",
+      "pl": "Autobus jest tam.",
+      "phon": "de bas yz de",
+      "textHash": "159b211f6bd9a60e"
+    },
+    {
+      "id": "a1-10-tu-teraz.g03",
+      "en": "We go later.",
+      "pl": "Idziemy później.",
+      "phon": "łi goł lej-te",
+      "textHash": "a726040a9200c252"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-10-tu-teraz.p01",
+      "hint": "Wait ..."
+    },
+    {
+      "item": "a1-10-tu-teraz.p04",
+      "hint": "See you ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-10-tu-teraz.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Can I help you?",
+      "pl": "Dzień dobry. Czy mogę pomóc?",
+      "textHash": "cbaf61961567443e"
+    },
+    {
+      "id": "a1-10-tu-teraz.d02",
+      "who": "learner",
+      "expect": [
+        "a1-10-tu-teraz.p03"
+      ],
+      "hint_pl": "Powiedz, że potrzebujesz pomocy teraz.",
+      "options": [
+        {
+          "item": "a1-10-tu-teraz.p03",
+          "ok": true
+        },
+        {
+          "item": "a1-10-tu-teraz.p04",
+          "ok": false,
+          "feedback_pl": "To pożegnanie. Dopiero zaczynacie rozmowę."
+        },
+        {
+          "item": "a1-10-tu-teraz.p01",
+          "ok": false,
+          "feedback_pl": "To prośba, żeby ktoś zaczekał. Ty potrzebujesz pomocy."
+        }
+      ]
+    },
+    {
+      "id": "a1-10-tu-teraz.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Sure. Where is your hotel?",
+      "pl": "Jasne. Gdzie jest Pana/Pani hotel?",
+      "textHash": "788317f74bfdb253"
+    },
+    {
+      "id": "a1-10-tu-teraz.d04",
+      "who": "learner",
+      "expect": [
+        "a1-10-tu-teraz.p02"
+      ],
+      "hint_pl": "Pokaż palcem i powiedz, że jest tam.",
+      "options": [
+        {
+          "item": "a1-10-tu-teraz.p05",
+          "ok": false,
+          "feedback_pl": "„Now” to czas, a pytają o miejsce."
+        },
+        {
+          "item": "a1-10-tu-teraz.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-10-tu-teraz.p04",
+          "ok": false,
+          "feedback_pl": "To pożegnanie. Pytają o hotel."
+        }
+      ]
+    },
+    {
+      "id": "a1-10-tu-teraz.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "OK. Do you want to go now or later?",
+      "pl": "Dobrze. Chce Pan/Pani iść teraz czy później?",
+      "textHash": "d73b46075141f753"
+    },
+    {
+      "id": "a1-10-tu-teraz.d06",
+      "who": "learner",
+      "expect": [
+        "a1-10-tu-teraz.p05"
+      ],
+      "hint_pl": "Powiedz, że chcesz teraz.",
+      "options": [
+        {
+          "item": "a1-10-tu-teraz.p04",
+          "ok": false,
+          "feedback_pl": "„Later” znaczy później. Ty chcesz iść teraz."
+        },
+        {
+          "item": "a1-10-tu-teraz.p06",
+          "ok": false,
+          "feedback_pl": "To pytanie o miejsce. Tu wybierasz czas."
+        },
+        {
+          "item": "a1-10-tu-teraz.p05",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-10-tu-teraz.p01",
+      "a1-10-tu-teraz.p02",
+      "a1-10-tu-teraz.p03",
+      "a1-10-tu-teraz.p04",
+      "a1-10-tu-teraz.p06"
+    ],
+    "rescue": "a1-10-tu-teraz.p03",
+    "tip_pl": "Pokaż ręką kierunek i powiedz „there”. Gest plus jedno słowo to już rozmowa."
+  },
+  "external": {}
+}

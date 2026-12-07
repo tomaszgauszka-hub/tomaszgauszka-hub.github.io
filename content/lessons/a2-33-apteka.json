@@ -1,0 +1,394 @@
+{
+  "id": "a2-33-apteka",
+  "level": "A2",
+  "order": 33,
+  "free": false,
+  "title_pl": "Apteka",
+  "title_en": "At the pharmacy",
+  "situation": "Boli Cię głowa albo masz inną dolegliwość. W aptece opisujesz, co się stało i pytasz, jak brać lekarstwo.",
+  "scene": "scene.pharmacy",
+  "grammar": "g-past-simple",
+  "goals": [
+    "Umiem powiedzieć, czego potrzebuję na ból głowy.",
+    "Umiem powiedzieć, kiedy ból się zaczął.",
+    "Umiem uprzedzić o uczuleniu.",
+    "Umiem zapytać, ile tabletek brać dziennie."
+  ],
+  "vocab": [
+    {
+      "id": "a2-33-apteka.w01",
+      "en": "medicine",
+      "pl": "lekarstwo",
+      "phon": "med-syn",
+      "sprite": "obj.medicine",
+      "category": "apteka",
+      "textHash": "a82ce870f999b01b"
+    },
+    {
+      "id": "a2-33-apteka.w02",
+      "en": "tablet",
+      "pl": "tabletka",
+      "phon": "tab-lyt",
+      "sprite": "obj.tablet",
+      "category": "apteka",
+      "textHash": "5bed85bd69a5502a"
+    },
+    {
+      "id": "a2-33-apteka.w03",
+      "en": "cream",
+      "pl": "krem, maść",
+      "phon": "krim",
+      "sprite": "obj.cream",
+      "category": "apteka",
+      "textHash": "f3a22c1ce8e0a5a9"
+    },
+    {
+      "id": "a2-33-apteka.w04",
+      "en": "plaster",
+      "pl": "plaster",
+      "phon": "plas-te",
+      "sprite": "obj.plaster",
+      "category": "apteka",
+      "us_en": "band-aid",
+      "textHash": "5cf4e1f8113db1bb"
+    },
+    {
+      "id": "a2-33-apteka.w05",
+      "en": "prescription",
+      "pl": "recepta",
+      "phon": "pry-skryp-szyn",
+      "sprite": "obj.prescription",
+      "category": "apteka",
+      "textHash": "758768c3ca261d85"
+    },
+    {
+      "id": "a2-33-apteka.w06",
+      "en": "headache",
+      "pl": "ból głowy",
+      "phon": "hed-ejk",
+      "sprite": "obj.pain",
+      "category": "apteka",
+      "textHash": "cfa9ac1e084975b5"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-33-apteka.p01",
+      "en": "I need something for a headache.",
+      "pl": "Potrzebuję czegoś na ból głowy.",
+      "phon": "aj nid sam-syng fo e hed-ejk",
+      "category": "apteka",
+      "show_phone": true,
+      "keywords": [
+        "headache"
+      ],
+      "accept": [
+        "something for headache",
+        "medicine for headache",
+        "I need medicine for a headache"
+      ],
+      "replies": [
+        {
+          "en": "Take one tablet twice a day.",
+          "pl": "Proszę brać jedną tabletkę dwa razy dziennie."
+        },
+        {
+          "en": "Do you have any allergies?",
+          "pl": "Czy ma Pan/Pani jakieś uczulenia?"
+        }
+      ],
+      "textHash": "f0429e0c4e9aa75b"
+    },
+    {
+      "id": "a2-33-apteka.p02",
+      "en": "My headache started yesterday.",
+      "pl": "Głowa zaczęła mnie boleć wczoraj.",
+      "phon": "maj hed-ejk sta-tyd jes-te-dej",
+      "category": "apteka",
+      "show_phone": false,
+      "keywords": [
+        "headache",
+        "yesterday"
+      ],
+      "accept": [
+        "headache yesterday",
+        "started yesterday"
+      ],
+      "textHash": "a7766b1de15c79e1"
+    },
+    {
+      "id": "a2-33-apteka.p03",
+      "en": "I coughed all night.",
+      "pl": "Kaszlałem całą noc.",
+      "phon": "aj koft ol najt",
+      "category": "apteka",
+      "show_phone": false,
+      "keywords": [
+        "coughed",
+        "night"
+      ],
+      "accept": [
+        "cough all night",
+        "I cough all night"
+      ],
+      "textHash": "56260b838afa6628"
+    },
+    {
+      "id": "a2-33-apteka.p04",
+      "en": "Do I need a prescription?",
+      "pl": "Czy potrzebuję recepty?",
+      "phon": "du aj nid e pry-skryp-szyn",
+      "category": "apteka",
+      "show_phone": true,
+      "keywords": [
+        "prescription"
+      ],
+      "accept": [
+        "need prescription",
+        "prescription please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, you do.",
+          "pl": "Tak, potrzebuje Pan/Pani."
+        },
+        {
+          "en": "No, you do not.",
+          "pl": "Nie, nie potrzebuje Pan/Pani."
+        },
+        {
+          "en": "Yes, from a doctor.",
+          "pl": "Tak, od lekarza."
+        }
+      ],
+      "textHash": "642f98b75d090f4e"
+    },
+    {
+      "id": "a2-33-apteka.p05",
+      "en": "How many tablets a day?",
+      "pl": "Ile tabletek dziennie?",
+      "phon": "hał me-ni tab-lyts e dej",
+      "category": "apteka",
+      "show_phone": false,
+      "keywords": [
+        "tablets",
+        "day"
+      ],
+      "accept": [
+        "how many tablets",
+        "tablets a day"
+      ],
+      "textHash": "24e747f81b7a8c0d"
+    },
+    {
+      "id": "a2-33-apteka.p06",
+      "en": "I am allergic to penicillin.",
+      "pl": "Jestem uczulony/uczulona na penicylinę.",
+      "phon": "aj em e-le-dżyk tu pe-ny-sy-lin",
+      "category": "apteka",
+      "show_phone": true,
+      "keywords": [
+        "allergic",
+        "penicillin"
+      ],
+      "accept": [
+        "allergic penicillin",
+        "I allergic to penicillin"
+      ],
+      "replies": [
+        {
+          "en": "Thank you for telling me.",
+          "pl": "Dziękuję, że Pan/Pani mi powiedział(a)."
+        },
+        {
+          "en": "Okay. I will give you something else.",
+          "pl": "Dobrze. Dam coś innego."
+        }
+      ],
+      "textHash": "c83627c4f3225995"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-33-apteka.g01",
+      "en": "I walked to the pharmacy.",
+      "pl": "Poszedłem do apteki.",
+      "phon": "aj łokt tu de fa-me-si",
+      "textHash": "457dc2e10a33ee2f"
+    },
+    {
+      "id": "a2-33-apteka.g02",
+      "en": "She waited ten minutes.",
+      "pl": "Ona czekała dziesięć minut.",
+      "phon": "szi łej-tyd ten my-nyts",
+      "textHash": "a3e2e9d21285cf4e"
+    },
+    {
+      "id": "a2-33-apteka.g03",
+      "en": "He asked the pharmacist.",
+      "pl": "On zapytał farmaceutę.",
+      "phon": "hi askt de fa-me-syst",
+      "textHash": "58b96e8a2b28f436"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-33-apteka.p01",
+      "hint": "I need something for ..."
+    },
+    {
+      "item": "a2-33-apteka.p05",
+      "hint": "How many tablets ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-33-apteka.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. How can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "021de5c1f16f59f0"
+    },
+    {
+      "id": "a2-33-apteka.d02",
+      "who": "learner",
+      "expect": [
+        "a2-33-apteka.p01"
+      ],
+      "hint_pl": "Powiedz, że potrzebujesz czegoś na ból głowy.",
+      "options": [
+        {
+          "item": "a2-33-apteka.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-33-apteka.p05",
+          "ok": false,
+          "feedback_pl": "Najpierw powiedz, co Ci dolega. O dawkę zapytasz później."
+        },
+        {
+          "item": "a2-33-apteka.p04",
+          "ok": false,
+          "feedback_pl": "O receptę zapytasz za chwilę. Teraz powiedz, co Ci dolega."
+        }
+      ]
+    },
+    {
+      "id": "a2-33-apteka.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "When did it start?",
+      "pl": "Kiedy się zaczął?",
+      "textHash": "fa5c931819fdbfc9"
+    },
+    {
+      "id": "a2-33-apteka.d04",
+      "who": "learner",
+      "expect": [
+        "a2-33-apteka.p02"
+      ],
+      "hint_pl": "Powiedz, że ból głowy zaczął się wczoraj.",
+      "options": [
+        {
+          "item": "a2-33-apteka.p03",
+          "ok": false,
+          "feedback_pl": "Kaszel to inna dolegliwość. Pytają o ból głowy."
+        },
+        {
+          "item": "a2-33-apteka.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-33-apteka.p06",
+          "ok": false,
+          "feedback_pl": "Uczulenie jest ważne, ale teraz pytają, kiedy zaczął się ból."
+        }
+      ]
+    },
+    {
+      "id": "a2-33-apteka.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "These tablets are good. Do you have any allergies?",
+      "pl": "Te tabletki są dobre. Czy ma Pan/Pani jakieś uczulenia?",
+      "textHash": "96b0cb00aebfa492"
+    },
+    {
+      "id": "a2-33-apteka.d06",
+      "who": "learner",
+      "expect": [
+        "a2-33-apteka.p06"
+      ],
+      "hint_pl": "Powiedz, że jesteś uczulony na penicylinę.",
+      "options": [
+        {
+          "item": "a2-33-apteka.p06",
+          "ok": true
+        },
+        {
+          "item": "a2-33-apteka.p02",
+          "ok": false,
+          "feedback_pl": "O bólu głowy już mówiłeś. Teraz pytają o uczulenia."
+        },
+        {
+          "item": "a2-33-apteka.p04",
+          "ok": false,
+          "feedback_pl": "Pytanie o receptę jest dobre, ale tu pytają o uczulenia."
+        }
+      ]
+    },
+    {
+      "id": "a2-33-apteka.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "No problem. Take these tablets after meals.",
+      "pl": "Nie ma problemu. Proszę brać te tabletki po jedzeniu.",
+      "textHash": "99fd24adf044c960"
+    },
+    {
+      "id": "a2-33-apteka.d08",
+      "who": "learner",
+      "expect": [
+        "a2-33-apteka.p05"
+      ],
+      "hint_pl": "Zapytaj, ile tabletek dziennie.",
+      "options": [
+        {
+          "item": "a2-33-apteka.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-33-apteka.p01",
+          "ok": false,
+          "feedback_pl": "Powiedziałeś już, czego potrzebujesz. Teraz pytasz o dawkę."
+        },
+        {
+          "item": "a2-33-apteka.p03",
+          "ok": false,
+          "feedback_pl": "Kaszel nie pasuje do tej rozmowy. Zapytaj o tabletki."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-33-apteka.p01",
+      "a2-33-apteka.p02",
+      "a2-33-apteka.p04",
+      "a2-33-apteka.p05",
+      "a2-33-apteka.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "Zapisz na telefonie nazwę swojego leku i uczulenia po angielsku. Pokaż je farmaceucie."
+  },
+  "external": {
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

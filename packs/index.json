@@ -1,0 +1,5188 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "pokaz-telefon",
+      "pinned": true,
+      "files": []
+    },
+    {
+      "id": "a1-01-tak-nie",
+      "lessonId": "a1-01-tak-nie",
+      "files": [
+        {
+          "path": "sprites/light/obj.coffee.png",
+          "bytes": 273,
+          "sha256": "29d3cea5f2a9ab74fb86b71a5f6cb04ce628c4f04825721490f6a09fa41f1d80"
+        },
+        {
+          "path": "sprites/dark/obj.coffee.png",
+          "bytes": 278,
+          "sha256": "8840039f5250ed5c0ecbe43e31b45f8e7af30b160274ddd3f4a58b5e49148ebc"
+        },
+        {
+          "path": "sprites/light/obj.no.png",
+          "bytes": 277,
+          "sha256": "05866771aea48f89283dcc1fc16dd958a56eee11d39216137fcdbb8591292aeb"
+        },
+        {
+          "path": "sprites/dark/obj.no.png",
+          "bytes": 280,
+          "sha256": "9e9f263710e62a703c0a35e83b26626eb3f074f48ca94c10cdb49df12154fe81"
+        },
+        {
+          "path": "sprites/light/obj.please.png",
+          "bytes": 225,
+          "sha256": "76b99e41fdf5a813ddf57693e68e14e74a516fed9b282c9df6c750b6b3d6798e"
+        },
+        {
+          "path": "sprites/dark/obj.please.png",
+          "bytes": 228,
+          "sha256": "8596f2fb2d9fbd74626cf1fef84e2394616b9644052b4a32ebae421c6a7b5a12"
+        },
+        {
+          "path": "sprites/light/obj.thank-you.png",
+          "bytes": 299,
+          "sha256": "efd12eb1009316597a0bc5b0910e227ce7210dcb3f3d0a78d2b500892e1669b7"
+        },
+        {
+          "path": "sprites/dark/obj.thank-you.png",
+          "bytes": 297,
+          "sha256": "1ed96d85f0cc138492b58657e8153b20ab159b719127b49cf29cb05368bdcfa1"
+        },
+        {
+          "path": "sprites/light/obj.water.png",
+          "bytes": 195,
+          "sha256": "111b89b45e21ec11bc391dba6dbc85acc1bb289af58c0cfa7c781b3cc0e06b1c"
+        },
+        {
+          "path": "sprites/light/obj.water.anim.png",
+          "bytes": 333,
+          "sha256": "61a4f87b54f379da0253aca1c71ed1bcdd45d2552ddba6dadcfccf3d4751ec89"
+        },
+        {
+          "path": "sprites/dark/obj.water.png",
+          "bytes": 200,
+          "sha256": "3c9327257290ef6395046502b17707897bc749a325ec6950de7d702e23714562"
+        },
+        {
+          "path": "sprites/dark/obj.water.anim.png",
+          "bytes": 337,
+          "sha256": "7602fdcc30572d138ace0e1d53f60165556c49199ee432576a15568e172d314a"
+        },
+        {
+          "path": "sprites/light/obj.yes.png",
+          "bytes": 281,
+          "sha256": "2d9a0dde6adc72b37810f34f2bc88f332c40d7ab1f54f4dd52185e5acd4b3820"
+        },
+        {
+          "path": "sprites/dark/obj.yes.png",
+          "bytes": 286,
+          "sha256": "ea697247e26fe7f4b1ea5876ba6636dddcb3b4270d469e495be0a0dbc4f3eb49"
+        },
+        {
+          "path": "sprites/light/scene.street-cafe.png",
+          "bytes": 825,
+          "sha256": "7b2a45b18ce5c7872fb9a6392456fa634dd3974e1dfc71fb2a78d746024b78c9"
+        },
+        {
+          "path": "sprites/light/scene.street-cafe.anim.png",
+          "bytes": 1599,
+          "sha256": "3dcd89281fde913a4b38ca5256c8c6e82b8c99b18bf11f62b3035ef95a458879"
+        },
+        {
+          "path": "sprites/dark/scene.street-cafe.png",
+          "bytes": 836,
+          "sha256": "80abe6498c8afb02a6831145a5c8968a06235eee6de1f474911c3ba3bfb6ea20"
+        },
+        {
+          "path": "sprites/dark/scene.street-cafe.anim.png",
+          "bytes": 1613,
+          "sha256": "df47a981bd5c2f3d9288e28c768597298ccf351f7dbd954e64614cf84d2e55bd"
+        }
+      ]
+    },
+    {
+      "id": "a1-02-ja-ty-my",
+      "lessonId": "a1-02-ja-ty-my",
+      "files": [
+        {
+          "path": "sprites/light/obj.group-they.png",
+          "bytes": 312,
+          "sha256": "c7a9aab055d421e534ceab743845af4b5d84df1e2e63869c216375a88acc48df"
+        },
+        {
+          "path": "sprites/dark/obj.group-they.png",
+          "bytes": 314,
+          "sha256": "45d3a081b4502412d54a7ffc453bd3674dc45277ad68873600d2cb045dfdd78e"
+        },
+        {
+          "path": "sprites/light/obj.group-we.png",
+          "bytes": 346,
+          "sha256": "abd32ffb5a353140fe60cbeee8e75ecae585b3673022c310695056f00c1e3741"
+        },
+        {
+          "path": "sprites/dark/obj.group-we.png",
+          "bytes": 348,
+          "sha256": "57099252928517cbd6679e457ce85736ea971d82a6c78c607bdc073203044e01"
+        },
+        {
+          "path": "sprites/light/obj.man.png",
+          "bytes": 226,
+          "sha256": "44390af06aaa3b0035f10b682a48f48112f6a3b57c476a24c03bac61eb080597"
+        },
+        {
+          "path": "sprites/dark/obj.man.png",
+          "bytes": 227,
+          "sha256": "233cdba9756c6ad7779bf9be6f6cde37a958c8853308de2e8c6e7aeb8ef0031d"
+        },
+        {
+          "path": "sprites/light/obj.person-me.png",
+          "bytes": 283,
+          "sha256": "ea7b293f1bededc59e061d329e60f0837c50efe34d5e8346355b66e64a5fddeb"
+        },
+        {
+          "path": "sprites/dark/obj.person-me.png",
+          "bytes": 283,
+          "sha256": "f103f88ea1b6d0e89e1a196126cf7c28135b82f6119d06dabe1530c958ec8302"
+        },
+        {
+          "path": "sprites/light/obj.person-you.png",
+          "bytes": 262,
+          "sha256": "bad0a32d6bd1de94c94225dd4f049a067a79b74cd162e111acade411bb88cfa5"
+        },
+        {
+          "path": "sprites/dark/obj.person-you.png",
+          "bytes": 262,
+          "sha256": "4f2bfea0afa7c3976c0522063700cdf6949fd404903821e65f6af2e9a2b1e2ec"
+        },
+        {
+          "path": "sprites/light/obj.woman.png",
+          "bytes": 282,
+          "sha256": "4716743cd15f6c5c0f94cb936b48b23a3844cf247fa1096b612ba61b277aa8ea"
+        },
+        {
+          "path": "sprites/dark/obj.woman.png",
+          "bytes": 285,
+          "sha256": "9198931c784d7a58c5528f4336952dbdd4f55ea8bcbf5f424bb3f88b66bd8050"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.png",
+          "bytes": 860,
+          "sha256": "8e90a99ce7b324c413df6dfdaef1e788491eb095ecc7893a02c575f53891918b"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.anim.png",
+          "bytes": 1470,
+          "sha256": "e4b596091e99f2d9f0b17c65d0aa0af4b04be3fe244cff2cb7b02870a01aab45"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.png",
+          "bytes": 866,
+          "sha256": "6cb8ce52273388b0e498b36c8d567512d6127c961193e616db256b56fcb86987"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.anim.png",
+          "bytes": 1482,
+          "sha256": "866f75d52c9efa081c0b64fa5ad7d56ded6e54af999b7963b74aeabf818c9f51"
+        }
+      ]
+    },
+    {
+      "id": "a1-03-powitania",
+      "lessonId": "a1-03-powitania",
+      "files": [
+        {
+          "path": "sprites/light/obj.friend.png",
+          "bytes": 317,
+          "sha256": "14846e3f83cb7e43330c772ce7cac032fa7e71398a98666c370cd1f05e228518"
+        },
+        {
+          "path": "sprites/dark/obj.friend.png",
+          "bytes": 319,
+          "sha256": "f08439cf049407e993dedf4c0362e655ffafeb96f9e4b456edee400a4648d909"
+        },
+        {
+          "path": "sprites/light/obj.moon.png",
+          "bytes": 253,
+          "sha256": "ce0d522995dbeb8721dc84ac4ee5b37d7852bea09d2b57f5fe5b47e346cbaad9"
+        },
+        {
+          "path": "sprites/dark/obj.moon.png",
+          "bytes": 253,
+          "sha256": "e8e8f585fc559c109af777776de59d4e8919d6e4c5d722c6706c57b1e1c3d0bc"
+        },
+        {
+          "path": "sprites/light/obj.name-tag.png",
+          "bytes": 230,
+          "sha256": "69a8bbf3a9a88959d585318249ba95946ac06fc18d7ff02bdd9e1a0818796902"
+        },
+        {
+          "path": "sprites/dark/obj.name-tag.png",
+          "bytes": 233,
+          "sha256": "671ad73bef6f802a725ea507f37874302cfc42cfdd34f61a4af181847c06b397"
+        },
+        {
+          "path": "sprites/light/obj.sun.png",
+          "bytes": 278,
+          "sha256": "00aefc58e04bc42592d6c27f00eee3543c01729848d2da30a1cc99892d81cac0"
+        },
+        {
+          "path": "sprites/dark/obj.sun.png",
+          "bytes": 283,
+          "sha256": "aaf18c54341e05b802883f9305e7b7faeb4d499823f27d2e5b94e2d807de03c5"
+        },
+        {
+          "path": "sprites/light/obj.wave.png",
+          "bytes": 317,
+          "sha256": "b2914bf9551504fed09da9f29a0969f8951aaf0b33519542c6df19137d0589d4"
+        },
+        {
+          "path": "sprites/dark/obj.wave.png",
+          "bytes": 316,
+          "sha256": "7a0fac7746b58f86696e4946453f06bbbd6c8970cd8a9f06f4c515c491dfe8f6"
+        },
+        {
+          "path": "sprites/light/obj.wave-goodbye.png",
+          "bytes": 336,
+          "sha256": "61507402a4a9e8dc429afcc326fa6976523486bd0267bef4bd7067a4a966a566"
+        },
+        {
+          "path": "sprites/dark/obj.wave-goodbye.png",
+          "bytes": 334,
+          "sha256": "4a0ee6ec72b7bd4e06efd6f8e25c25c0202eede6f2318b50114c0d8dee52d0bd"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.png",
+          "bytes": 860,
+          "sha256": "8e90a99ce7b324c413df6dfdaef1e788491eb095ecc7893a02c575f53891918b"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.anim.png",
+          "bytes": 1470,
+          "sha256": "e4b596091e99f2d9f0b17c65d0aa0af4b04be3fe244cff2cb7b02870a01aab45"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.png",
+          "bytes": 866,
+          "sha256": "6cb8ce52273388b0e498b36c8d567512d6127c961193e616db256b56fcb86987"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.anim.png",
+          "bytes": 1482,
+          "sha256": "866f75d52c9efa081c0b64fa5ad7d56ded6e54af999b7963b74aeabf818c9f51"
+        }
+      ]
+    },
+    {
+      "id": "a1-04-wiem-rozumiem",
+      "lessonId": "a1-04-wiem-rozumiem",
+      "files": [
+        {
+          "path": "sprites/light/obj.brain.png",
+          "bytes": 263,
+          "sha256": "35cf461aba4ae4b36c4a9e584e040dd6b11d592db9d04164cb85f39da0b07eed"
+        },
+        {
+          "path": "sprites/dark/obj.brain.png",
+          "bytes": 268,
+          "sha256": "02a64cd2b2b63b55773cf237e5bf275cf15a053b6514e1897e91222cd5f8020a"
+        },
+        {
+          "path": "sprites/light/obj.flag-pl.png",
+          "bytes": 178,
+          "sha256": "c6d7b0693c2cc89e7b1b7ebf35059ba6dea5a39ab3cfc6a4b675b4a4acc4080e"
+        },
+        {
+          "path": "sprites/dark/obj.flag-pl.png",
+          "bytes": 181,
+          "sha256": "d019e0547c2f114684c8564c2f35bad875f925afa9beee9348e64e0876776acb"
+        },
+        {
+          "path": "sprites/light/obj.flag-uk.png",
+          "bytes": 302,
+          "sha256": "f5f68cc050fb8b25844f1ab7ddce480425523d7790843c04c026d2ed3aa8fa9c"
+        },
+        {
+          "path": "sprites/dark/obj.flag-uk.png",
+          "bytes": 307,
+          "sha256": "77bbedcace7a8212eaeadaefcba6b14a72df0662a528e7e84fd5b0cef1fdb646"
+        },
+        {
+          "path": "sprites/light/obj.lightbulb.png",
+          "bytes": 267,
+          "sha256": "641970862b2dab164d7f5880cdf9d73907ab1356c82d5566d8f4c3b192a5b9f5"
+        },
+        {
+          "path": "sprites/dark/obj.lightbulb.png",
+          "bytes": 270,
+          "sha256": "b41b07270b256d3908e4de2d25968512c74772c8db141a312bf6d7744dbf06ea"
+        },
+        {
+          "path": "sprites/light/obj.mouth.png",
+          "bytes": 227,
+          "sha256": "42b680d1ab3109a7ad62ad39252262e7913295813f54d1435a6a0fa30f5baf2e"
+        },
+        {
+          "path": "sprites/dark/obj.mouth.png",
+          "bytes": 231,
+          "sha256": "5e04130906ba6c3e6b0f99748cf2bd716f27f9a8167113469ee7cc40bf43430a"
+        },
+        {
+          "path": "sprites/light/obj.speech-bubble.png",
+          "bytes": 190,
+          "sha256": "30a192ba2f365e7aadc53927494d01e36e99b9924b37b86ddbcaec358ff26f69"
+        },
+        {
+          "path": "sprites/dark/obj.speech-bubble.png",
+          "bytes": 194,
+          "sha256": "a7faae844680f75dc90d6b6ff9b0fac11ea972ca92abd2a1b46185f4077f6d44"
+        },
+        {
+          "path": "sprites/light/scene.street.png",
+          "bytes": 654,
+          "sha256": "35fe257c1dfe92f68859253461f28353ccfee4d07fb8cf9ef59ecf0b44861413"
+        },
+        {
+          "path": "sprites/dark/scene.street.png",
+          "bytes": 665,
+          "sha256": "ddbb5dba132c8778e94a8025d09f7c17a24886e040d53c327ef51ba9cf4d9f63"
+        }
+      ]
+    },
+    {
+      "id": "a1-05-slowa-pytajace",
+      "lessonId": "a1-05-slowa-pytajace",
+      "files": [
+        {
+          "path": "sprites/light/obj.arrow-path.png",
+          "bytes": 261,
+          "sha256": "654a4fa4925873d5efb498b819c820ea8eae1cb1d885e51836efcbaa51b9c94b"
+        },
+        {
+          "path": "sprites/dark/obj.arrow-path.png",
+          "bytes": 265,
+          "sha256": "258ac3c8c2c4ea46a633c935712336608c47019aa46e2dcb9ad0343b0334886d"
+        },
+        {
+          "path": "sprites/light/obj.clock.png",
+          "bytes": 294,
+          "sha256": "de33fd741b32da45e156bb5bb0821d07bf1b9f4aed9e0dfb43ed951bb0075a4b"
+        },
+        {
+          "path": "sprites/dark/obj.clock.png",
+          "bytes": 300,
+          "sha256": "0ba9f9b2e4da96f4b1ff12c527d4b035bbaae7bf5bc4f0b91ad74ce662155665"
+        },
+        {
+          "path": "sprites/light/obj.map-pin.png",
+          "bytes": 266,
+          "sha256": "8e97c24b26ad3afd050bc6b0731cd25972471be59c2d08507795711e92abfa4d"
+        },
+        {
+          "path": "sprites/dark/obj.map-pin.png",
+          "bytes": 272,
+          "sha256": "af8562ef1aa2313fb857b76479a2511e23c69c50fb747d5e6ab4f26c19257dcb"
+        },
+        {
+          "path": "sprites/light/obj.person-question.png",
+          "bytes": 291,
+          "sha256": "334ea7f000bb1b602e5cb4434e2837b88f262b5bf163b9ed97990630d5dc8d36"
+        },
+        {
+          "path": "sprites/dark/obj.person-question.png",
+          "bytes": 299,
+          "sha256": "2b0b0e81c75af72c770260f06ece052fd50886833c681630c6502c8fd6fe301c"
+        },
+        {
+          "path": "sprites/light/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "03f55c852792dd918f330a6c3d0a7f9819ecd5d31e92bbb9a6f09c165495b051"
+        },
+        {
+          "path": "sprites/dark/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "a1bffcfe2a505b4e263a6a9e632a5e9fd3f916677a76def608ec97bb18007332"
+        },
+        {
+          "path": "sprites/light/obj.question.png",
+          "bytes": 266,
+          "sha256": "19c5db3be46a274260cbf503e34ca0bb975593e10a07188650bcd483e24dd949"
+        },
+        {
+          "path": "sprites/dark/obj.question.png",
+          "bytes": 274,
+          "sha256": "0a516842ebf0811f4d4510fda94fd176b9b4ef6482358670b4c51cc7ea07d56f"
+        },
+        {
+          "path": "sprites/light/scene.tourist-info.png",
+          "bytes": 793,
+          "sha256": "03ccb8ee61b487b59c349a239ace6539950b2b7a3215a6fa1aefdd167eec236e"
+        },
+        {
+          "path": "sprites/dark/scene.tourist-info.png",
+          "bytes": 800,
+          "sha256": "2ddf16be293c74b6a4882162619f83dcbd5917300c7eb4ad860447cc60a4f464"
+        }
+      ]
+    },
+    {
+      "id": "a1-06-liczby-ceny",
+      "lessonId": "a1-06-liczby-ceny",
+      "files": [
+        {
+          "path": "sprites/light/obj.apple.png",
+          "bytes": 279,
+          "sha256": "ed0eb0a5c8c3b9eace020d89f8f3a79fbf92cb6f5f9d10e5a744e2a26d7f7857"
+        },
+        {
+          "path": "sprites/dark/obj.apple.png",
+          "bytes": 284,
+          "sha256": "d09c44cf906c5e8ad313dc3f88e096f9066df19ad824cf2844fc5d92cdc07f18"
+        },
+        {
+          "path": "sprites/light/obj.bag.png",
+          "bytes": 197,
+          "sha256": "f8fd517c61b4d472b6723266d63483c9422797d68f9bfc8f9cc3d60f88d2bf0b"
+        },
+        {
+          "path": "sprites/dark/obj.bag.png",
+          "bytes": 197,
+          "sha256": "6d836a8b42e3d1d33a3d4d2c93bdac226ffabf27fe83839f5d4d61bcd6b2c10f"
+        },
+        {
+          "path": "sprites/light/obj.card.png",
+          "bytes": 185,
+          "sha256": "cccb10ad66352c11e3a55e8eb8c54b365f47d6d3df287054ab855e1c23925751"
+        },
+        {
+          "path": "sprites/dark/obj.card.png",
+          "bytes": 189,
+          "sha256": "329b7e7e78fed5f7338b69317677d9b8b825a0ead6461b98d3241408f4e54f28"
+        },
+        {
+          "path": "sprites/light/obj.cash.png",
+          "bytes": 245,
+          "sha256": "cd3bfa1a1908c11936cd554b572539ce59278d02a9b58fa8bfe0d2c8afd34e8c"
+        },
+        {
+          "path": "sprites/dark/obj.cash.png",
+          "bytes": 245,
+          "sha256": "c5ef0d6829946c90368025691829423aa50246beef3237c3390c608363dac0cb"
+        },
+        {
+          "path": "sprites/light/obj.coin.png",
+          "bytes": 285,
+          "sha256": "0f20441515bdeed8e2c8309b112b5cae669a1f341e057d850b9b75ec5505420b"
+        },
+        {
+          "path": "sprites/dark/obj.coin.png",
+          "bytes": 289,
+          "sha256": "9ad71bd574e7af7887ce5978b8c26976e4c38341953d8d83709a88611bcd056a"
+        },
+        {
+          "path": "sprites/light/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "03f55c852792dd918f330a6c3d0a7f9819ecd5d31e92bbb9a6f09c165495b051"
+        },
+        {
+          "path": "sprites/dark/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "a1bffcfe2a505b4e263a6a9e632a5e9fd3f916677a76def608ec97bb18007332"
+        },
+        {
+          "path": "sprites/light/scene.market.png",
+          "bytes": 989,
+          "sha256": "d0296db200a69aa0239df5cf6c3e40a89fedd476636fbb7483b5350a86cf46ed"
+        },
+        {
+          "path": "sprites/light/scene.market.anim.png",
+          "bytes": 1842,
+          "sha256": "ecc6e114eda24a98c8bfffde1dd531e55e0e8843179e2be2d19e9d777152389f"
+        },
+        {
+          "path": "sprites/dark/scene.market.png",
+          "bytes": 996,
+          "sha256": "6f1bb38dcdcd9be4d636f4c17ea89ffeb887bb4f7d935e23eff47d329b183561"
+        },
+        {
+          "path": "sprites/dark/scene.market.anim.png",
+          "bytes": 1849,
+          "sha256": "e7254c23cb27edd619f918ce38c2d649acabf21c362eb0033b242e34eee2f047"
+        }
+      ]
+    },
+    {
+      "id": "a1-07-godziny-dni",
+      "lessonId": "a1-07-godziny-dni",
+      "files": [
+        {
+          "path": "sprites/light/obj.calendar.png",
+          "bytes": 189,
+          "sha256": "b3f97ae76c945c63abd30c9012206cdec4432be3146cea870d3f9c59eda23f9a"
+        },
+        {
+          "path": "sprites/dark/obj.calendar.png",
+          "bytes": 192,
+          "sha256": "1ef19dadee224790ca17df93092ae03f2349da995c58306f589ac156622267d6"
+        },
+        {
+          "path": "sprites/light/obj.clock.png",
+          "bytes": 294,
+          "sha256": "de33fd741b32da45e156bb5bb0821d07bf1b9f4aed9e0dfb43ed951bb0075a4b"
+        },
+        {
+          "path": "sprites/dark/obj.clock.png",
+          "bytes": 300,
+          "sha256": "0ba9f9b2e4da96f4b1ff12c527d4b035bbaae7bf5bc4f0b91ad74ce662155665"
+        },
+        {
+          "path": "sprites/light/obj.sun.png",
+          "bytes": 278,
+          "sha256": "00aefc58e04bc42592d6c27f00eee3543c01729848d2da30a1cc99892d81cac0"
+        },
+        {
+          "path": "sprites/dark/obj.sun.png",
+          "bytes": 283,
+          "sha256": "aaf18c54341e05b802883f9305e7b7faeb4d499823f27d2e5b94e2d807de03c5"
+        },
+        {
+          "path": "sprites/light/obj.ticket.png",
+          "bytes": 196,
+          "sha256": "7b54e1174a24936d992d8fb2f8ade424e3e7f2f51aee2a6ba943b3dbe96e9cb0"
+        },
+        {
+          "path": "sprites/dark/obj.ticket.png",
+          "bytes": 200,
+          "sha256": "8d1dd729f5cf90fb2b847ed4339fe884fec0f54aa121810452eddc9cc3384e61"
+        },
+        {
+          "path": "sprites/light/obj.train.png",
+          "bytes": 229,
+          "sha256": "d6740e108becaef040d82f81107226559df9dc8d5629bcad5926ef73660683b5"
+        },
+        {
+          "path": "sprites/dark/obj.train.png",
+          "bytes": 233,
+          "sha256": "4270d847e1d9addf000a51eddcf466120cddbbca95f547c3d664cfb3cde2d224"
+        },
+        {
+          "path": "sprites/light/place.platform.png",
+          "bytes": 241,
+          "sha256": "dea4105f6944260867004dd2e4e258605a9a850344434f7cef5d5743d8bb15e1"
+        },
+        {
+          "path": "sprites/dark/place.platform.png",
+          "bytes": 245,
+          "sha256": "18a8d607e3672aff5965ea36bb0315d9c9cefe02f3dfe21aa01f88e90a66d121"
+        },
+        {
+          "path": "sprites/light/scene.station.png",
+          "bytes": 940,
+          "sha256": "c80fec421bd59bdffe559aa957a9c79afa1a14d5f58fc226f6cb13fb3d59f276"
+        },
+        {
+          "path": "sprites/light/scene.station.anim.png",
+          "bytes": 1763,
+          "sha256": "4708633aaf385bac8fb9f77a0913ccc91d58f5e2d905a0931143ea0865a2539c"
+        },
+        {
+          "path": "sprites/dark/scene.station.png",
+          "bytes": 945,
+          "sha256": "300c3196055c3e4171b26fb222e2bf66077f63d7ad9654971e2ad6a2fa9a4eb0"
+        },
+        {
+          "path": "sprites/dark/scene.station.anim.png",
+          "bytes": 1769,
+          "sha256": "f897f39b7e652a2094c299eb31dc7ad34200d0ab31b78e030512431f065c454b"
+        }
+      ]
+    },
+    {
+      "id": "a1-08-chce-moge",
+      "lessonId": "a1-08-chce-moge",
+      "files": [
+        {
+          "path": "sprites/light/obj.exclamation.png",
+          "bytes": 276,
+          "sha256": "6b9f211d109a89ae0b53d447ca563a7a7e8b462cc6eb874632ede6a41d9e2572"
+        },
+        {
+          "path": "sprites/dark/obj.exclamation.png",
+          "bytes": 281,
+          "sha256": "f5968fb818b848a86ec1be5f0beff158c3530f3966cc99452400cd0beae381da"
+        },
+        {
+          "path": "sprites/light/obj.hand.png",
+          "bytes": 216,
+          "sha256": "ac4832425de3121851014bb054f9f52164b1421a12dcceed77befd281e29b089"
+        },
+        {
+          "path": "sprites/dark/obj.hand.png",
+          "bytes": 217,
+          "sha256": "632e9826b9091126938f24b7dc11aa520b5c8321f0c6a07074cbeae000243783"
+        },
+        {
+          "path": "sprites/light/obj.lifebuoy.png",
+          "bytes": 281,
+          "sha256": "e634d04c12316be84e748ff3091ad46b96291db0894e1f52696ab70a59e8bc39"
+        },
+        {
+          "path": "sprites/dark/obj.lifebuoy.png",
+          "bytes": 288,
+          "sha256": "8b0cc07637ef76010795801f47625eaefeddb9e10cab8e0d9fd6213a1dfaabbc"
+        },
+        {
+          "path": "sprites/light/obj.star.png",
+          "bytes": 249,
+          "sha256": "2eef2467bdcc5127b009bf26a5ff2ae38aeada3a9d933f539658bbc1d8219fbe"
+        },
+        {
+          "path": "sprites/dark/obj.star.png",
+          "bytes": 255,
+          "sha256": "9b76015ae2bc1614cd1339c40cfda37024b6afdbf552427bc9f755654b9f132c"
+        },
+        {
+          "path": "sprites/light/obj.thumbs-down.png",
+          "bytes": 189,
+          "sha256": "41ec00d3e70b010e4d9b638955f8c02a578f11e8c319522d78d664a035cf62e0"
+        },
+        {
+          "path": "sprites/dark/obj.thumbs-down.png",
+          "bytes": 189,
+          "sha256": "ef99ba2c57af8385e688e86e372a599cce351e8566aaf170aa250318c1be5302"
+        },
+        {
+          "path": "sprites/light/obj.thumbs-up.png",
+          "bytes": 189,
+          "sha256": "bf03218c4c8de5a72e01a72ee6f077f0c9c076af653c412c2a4a8e6ff012bedb"
+        },
+        {
+          "path": "sprites/dark/obj.thumbs-up.png",
+          "bytes": 190,
+          "sha256": "ac5abf62bbd3b6afd70288ab7548380a39ed66825f754f3771a5368b871d6309"
+        },
+        {
+          "path": "sprites/light/scene.street-cafe.png",
+          "bytes": 825,
+          "sha256": "7b2a45b18ce5c7872fb9a6392456fa634dd3974e1dfc71fb2a78d746024b78c9"
+        },
+        {
+          "path": "sprites/light/scene.street-cafe.anim.png",
+          "bytes": 1599,
+          "sha256": "3dcd89281fde913a4b38ca5256c8c6e82b8c99b18bf11f62b3035ef95a458879"
+        },
+        {
+          "path": "sprites/dark/scene.street-cafe.png",
+          "bytes": 836,
+          "sha256": "80abe6498c8afb02a6831145a5c8968a06235eee6de1f474911c3ba3bfb6ea20"
+        },
+        {
+          "path": "sprites/dark/scene.street-cafe.anim.png",
+          "bytes": 1613,
+          "sha256": "df47a981bd5c2f3d9288e28c768597298ccf351f7dbd954e64614cf84d2e55bd"
+        }
+      ]
+    },
+    {
+      "id": "a1-09-nie-rozumiem",
+      "lessonId": "a1-09-nie-rozumiem",
+      "files": [
+        {
+          "path": "sprites/light/obj.brain.png",
+          "bytes": 263,
+          "sha256": "35cf461aba4ae4b36c4a9e584e040dd6b11d592db9d04164cb85f39da0b07eed"
+        },
+        {
+          "path": "sprites/dark/obj.brain.png",
+          "bytes": 268,
+          "sha256": "02a64cd2b2b63b55773cf237e5bf275cf15a053b6514e1897e91222cd5f8020a"
+        },
+        {
+          "path": "sprites/light/obj.face-sad.png",
+          "bytes": 311,
+          "sha256": "151c5c8591f7cbe45f61f0fafc5fccd260b63eea72ce42cf603a21fb67965c7d"
+        },
+        {
+          "path": "sprites/dark/obj.face-sad.png",
+          "bytes": 317,
+          "sha256": "c496f1b9f31fe12aedd44921a3e42c92178263d192a88cd44ee32234c46909df"
+        },
+        {
+          "path": "sprites/light/obj.pen.png",
+          "bytes": 215,
+          "sha256": "7b7e118dcb479ddf6371bc42417d21d039547e1f7f705007a34648b9234dba3a"
+        },
+        {
+          "path": "sprites/dark/obj.pen.png",
+          "bytes": 215,
+          "sha256": "6060c4b0450e7ffdf7f853b4e0b24a3a61e242399c7f5e92fe1dc64b4474bfef"
+        },
+        {
+          "path": "sprites/light/obj.repeat.png",
+          "bytes": 287,
+          "sha256": "6b24189ab845526664fa3ee366308cbc584912c8dca56bfb68f10b02a38587c5"
+        },
+        {
+          "path": "sprites/dark/obj.repeat.png",
+          "bytes": 287,
+          "sha256": "093d244532d83a5e8c997eda97e3d362e6b47898d519f7d3bf4418fbe1a26b06"
+        },
+        {
+          "path": "sprites/light/obj.snail.png",
+          "bytes": 348,
+          "sha256": "c9c5fe7ee003d875d5a7cebaa79b0071ad0eb443c0555959814c87da3a68e91a"
+        },
+        {
+          "path": "sprites/dark/obj.snail.png",
+          "bytes": 348,
+          "sha256": "51d3053bf20bc28a1123b8377790f294001a776619bddcedf7f1c8025cc5f100"
+        },
+        {
+          "path": "sprites/light/obj.speech-bubble.png",
+          "bytes": 190,
+          "sha256": "30a192ba2f365e7aadc53927494d01e36e99b9924b37b86ddbcaec358ff26f69"
+        },
+        {
+          "path": "sprites/dark/obj.speech-bubble.png",
+          "bytes": 194,
+          "sha256": "a7faae844680f75dc90d6b6ff9b0fac11ea972ca92abd2a1b46185f4077f6d44"
+        },
+        {
+          "path": "sprites/light/scene.tourist-info.png",
+          "bytes": 793,
+          "sha256": "03ccb8ee61b487b59c349a239ace6539950b2b7a3215a6fa1aefdd167eec236e"
+        },
+        {
+          "path": "sprites/dark/scene.tourist-info.png",
+          "bytes": 800,
+          "sha256": "2ddf16be293c74b6a4882162619f83dcbd5917300c7eb4ad860447cc60a4f464"
+        }
+      ]
+    },
+    {
+      "id": "a1-10-tu-teraz",
+      "lessonId": "a1-10-tu-teraz",
+      "files": [
+        {
+          "path": "sprites/light/obj.calendar.png",
+          "bytes": 189,
+          "sha256": "b3f97ae76c945c63abd30c9012206cdec4432be3146cea870d3f9c59eda23f9a"
+        },
+        {
+          "path": "sprites/dark/obj.calendar.png",
+          "bytes": 192,
+          "sha256": "1ef19dadee224790ca17df93092ae03f2349da995c58306f589ac156622267d6"
+        },
+        {
+          "path": "sprites/light/obj.clock.png",
+          "bytes": 294,
+          "sha256": "de33fd741b32da45e156bb5bb0821d07bf1b9f4aed9e0dfb43ed951bb0075a4b"
+        },
+        {
+          "path": "sprites/dark/obj.clock.png",
+          "bytes": 300,
+          "sha256": "0ba9f9b2e4da96f4b1ff12c527d4b035bbaae7bf5bc4f0b91ad74ce662155665"
+        },
+        {
+          "path": "sprites/light/obj.hourglass.png",
+          "bytes": 268,
+          "sha256": "f8c1d8d93ffc567d5564c9d4f525126f9ce978a7800c7f7ae5bd126b1570758e"
+        },
+        {
+          "path": "sprites/dark/obj.hourglass.png",
+          "bytes": 268,
+          "sha256": "ec772eaebfafa51b0048ee5fee1c302bae9e5c5d5ccec6b06e78f0e6a637fbe5"
+        },
+        {
+          "path": "sprites/light/obj.pin-here.png",
+          "bytes": 269,
+          "sha256": "a2805531421b29343e552e38584290a90834e247a7266456e9c553634dbabef2"
+        },
+        {
+          "path": "sprites/dark/obj.pin-here.png",
+          "bytes": 277,
+          "sha256": "e630552a2d3274af9ad56b81bda0dbc753cdadc74d931c8c71a9abe91f4efbd2"
+        },
+        {
+          "path": "sprites/light/obj.pin-there.png",
+          "bytes": 279,
+          "sha256": "54607f94f24de7e259d3a61f2d71694de44e8e9276bdb52437e1914f24866a50"
+        },
+        {
+          "path": "sprites/dark/obj.pin-there.png",
+          "bytes": 287,
+          "sha256": "85d993dbeaaa535c48294612c268963f740d01cd99ae0c6fc377e71d7119d9b8"
+        },
+        {
+          "path": "sprites/light/obj.sunrise.png",
+          "bytes": 303,
+          "sha256": "1275f836b42c72b6d1d3f6fc906511f35e88c441c6dfb17d05d0f0f453be7a8f"
+        },
+        {
+          "path": "sprites/dark/obj.sunrise.png",
+          "bytes": 307,
+          "sha256": "3260f61554bb0d679efd38c9566ae5f369e3f57ab36485ea1419ec2e003a213f"
+        },
+        {
+          "path": "sprites/light/scene.street.png",
+          "bytes": 654,
+          "sha256": "35fe257c1dfe92f68859253461f28353ccfee4d07fb8cf9ef59ecf0b44861413"
+        },
+        {
+          "path": "sprites/dark/scene.street.png",
+          "bytes": 665,
+          "sha256": "ddbb5dba132c8778e94a8025d09f7c17a24886e040d53c327ef51ba9cf4d9f63"
+        }
+      ]
+    },
+    {
+      "id": "a1-11-pytanie-o-droge",
+      "lessonId": "a1-11-pytanie-o-droge",
+      "files": [
+        {
+          "path": "sprites/light/obj.arrow-left.png",
+          "bytes": 199,
+          "sha256": "434d2f76ee40f9a7883772c4b46b93dc2a1577e0f1cf5c89a6524ec860943eeb"
+        },
+        {
+          "path": "sprites/dark/obj.arrow-left.png",
+          "bytes": 199,
+          "sha256": "efc8680db49d01ad185bf06048a2f9b1ce142442d9415e0ba87a95ef9a7f9137"
+        },
+        {
+          "path": "sprites/light/obj.arrow-right.png",
+          "bytes": 209,
+          "sha256": "59967fba1543a9942140f586b40dfaabadad65f5f3714ceaf8fd56d47c6538e4"
+        },
+        {
+          "path": "sprites/dark/obj.arrow-right.png",
+          "bytes": 209,
+          "sha256": "ae51ae3a3ab954db77eb26ae5933e53307673804800dcbbaf5d9a659762e3ddf"
+        },
+        {
+          "path": "sprites/light/obj.arrow-straight.png",
+          "bytes": 198,
+          "sha256": "9b0d4a394a2871058cb014327666f5516dbf4fd79014f1f3b94d3cdfe3bf613f"
+        },
+        {
+          "path": "sprites/dark/obj.arrow-straight.png",
+          "bytes": 198,
+          "sha256": "c408b5f0ebf90d01108f53d31ee2faab1313f0d0e3c5a47c6880de4dc0478740"
+        },
+        {
+          "path": "sprites/light/obj.map.png",
+          "bytes": 216,
+          "sha256": "71740da257b7fe31f8fa9bcb9d48478085d93bf55c3670687b1a52eee7676b12"
+        },
+        {
+          "path": "sprites/dark/obj.map.png",
+          "bytes": 219,
+          "sha256": "ce9c049bc3ee49ac1a7f5d8f9573e8ffa51e911dfcac2c04c0734e45fd254146"
+        },
+        {
+          "path": "sprites/light/place.station.png",
+          "bytes": 279,
+          "sha256": "7eb10f28bcf2ff71be5aee3af87abe53b5e6d9fb35cd9d7b9a3c870b5346a05d"
+        },
+        {
+          "path": "sprites/dark/place.station.png",
+          "bytes": 284,
+          "sha256": "dc27824d519ac5a3b53b0314d2941103daf91ca20e3d984e6a97b7fe224a52c1"
+        },
+        {
+          "path": "sprites/light/place.street.png",
+          "bytes": 299,
+          "sha256": "31082117b3519891d53e5b33d5300de1e6c09a08dfeb91d96c36ca621813514a"
+        },
+        {
+          "path": "sprites/dark/place.street.png",
+          "bytes": 302,
+          "sha256": "82d820600aba25c5ee51c4833ba1644492af2794165345099444239127a1930a"
+        },
+        {
+          "path": "sprites/light/scene.street.png",
+          "bytes": 654,
+          "sha256": "35fe257c1dfe92f68859253461f28353ccfee4d07fb8cf9ef59ecf0b44861413"
+        },
+        {
+          "path": "sprites/dark/scene.street.png",
+          "bytes": 665,
+          "sha256": "ddbb5dba132c8778e94a8025d09f7c17a24886e040d53c327ef51ba9cf4d9f63"
+        }
+      ]
+    },
+    {
+      "id": "a1-12-przeczenia",
+      "lessonId": "a1-12-przeczenia",
+      "files": [
+        {
+          "path": "sprites/light/obj.calendar-cross.png",
+          "bytes": 324,
+          "sha256": "61f53310ff389fa4744b873067d2865a59ffbc39327d8eeec3772ba779c900d0"
+        },
+        {
+          "path": "sprites/dark/obj.calendar-cross.png",
+          "bytes": 334,
+          "sha256": "0aaf01161cb0fe1273ebd40eb294402c688199935e42eca8823c98a6c3350eb5"
+        },
+        {
+          "path": "sprites/light/obj.cross.png",
+          "bytes": 236,
+          "sha256": "15601b9c6ca455c042bc191712067e998a19c79aebd01370d98b6abd9f906634"
+        },
+        {
+          "path": "sprites/dark/obj.cross.png",
+          "bytes": 238,
+          "sha256": "b3703bee824693907851f3a902846ffb83bbe3f06f043246a4a01cbe7ac0cb24"
+        },
+        {
+          "path": "sprites/light/obj.empty-box.png",
+          "bytes": 226,
+          "sha256": "1c3cd826384fc163d87cd47f4c512db557811b9b6757a4bce591860c00eaec1e"
+        },
+        {
+          "path": "sprites/dark/obj.empty-box.png",
+          "bytes": 229,
+          "sha256": "ceb81a9aeae23a35cf1066c7df40fb354fe19354e5ef92762eb6d0abb647b3a9"
+        },
+        {
+          "path": "sprites/light/obj.no-entry.png",
+          "bytes": 226,
+          "sha256": "9c01b1fcc125e7d0a4fe60b2de5f272f8c7821218abb09ca8c2ec9d2c6cf603c"
+        },
+        {
+          "path": "sprites/dark/obj.no-entry.png",
+          "bytes": 230,
+          "sha256": "de9b0eb32b9adef2662adc4ac19abccdcdf09492f78f47038ed548292860df02"
+        },
+        {
+          "path": "sprites/light/obj.person-cross.png",
+          "bytes": 293,
+          "sha256": "ece981290dce3475dcedbc1a399489924dcc3c025b6b19d80dfac6277d4c1fed"
+        },
+        {
+          "path": "sprites/dark/obj.person-cross.png",
+          "bytes": 293,
+          "sha256": "9a96d87b7d26508881a431c00344526ff597f163f4a5dafbf59dac2cf03cb2c3"
+        },
+        {
+          "path": "sprites/light/obj.stop.png",
+          "bytes": 215,
+          "sha256": "7a64fe958b263dca0ff6f8aaa54282bde2fde49cccd3e064640d0eccc95afa38"
+        },
+        {
+          "path": "sprites/dark/obj.stop.png",
+          "bytes": 219,
+          "sha256": "e1790c207ca777ce29fbf32f734c80d9ad78be83625581525197b10e41381460"
+        },
+        {
+          "path": "sprites/light/scene.study-desk.png",
+          "bytes": 703,
+          "sha256": "09da5c0c5895050ad3c5ab6297dbd399d4b760e234287bfbbce0f6288bdbe87b"
+        },
+        {
+          "path": "sprites/dark/scene.study-desk.png",
+          "bytes": 710,
+          "sha256": "af03336ac9f676728b82b6ec30dedc7f74e01cd343efdd6fb8234d24f67a8b58"
+        }
+      ]
+    },
+    {
+      "id": "a1-13-kawiarnia",
+      "lessonId": "a1-13-kawiarnia",
+      "files": [
+        {
+          "path": "sprites/light/obj.bill.png",
+          "bytes": 162,
+          "sha256": "5eaa743a17c183e45a88bc1805488074be606002049b3dc7ce39004c543b9243"
+        },
+        {
+          "path": "sprites/dark/obj.bill.png",
+          "bytes": 165,
+          "sha256": "21ae240ea2e4cb375fc52652c8d99a9477ff63dadf140b9d1874ef24a0451145"
+        },
+        {
+          "path": "sprites/light/obj.cake.png",
+          "bytes": 238,
+          "sha256": "b7ae6b549101d611f96cd84ea5c8268abeafd243dc0c944dd766155b174cfccc"
+        },
+        {
+          "path": "sprites/dark/obj.cake.png",
+          "bytes": 243,
+          "sha256": "8b3f8ae3702947a1206358c17b8d0ffee2a1a534ad4417d903e390252d4a1df0"
+        },
+        {
+          "path": "sprites/light/obj.coffee.png",
+          "bytes": 273,
+          "sha256": "29d3cea5f2a9ab74fb86b71a5f6cb04ce628c4f04825721490f6a09fa41f1d80"
+        },
+        {
+          "path": "sprites/dark/obj.coffee.png",
+          "bytes": 278,
+          "sha256": "8840039f5250ed5c0ecbe43e31b45f8e7af30b160274ddd3f4a58b5e49148ebc"
+        },
+        {
+          "path": "sprites/light/obj.milk.png",
+          "bytes": 219,
+          "sha256": "46075de60f8393b18e18002d1b42d1e9db2b5554f16612e64d46df0c9aadd066"
+        },
+        {
+          "path": "sprites/dark/obj.milk.png",
+          "bytes": 223,
+          "sha256": "a54e7ec900b1cd5b25e5af3c8456237d17006918af52c1db4fa395d8b58a4c1e"
+        },
+        {
+          "path": "sprites/light/obj.tea.png",
+          "bytes": 287,
+          "sha256": "f4c3a90016fed78e8434073e5533e06a2e52db344446252c24202005bad128e6"
+        },
+        {
+          "path": "sprites/dark/obj.tea.png",
+          "bytes": 293,
+          "sha256": "71a9da364d9667a9e24a6acfe54617f61df7d23dec7880cbe06b48574bba5054"
+        },
+        {
+          "path": "sprites/light/obj.water.png",
+          "bytes": 195,
+          "sha256": "111b89b45e21ec11bc391dba6dbc85acc1bb289af58c0cfa7c781b3cc0e06b1c"
+        },
+        {
+          "path": "sprites/light/obj.water.anim.png",
+          "bytes": 333,
+          "sha256": "61a4f87b54f379da0253aca1c71ed1bcdd45d2552ddba6dadcfccf3d4751ec89"
+        },
+        {
+          "path": "sprites/dark/obj.water.png",
+          "bytes": 200,
+          "sha256": "3c9327257290ef6395046502b17707897bc749a325ec6950de7d702e23714562"
+        },
+        {
+          "path": "sprites/dark/obj.water.anim.png",
+          "bytes": 337,
+          "sha256": "7602fdcc30572d138ace0e1d53f60165556c49199ee432576a15568e172d314a"
+        },
+        {
+          "path": "sprites/light/scene.street-cafe.png",
+          "bytes": 825,
+          "sha256": "7b2a45b18ce5c7872fb9a6392456fa634dd3974e1dfc71fb2a78d746024b78c9"
+        },
+        {
+          "path": "sprites/light/scene.street-cafe.anim.png",
+          "bytes": 1599,
+          "sha256": "3dcd89281fde913a4b38ca5256c8c6e82b8c99b18bf11f62b3035ef95a458879"
+        },
+        {
+          "path": "sprites/dark/scene.street-cafe.png",
+          "bytes": 836,
+          "sha256": "80abe6498c8afb02a6831145a5c8968a06235eee6de1f474911c3ba3bfb6ea20"
+        },
+        {
+          "path": "sprites/dark/scene.street-cafe.anim.png",
+          "bytes": 1613,
+          "sha256": "df47a981bd5c2f3d9288e28c768597298ccf351f7dbd954e64614cf84d2e55bd"
+        }
+      ]
+    },
+    {
+      "id": "a1-14-o-sobie",
+      "lessonId": "a1-14-o-sobie",
+      "files": [
+        {
+          "path": "sprites/light/obj.daughter.png",
+          "bytes": 274,
+          "sha256": "0ae2664dd76f7691bec7f1e8f69b758005b4171cdfd16995f31347b93be3430c"
+        },
+        {
+          "path": "sprites/dark/obj.daughter.png",
+          "bytes": 274,
+          "sha256": "d1fd06b7dc61315c3d64a6c34aff08044aaf4c34b96c4f233a6d3e3d7476b65f"
+        },
+        {
+          "path": "sprites/light/obj.family.png",
+          "bytes": 350,
+          "sha256": "484b5a426758bbefac5b8b45e9bc4d64954b40ebff04c03946e22cd3a913eb76"
+        },
+        {
+          "path": "sprites/dark/obj.family.png",
+          "bytes": 351,
+          "sha256": "360b1d56748aaee130c697ee3271ebfde2cce3b384cbf1c7523df2f8bb6b82db"
+        },
+        {
+          "path": "sprites/light/obj.grandchild.png",
+          "bytes": 322,
+          "sha256": "64bb5099744428a10f7c3b92d81cf2579fcdfbf63a2121fb7e0974307dd9ee66"
+        },
+        {
+          "path": "sprites/dark/obj.grandchild.png",
+          "bytes": 322,
+          "sha256": "e468a0aae9b58cded17871bb2b81ed77d333859dcf7a927375e4bb227b9ede20"
+        },
+        {
+          "path": "sprites/light/obj.husband.png",
+          "bytes": 256,
+          "sha256": "521e32ba43bb534ab0fde6c8e3e55a80ecbe62a41b98a5b66e099726de3afe4a"
+        },
+        {
+          "path": "sprites/dark/obj.husband.png",
+          "bytes": 258,
+          "sha256": "221756b0d26fba4c58d16adaa04d8a671a14eef0a83b6b54b6b2cdb55b8e12b5"
+        },
+        {
+          "path": "sprites/light/obj.son.png",
+          "bytes": 272,
+          "sha256": "3357ab87a10ff7bc09a5490f18b408df945f6149efe4679baeaf311acedeaf14"
+        },
+        {
+          "path": "sprites/dark/obj.son.png",
+          "bytes": 272,
+          "sha256": "00614274f709770124fcd234efc6828129f79d68e3576c20f50a40b26ee2c15d"
+        },
+        {
+          "path": "sprites/light/obj.wife.png",
+          "bytes": 330,
+          "sha256": "8c40c7ec78cfaaef2cf470c8be839479b30a090a2f9b462c94fc4833c652d831"
+        },
+        {
+          "path": "sprites/dark/obj.wife.png",
+          "bytes": 334,
+          "sha256": "d80544638067b98f8ee80238a975acef9661fa320ea616808a5775fa43b88dde"
+        },
+        {
+          "path": "sprites/light/scene.living-room.png",
+          "bytes": 845,
+          "sha256": "c67f49185387b1f08b728f57885f2d04f3d3fa170dafe6b324697a621e343ac9"
+        },
+        {
+          "path": "sprites/dark/scene.living-room.png",
+          "bytes": 852,
+          "sha256": "34eb812cecff3dfdbc61a5c107ca6aba6c35c4e756d216154c101ab173b37c55"
+        }
+      ]
+    },
+    {
+      "id": "a1-15-pogoda",
+      "lessonId": "a1-15-pogoda",
+      "files": [
+        {
+          "path": "sprites/light/obj.cloud.png",
+          "bytes": 214,
+          "sha256": "2d8b855d74949b0b4b8e372c718cfa63a72e337796b7346980547a254e78a8ed"
+        },
+        {
+          "path": "sprites/dark/obj.cloud.png",
+          "bytes": 220,
+          "sha256": "00e046f7432318e04a73705a85ae013b8a9c227a150ddf05dd11ee2acf123384"
+        },
+        {
+          "path": "sprites/light/obj.rain.png",
+          "bytes": 268,
+          "sha256": "d4898b0c488b2bab0a3d4170c02033dcc0a036d825d8784b2a46f65bd8dc3ccb"
+        },
+        {
+          "path": "sprites/dark/obj.rain.png",
+          "bytes": 271,
+          "sha256": "d1a0ac40702d77c6402fc502b18ac0dc8de03e03232d0763a5b47b993a8e9206"
+        },
+        {
+          "path": "sprites/light/obj.snow.png",
+          "bytes": 248,
+          "sha256": "26ae67ba8d54cbfd1e7947010c31190ea9ec7cba3f4369d606e3a01a779ce7ac"
+        },
+        {
+          "path": "sprites/dark/obj.snow.png",
+          "bytes": 251,
+          "sha256": "23fb0c10600f7fc5e04818716b1b02a95de94eda5c353b5815eec67078adb487"
+        },
+        {
+          "path": "sprites/light/obj.sun.png",
+          "bytes": 278,
+          "sha256": "00aefc58e04bc42592d6c27f00eee3543c01729848d2da30a1cc99892d81cac0"
+        },
+        {
+          "path": "sprites/dark/obj.sun.png",
+          "bytes": 283,
+          "sha256": "aaf18c54341e05b802883f9305e7b7faeb4d499823f27d2e5b94e2d807de03c5"
+        },
+        {
+          "path": "sprites/light/obj.umbrella.png",
+          "bytes": 311,
+          "sha256": "f8353983e92c14657ccc5813ede9df76c72fd30c23de421584cb95d059334eb1"
+        },
+        {
+          "path": "sprites/dark/obj.umbrella.png",
+          "bytes": 316,
+          "sha256": "b6b3e596398ead59c1d31357e579e8fb48ba7b312011151dbe5d655f6b727e27"
+        },
+        {
+          "path": "sprites/light/obj.wind.png",
+          "bytes": 288,
+          "sha256": "1875d5b93cdfd8e14209811a381443757614c664acf01aa3b09282004d082ceb"
+        },
+        {
+          "path": "sprites/dark/obj.wind.png",
+          "bytes": 290,
+          "sha256": "633d15709690b0ff89ed87eb03487c69158069506a7958b29088fe8141a3cbd2"
+        },
+        {
+          "path": "sprites/light/scene.park.png",
+          "bytes": 814,
+          "sha256": "0b34e62b5e229ceb9da8e50f40fb7af3c6ffe7025d7e694b824e5e9597f35296"
+        },
+        {
+          "path": "sprites/light/scene.park.anim.png",
+          "bytes": 1489,
+          "sha256": "77454eae4b493b002e6276c794f3b9b351c229446624fd8768cb07b83f8cf548"
+        },
+        {
+          "path": "sprites/dark/scene.park.png",
+          "bytes": 827,
+          "sha256": "efbea86d6509e6ef60252e36dd73dd5b8b77ae9b55e8d978bccf800b37b5ba6a"
+        },
+        {
+          "path": "sprites/dark/scene.park.anim.png",
+          "bytes": 1503,
+          "sha256": "9218866ba587c9856f5115ba22c4838d6e234b1046359fb830e12b9159f53efd"
+        }
+      ]
+    },
+    {
+      "id": "a1-16-jeden-wiele",
+      "lessonId": "a1-16-jeden-wiele",
+      "files": [
+        {
+          "path": "sprites/light/obj.bag.png",
+          "bytes": 197,
+          "sha256": "f8fd517c61b4d472b6723266d63483c9422797d68f9bfc8f9cc3d60f88d2bf0b"
+        },
+        {
+          "path": "sprites/dark/obj.bag.png",
+          "bytes": 197,
+          "sha256": "6d836a8b42e3d1d33a3d4d2c93bdac226ffabf27fe83839f5d4d61bcd6b2c10f"
+        },
+        {
+          "path": "sprites/light/obj.bags.png",
+          "bytes": 259,
+          "sha256": "1a10f98cd2fbb7fbbc707d1c683a4b1e3d8de96d401a02ce6bbb502125fd98dd"
+        },
+        {
+          "path": "sprites/dark/obj.bags.png",
+          "bytes": 265,
+          "sha256": "f4e5a299b76cd7ecf3e188d13238afb2cd9bb37d1c9c001c85d6afe164f78c91"
+        },
+        {
+          "path": "sprites/light/obj.child.png",
+          "bytes": 222,
+          "sha256": "4c36cf6835f6dc22f31e294f4f85d44950a000466807013d530abf19a80ce2a7"
+        },
+        {
+          "path": "sprites/dark/obj.child.png",
+          "bytes": 222,
+          "sha256": "3b1ceb2b4880506667c087c7f4c30e2ad3cfa9f1661f3e1532f735afedc7c80e"
+        },
+        {
+          "path": "sprites/light/obj.children.png",
+          "bytes": 350,
+          "sha256": "7946ec1bde5fe296f5221491cf8b09e04bbcc3f5506edda54424066ecab339b3"
+        },
+        {
+          "path": "sprites/dark/obj.children.png",
+          "bytes": 350,
+          "sha256": "b9042d49abf803d6f1b1df4cc9adec4687cba28f966b93677fa9c2decf8c58f8"
+        },
+        {
+          "path": "sprites/light/obj.ticket.png",
+          "bytes": 196,
+          "sha256": "7b54e1174a24936d992d8fb2f8ade424e3e7f2f51aee2a6ba943b3dbe96e9cb0"
+        },
+        {
+          "path": "sprites/dark/obj.ticket.png",
+          "bytes": 200,
+          "sha256": "8d1dd729f5cf90fb2b847ed4339fe884fec0f54aa121810452eddc9cc3384e61"
+        },
+        {
+          "path": "sprites/light/obj.tickets.png",
+          "bytes": 235,
+          "sha256": "0f85ecf8a396c8f115d10f5900d12234ae63e5ada614d5332422409bd80740e3"
+        },
+        {
+          "path": "sprites/dark/obj.tickets.png",
+          "bytes": 240,
+          "sha256": "169c32267ec53f728b348e2b3ac0b372a8e8a4aebb7b3387724915004ffd0a88"
+        },
+        {
+          "path": "sprites/light/scene.study-desk.png",
+          "bytes": 703,
+          "sha256": "09da5c0c5895050ad3c5ab6297dbd399d4b760e234287bfbbce0f6288bdbe87b"
+        },
+        {
+          "path": "sprites/dark/scene.study-desk.png",
+          "bytes": 710,
+          "sha256": "af03336ac9f676728b82b6ec30dedc7f74e01cd343efdd6fb8234d24f67a8b58"
+        }
+      ]
+    },
+    {
+      "id": "a1-17-ubrania",
+      "lessonId": "a1-17-ubrania",
+      "files": [
+        {
+          "path": "sprites/light/obj.jacket.png",
+          "bytes": 252,
+          "sha256": "24354fcb50279c62f24efcdf965b2ed18cd2586babccf67066ae66fdaa18e086"
+        },
+        {
+          "path": "sprites/dark/obj.jacket.png",
+          "bytes": 252,
+          "sha256": "458efd3ca643794a87bfc27e92763a95450bafcda713c4f1fb6e758195fbee5d"
+        },
+        {
+          "path": "sprites/light/obj.palette.png",
+          "bytes": 313,
+          "sha256": "493074410697aaaded5e20a252c37a580b8f98c49e4d94f2058efdc869a358f8"
+        },
+        {
+          "path": "sprites/dark/obj.palette.png",
+          "bytes": 313,
+          "sha256": "98807416fa82b911e90c3339ca110a46d4b2688c66d11849d20c55b630b69580"
+        },
+        {
+          "path": "sprites/light/obj.shirt.png",
+          "bytes": 239,
+          "sha256": "f092b641c3232921b0b2c8c419ae4e638d8af99c2c381895075814262c046461"
+        },
+        {
+          "path": "sprites/dark/obj.shirt.png",
+          "bytes": 240,
+          "sha256": "29544f5ee485712dd10869de1ec79da24c23cd3841badadd9f10fcdfb6464f3a"
+        },
+        {
+          "path": "sprites/light/obj.shoes.png",
+          "bytes": 221,
+          "sha256": "0b0bc8b5ecbde8ce5356bee5242a85f90ba003223576fa8081ee4a229ef3a394"
+        },
+        {
+          "path": "sprites/dark/obj.shoes.png",
+          "bytes": 228,
+          "sha256": "1b7c484a8bbb8a8da6da15fb7fbe275c4de312db198580fcdefa59bd96552add"
+        },
+        {
+          "path": "sprites/light/obj.size-tag.png",
+          "bytes": 214,
+          "sha256": "0ae04936fc1a2ca249c4f10ab21a496c6c1f5dbdfa7aaecd3c9b66ab6a22945e"
+        },
+        {
+          "path": "sprites/dark/obj.size-tag.png",
+          "bytes": 219,
+          "sha256": "4bd559705cdeb17719c20c464eb1d743b201a0ac8f25eb74ec0dccf7c2acf88b"
+        },
+        {
+          "path": "sprites/light/obj.trousers.png",
+          "bytes": 225,
+          "sha256": "43cfe3468efcd8abe298077d843d359f9cc912706c9c6f8a4d379d7c34193453"
+        },
+        {
+          "path": "sprites/dark/obj.trousers.png",
+          "bytes": 225,
+          "sha256": "180f4d304a00a94ec01e675803ea0b460525d9936f013bd3fb90bafe4185b998"
+        },
+        {
+          "path": "sprites/light/scene.clothes-shop.png",
+          "bytes": 734,
+          "sha256": "4105ae72c827d5e560b127610c16bfd9a9858b279e29942cf93b6325adeba85e"
+        },
+        {
+          "path": "sprites/dark/scene.clothes-shop.png",
+          "bytes": 740,
+          "sha256": "22bc1fabfc204eb2d703941ec7bec87ed1b797c2ab7c8fb599bf804460c83eec"
+        }
+      ]
+    },
+    {
+      "id": "a1-18-telefon-wifi",
+      "lessonId": "a1-18-telefon-wifi",
+      "files": [
+        {
+          "path": "sprites/light/obj.battery.png",
+          "bytes": 174,
+          "sha256": "765bf8dc9b8f3028226a3f3513a94ca437f3b84f46626613f0ee5e3288ade858"
+        },
+        {
+          "path": "sprites/dark/obj.battery.png",
+          "bytes": 177,
+          "sha256": "9e7b6e99c238b2f0d386f97cb73979eab043d34e242c70002d2ada08f1776bec"
+        },
+        {
+          "path": "sprites/light/obj.charger.png",
+          "bytes": 237,
+          "sha256": "747028e07b1b6437fdfb0e660b283c4aa8b62a9b4ad2c4760567c66e1b19edf7"
+        },
+        {
+          "path": "sprites/dark/obj.charger.png",
+          "bytes": 240,
+          "sha256": "c39c390073d347ec82458f0df68e975c0965303c52caa938d8e1912cb5067352"
+        },
+        {
+          "path": "sprites/light/obj.password.png",
+          "bytes": 235,
+          "sha256": "b158a35e46cefa75af8198c66f925df6f1d6358d41220bbd0c074b02f5644387"
+        },
+        {
+          "path": "sprites/dark/obj.password.png",
+          "bytes": 235,
+          "sha256": "fafc76f68f5108affe563b330f709d90b79feba18aa34d546d9dc1544e78567b"
+        },
+        {
+          "path": "sprites/light/obj.phone.png",
+          "bytes": 181,
+          "sha256": "18793459561c48cc865afaf90da7aa26d0c176a8b8dd29abbc3753740ef7dce5"
+        },
+        {
+          "path": "sprites/dark/obj.phone.png",
+          "bytes": 181,
+          "sha256": "91c4e56b63218b0df78b1361da2a92fa97e73a39df3a80de0662964a72e041ae"
+        },
+        {
+          "path": "sprites/light/obj.sim-card.png",
+          "bytes": 185,
+          "sha256": "7d3952a78eacf72ae0d6d6810c26499404b04de11a71fe983ec935c149b54b59"
+        },
+        {
+          "path": "sprites/dark/obj.sim-card.png",
+          "bytes": 185,
+          "sha256": "e0d94abeaa858938cb2fafd693bdf2fa9305852744d260190ded7f9823dba7e9"
+        },
+        {
+          "path": "sprites/light/obj.wifi.png",
+          "bytes": 298,
+          "sha256": "1a59dd98567630560d633efb88799d646ca7794e1b7f7c139fd3848f0f06ba96"
+        },
+        {
+          "path": "sprites/dark/obj.wifi.png",
+          "bytes": 299,
+          "sha256": "115b7d96bf2851d3bbfc3fab8225bd122e1fc03fb8c3c0337c0a0cd5e0d6c1b5"
+        },
+        {
+          "path": "sprites/light/scene.phone-shop.png",
+          "bytes": 783,
+          "sha256": "4f36ed90a80d44e3c44a0d76f8a91888047d7258c7fced6deaee887db350542f"
+        },
+        {
+          "path": "sprites/dark/scene.phone-shop.png",
+          "bytes": 790,
+          "sha256": "dc0d344fb2c01e3e76274fd24c5b74300456ba8a976efd3fcc6647ceeb24932c"
+        }
+      ]
+    },
+    {
+      "id": "a2-05-lotnisko",
+      "lessonId": "a2-05-lotnisko",
+      "files": [
+        {
+          "path": "sprites/light/obj.boarding-pass.png",
+          "bytes": 187,
+          "sha256": "b11841320b4d87432ad9d9a0e4302744112440df815752392968c6f5949cc3b3"
+        },
+        {
+          "path": "sprites/dark/obj.boarding-pass.png",
+          "bytes": 193,
+          "sha256": "d9be360de5612a3dd5d17ed73e001cee3ba257039afa81402e455f6ec6e807c9"
+        },
+        {
+          "path": "sprites/light/obj.passport.png",
+          "bytes": 159,
+          "sha256": "6e90b37814310aaa5eacf15d64bb39be13eb368d632b6c52c79cab5a92c919ed"
+        },
+        {
+          "path": "sprites/dark/obj.passport.png",
+          "bytes": 160,
+          "sha256": "d9d687494cbe9e6fdec47ae9d65870cb7810d8ec3f82988787ebaa2883b8b5b6"
+        },
+        {
+          "path": "sprites/light/obj.plane.png",
+          "bytes": 229,
+          "sha256": "916ec59d47c7dec4ce0fcd02d549fdc56708d11235ddd5d509d556deddb2b0f3"
+        },
+        {
+          "path": "sprites/light/obj.plane.anim.png",
+          "bytes": 347,
+          "sha256": "b85848aac0d747b1049fd611f055e4a6d1ca5da0c0eddc6d5469ebc197d76d61"
+        },
+        {
+          "path": "sprites/dark/obj.plane.png",
+          "bytes": 235,
+          "sha256": "775adb6ac491fc63e2997127f111ed079ae7dd64d9f735253c0b6fe9665e146d"
+        },
+        {
+          "path": "sprites/dark/obj.plane.anim.png",
+          "bytes": 358,
+          "sha256": "c765b1e3b2995454ac9bdcf0239d3598ff3187bc29b6af39a428f83b22c01a98"
+        },
+        {
+          "path": "sprites/light/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "b29fb74ad8b3db8c9ca3b822d9e56181cbbcba3fe1b55fafb69f1da0a93c5c35"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "7d99195e25a6e5f126e235338c05f34076cd7e4167322e0ecce98a4d8d8be600"
+        },
+        {
+          "path": "sprites/light/place.gate.png",
+          "bytes": 212,
+          "sha256": "595b44cf74380f78cc1a98c37c6470265e7a3673ac3e23c37d913208e7cca864"
+        },
+        {
+          "path": "sprites/dark/place.gate.png",
+          "bytes": 212,
+          "sha256": "6ed16340c8588347bacfab0b8cbf4256d3585c18af804443dc800102fafb3697"
+        },
+        {
+          "path": "sprites/light/place.security.png",
+          "bytes": 183,
+          "sha256": "bcc643ecb06e1c196d04bd1fbeb1f53c46e90bc4358fa36def45fadfcd5277ca"
+        },
+        {
+          "path": "sprites/dark/place.security.png",
+          "bytes": 183,
+          "sha256": "6fd7d179b8e6115bc09d9d3849a1c602ffa4513f3d970ca55e333205c41551c9"
+        },
+        {
+          "path": "sprites/light/scene.airport.png",
+          "bytes": 1027,
+          "sha256": "aca1d7cd8ffe1f2bb9deedbf830e2132fbdb8ff061b04967c5b34f606d4ba8a8"
+        },
+        {
+          "path": "sprites/light/scene.airport.anim.png",
+          "bytes": 1863,
+          "sha256": "13bc9c397c0d9e97e50e0f1c3b10d6430c0b05782473f62061e4813420bc7965"
+        },
+        {
+          "path": "sprites/dark/scene.airport.png",
+          "bytes": 1035,
+          "sha256": "20aadde5400f68430063bbca11b83f7ceda89daf3371b8aeb1fb18226a6ab30d"
+        },
+        {
+          "path": "sprites/dark/scene.airport.anim.png",
+          "bytes": 1875,
+          "sha256": "c0a18522a54876b0fc5e0c5d05db2efbd1b5daa3182e57684105861aa2f671e1"
+        }
+      ]
+    },
+    {
+      "id": "a2-20-kontrola",
+      "lessonId": "a2-20-kontrola",
+      "files": [
+        {
+          "path": "sprites/light/obj.belt.png",
+          "bytes": 216,
+          "sha256": "a6b114ac058c702f89f955564cedf6ca090a74917a0ca839b5c32c71b49da393"
+        },
+        {
+          "path": "sprites/dark/obj.belt.png",
+          "bytes": 216,
+          "sha256": "b1a72c17b0ae4ca48de054c8c731c2e629f1ecc5197653793f1a814d2c37485f"
+        },
+        {
+          "path": "sprites/light/obj.boarding-pass.png",
+          "bytes": 187,
+          "sha256": "b11841320b4d87432ad9d9a0e4302744112440df815752392968c6f5949cc3b3"
+        },
+        {
+          "path": "sprites/dark/obj.boarding-pass.png",
+          "bytes": 193,
+          "sha256": "d9be360de5612a3dd5d17ed73e001cee3ba257039afa81402e455f6ec6e807c9"
+        },
+        {
+          "path": "sprites/light/obj.bottle.png",
+          "bytes": 198,
+          "sha256": "bab67d985b0e4589e72a65e72e16a51e6aace06a98fabf191236c72ea3c9e052"
+        },
+        {
+          "path": "sprites/dark/obj.bottle.png",
+          "bytes": 202,
+          "sha256": "b9c72e369c52095db74f4900b224e9c2cd9c39760cbf70cd7dcaae8b2559581b"
+        },
+        {
+          "path": "sprites/light/obj.laptop.png",
+          "bytes": 207,
+          "sha256": "70b9914cabc0b64d569cf1b6f5122971c3f4216a414b6a0f6315159b19fbeed3"
+        },
+        {
+          "path": "sprites/dark/obj.laptop.png",
+          "bytes": 214,
+          "sha256": "4ad0abfef16e3c40e569de1d6e9c82fef1c8f6961ae27adad72ef0d602c46970"
+        },
+        {
+          "path": "sprites/light/obj.tray.png",
+          "bytes": 216,
+          "sha256": "33c7a5298e9603994f4c54cc009de78b71bab3f52ce10c7e07aae97e27eea340"
+        },
+        {
+          "path": "sprites/dark/obj.tray.png",
+          "bytes": 221,
+          "sha256": "98e6d40b82cce71b32b3f1631e1add3da4cc0228ef556166433f1567e7a284fb"
+        },
+        {
+          "path": "sprites/light/place.gate.png",
+          "bytes": 212,
+          "sha256": "595b44cf74380f78cc1a98c37c6470265e7a3673ac3e23c37d913208e7cca864"
+        },
+        {
+          "path": "sprites/dark/place.gate.png",
+          "bytes": 212,
+          "sha256": "6ed16340c8588347bacfab0b8cbf4256d3585c18af804443dc800102fafb3697"
+        },
+        {
+          "path": "sprites/light/scene.airport.png",
+          "bytes": 1027,
+          "sha256": "aca1d7cd8ffe1f2bb9deedbf830e2132fbdb8ff061b04967c5b34f606d4ba8a8"
+        },
+        {
+          "path": "sprites/light/scene.airport.anim.png",
+          "bytes": 1863,
+          "sha256": "13bc9c397c0d9e97e50e0f1c3b10d6430c0b05782473f62061e4813420bc7965"
+        },
+        {
+          "path": "sprites/dark/scene.airport.png",
+          "bytes": 1035,
+          "sha256": "20aadde5400f68430063bbca11b83f7ceda89daf3371b8aeb1fb18226a6ab30d"
+        },
+        {
+          "path": "sprites/dark/scene.airport.anim.png",
+          "bytes": 1875,
+          "sha256": "c0a18522a54876b0fc5e0c5d05db2efbd1b5daa3182e57684105861aa2f671e1"
+        }
+      ]
+    },
+    {
+      "id": "a2-21-samolot",
+      "lessonId": "a2-21-samolot",
+      "files": [
+        {
+          "path": "sprites/light/obj.blanket.png",
+          "bytes": 186,
+          "sha256": "f4322227835521f78bfecea18188073a5982b8cf69dd668a5f46bdf68b271311"
+        },
+        {
+          "path": "sprites/dark/obj.blanket.png",
+          "bytes": 189,
+          "sha256": "43a8add6b95f88cfadbf453066b6af44f6ef2b6ab332c255fd8f8521acac4c7a"
+        },
+        {
+          "path": "sprites/light/obj.seat.png",
+          "bytes": 199,
+          "sha256": "5dce69dbdb9daf45a7f7bb8cbfe470b7acc42671930d5560dfb3fb1048ff0e87"
+        },
+        {
+          "path": "sprites/dark/obj.seat.png",
+          "bytes": 199,
+          "sha256": "cf83095a59f541f2abee4c122a4596bd71930fbcc9b11a153c4b5205b823e688"
+        },
+        {
+          "path": "sprites/light/obj.seat-belt.png",
+          "bytes": 226,
+          "sha256": "c05046fa0ff4ae745c3ff9a7a8de568f576947b8fdce60ac7cf3feab181f5804"
+        },
+        {
+          "path": "sprites/dark/obj.seat-belt.png",
+          "bytes": 226,
+          "sha256": "33a22b44a43ce831149fbc1cd313f13c33548c43f66bb468e2117646d43f9f48"
+        },
+        {
+          "path": "sprites/light/obj.water.png",
+          "bytes": 195,
+          "sha256": "111b89b45e21ec11bc391dba6dbc85acc1bb289af58c0cfa7c781b3cc0e06b1c"
+        },
+        {
+          "path": "sprites/light/obj.water.anim.png",
+          "bytes": 333,
+          "sha256": "61a4f87b54f379da0253aca1c71ed1bcdd45d2552ddba6dadcfccf3d4751ec89"
+        },
+        {
+          "path": "sprites/dark/obj.water.png",
+          "bytes": 200,
+          "sha256": "3c9327257290ef6395046502b17707897bc749a325ec6950de7d702e23714562"
+        },
+        {
+          "path": "sprites/dark/obj.water.anim.png",
+          "bytes": 337,
+          "sha256": "7602fdcc30572d138ace0e1d53f60165556c49199ee432576a15568e172d314a"
+        },
+        {
+          "path": "sprites/light/obj.window.png",
+          "bytes": 221,
+          "sha256": "2b2c3f0ec6badc034ac57bc4104209482bee557a78813f092eb833655acf288b"
+        },
+        {
+          "path": "sprites/dark/obj.window.png",
+          "bytes": 225,
+          "sha256": "d647ccef3636d6be5a14bdfdadf97fc6c1dd26abbefad820a35b8142dd0f2c9e"
+        },
+        {
+          "path": "sprites/light/place.toilet.png",
+          "bytes": 204,
+          "sha256": "994d103a94e894db669e7d4f474546aaaf72ec73d2dbf7d1e2ad7f76a93b28d2"
+        },
+        {
+          "path": "sprites/dark/place.toilet.png",
+          "bytes": 214,
+          "sha256": "06a1136c063128ce94b123e28c365bd5057a9a63a3d8198f544d2e21a7b68c96"
+        },
+        {
+          "path": "sprites/light/scene.plane-cabin.png",
+          "bytes": 649,
+          "sha256": "c435ff527a33df93519a7f978f57b15ab5213590f9b550a19b19adc4083f0735"
+        },
+        {
+          "path": "sprites/dark/scene.plane-cabin.png",
+          "bytes": 666,
+          "sha256": "d7df65ce98db92880b4003ad56314dbe665c81ea340bbf4c4bdeb4a90f119a67"
+        }
+      ]
+    },
+    {
+      "id": "a2-22-pytania",
+      "lessonId": "a2-22-pytania",
+      "files": [
+        {
+          "path": "sprites/light/obj.answer.png",
+          "bytes": 220,
+          "sha256": "3770c6be191811f8bc6a6ef6282aab6fef9010d4520f256e3d6cf331b2667018"
+        },
+        {
+          "path": "sprites/dark/obj.answer.png",
+          "bytes": 224,
+          "sha256": "82c6dd72d87fd71cf8c6be4593a8c8b630eb63cf87833ed7f37893f0792ab62d"
+        },
+        {
+          "path": "sprites/light/obj.help.png",
+          "bytes": 269,
+          "sha256": "ec15dafec7c4875b7732716463a5624aa87362887e63ffe5233696ee1a5b93a3"
+        },
+        {
+          "path": "sprites/dark/obj.help.png",
+          "bytes": 269,
+          "sha256": "e8745f9c5dcf704126ae60e0f9bb4e393b5e751225420d85891dba368fbdff47"
+        },
+        {
+          "path": "sprites/light/obj.question.png",
+          "bytes": 266,
+          "sha256": "19c5db3be46a274260cbf503e34ca0bb975593e10a07188650bcd483e24dd949"
+        },
+        {
+          "path": "sprites/dark/obj.question.png",
+          "bytes": 274,
+          "sha256": "0a516842ebf0811f4d4510fda94fd176b9b4ef6482358670b4c51cc7ea07d56f"
+        },
+        {
+          "path": "sprites/light/obj.sign-closed.png",
+          "bytes": 188,
+          "sha256": "0a6552966040cd56ca7c1650220550514a9662805a7a27a9c46da5c71fcb48d5"
+        },
+        {
+          "path": "sprites/dark/obj.sign-closed.png",
+          "bytes": 196,
+          "sha256": "175395d99abefb50063f468dc36dc4bc0954f6e9b367f10d3b8df6073c70f585"
+        },
+        {
+          "path": "sprites/light/obj.sign-open.png",
+          "bytes": 224,
+          "sha256": "d4d4a91489a4254a1bb329ce0f434c6dd06bf53e1e9f59b535e100a171d7add2"
+        },
+        {
+          "path": "sprites/dark/obj.sign-open.png",
+          "bytes": 231,
+          "sha256": "d1fdf9e58ff2137d0feadea68035d1d01ac0da1e30234254121ffb2af16775e8"
+        },
+        {
+          "path": "sprites/light/place.toilet.png",
+          "bytes": 204,
+          "sha256": "994d103a94e894db669e7d4f474546aaaf72ec73d2dbf7d1e2ad7f76a93b28d2"
+        },
+        {
+          "path": "sprites/dark/place.toilet.png",
+          "bytes": 214,
+          "sha256": "06a1136c063128ce94b123e28c365bd5057a9a63a3d8198f544d2e21a7b68c96"
+        },
+        {
+          "path": "sprites/light/scene.study-desk.png",
+          "bytes": 703,
+          "sha256": "09da5c0c5895050ad3c5ab6297dbd399d4b760e234287bfbbce0f6288bdbe87b"
+        },
+        {
+          "path": "sprites/dark/scene.study-desk.png",
+          "bytes": 710,
+          "sha256": "af03336ac9f676728b82b6ec30dedc7f74e01cd343efdd6fb8234d24f67a8b58"
+        }
+      ]
+    },
+    {
+      "id": "a2-23-hotel",
+      "lessonId": "a2-23-hotel",
+      "files": [
+        {
+          "path": "sprites/light/obj.breakfast.png",
+          "bytes": 267,
+          "sha256": "c3094d6075a4534f32ff186a4d6c89d662db305e29f6c336938e42a8cbf94d8e"
+        },
+        {
+          "path": "sprites/dark/obj.breakfast.png",
+          "bytes": 272,
+          "sha256": "c888c342801169c43ff1f0bb0a8020eba0492eda6a8d3fc98290cc13939802dd"
+        },
+        {
+          "path": "sprites/light/obj.key.png",
+          "bytes": 242,
+          "sha256": "7d233cb4245f6322ca53fc6e42b4f356f203ec36ddedc4487a23f51998b7f75b"
+        },
+        {
+          "path": "sprites/dark/obj.key.png",
+          "bytes": 247,
+          "sha256": "d5bd02b2e0a7a29bcb40919fad26bd88aa8bfd7de596ea6aa6740c640d883fa2"
+        },
+        {
+          "path": "sprites/light/obj.lift.png",
+          "bytes": 197,
+          "sha256": "bea09160664aef2301ed6e6a4b9fc1d8f4d913bbb28ff541bc777a28ec41605a"
+        },
+        {
+          "path": "sprites/dark/obj.lift.png",
+          "bytes": 201,
+          "sha256": "fffcb99b02ccd5f6bb491d6d282607b12838cbb2e645fd44ac3412efdb96b1cb"
+        },
+        {
+          "path": "sprites/light/obj.passport.png",
+          "bytes": 159,
+          "sha256": "6e90b37814310aaa5eacf15d64bb39be13eb368d632b6c52c79cab5a92c919ed"
+        },
+        {
+          "path": "sprites/dark/obj.passport.png",
+          "bytes": 160,
+          "sha256": "d9d687494cbe9e6fdec47ae9d65870cb7810d8ec3f82988787ebaa2883b8b5b6"
+        },
+        {
+          "path": "sprites/light/obj.reservation.png",
+          "bytes": 251,
+          "sha256": "1a3d8fb69b421fa98ac35962c014124a59720a32fe4294ae0e296fa23ba6e424"
+        },
+        {
+          "path": "sprites/dark/obj.reservation.png",
+          "bytes": 254,
+          "sha256": "d9684e9c3d4b094e9a99b4e1bcfdb9ff92de5d73b9a443fd3d894bb879c0bdd7"
+        },
+        {
+          "path": "sprites/light/place.hotel-room.png",
+          "bytes": 268,
+          "sha256": "555bc7b6b7ddded2cfb47537fc9b37a150468c36a6f60c5d469d44064c4d35ea"
+        },
+        {
+          "path": "sprites/dark/place.hotel-room.png",
+          "bytes": 275,
+          "sha256": "5580f50d0722e15592d062a2856f27eeaf982ea6ae1566226dba3050e9222302"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.png",
+          "bytes": 860,
+          "sha256": "8e90a99ce7b324c413df6dfdaef1e788491eb095ecc7893a02c575f53891918b"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.anim.png",
+          "bytes": 1470,
+          "sha256": "e4b596091e99f2d9f0b17c65d0aa0af4b04be3fe244cff2cb7b02870a01aab45"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.png",
+          "bytes": 866,
+          "sha256": "6cb8ce52273388b0e498b36c8d567512d6127c961193e616db256b56fcb86987"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.anim.png",
+          "bytes": 1482,
+          "sha256": "866f75d52c9efa081c0b64fa5ad7d56ded6e54af999b7963b74aeabf818c9f51"
+        }
+      ]
+    },
+    {
+      "id": "a2-24-problem-w-pokoju",
+      "lessonId": "a2-24-problem-w-pokoju",
+      "files": [
+        {
+          "path": "sprites/light/obj.heating.png",
+          "bytes": 248,
+          "sha256": "cd3e476931249bc6fdf1299f78fe1ff0495eb82bab779adf8a81e4823566effb"
+        },
+        {
+          "path": "sprites/dark/obj.heating.png",
+          "bytes": 252,
+          "sha256": "c5798a75eccec06b0a1460553444c356067fc8b65b2bc63b9a813b9c3b04f089"
+        },
+        {
+          "path": "sprites/light/obj.key.png",
+          "bytes": 242,
+          "sha256": "7d233cb4245f6322ca53fc6e42b4f356f203ec36ddedc4487a23f51998b7f75b"
+        },
+        {
+          "path": "sprites/dark/obj.key.png",
+          "bytes": 247,
+          "sha256": "d5bd02b2e0a7a29bcb40919fad26bd88aa8bfd7de596ea6aa6740c640d883fa2"
+        },
+        {
+          "path": "sprites/light/obj.shower.png",
+          "bytes": 283,
+          "sha256": "d96ec9112f3712af82b1b851f8463877959db1bf359e4578a9e1c87f26225aba"
+        },
+        {
+          "path": "sprites/dark/obj.shower.png",
+          "bytes": 286,
+          "sha256": "247a6b182892335add2f20fb55bfab3412a9dc582d5e3d00c64cade1e83627f2"
+        },
+        {
+          "path": "sprites/light/obj.towel.png",
+          "bytes": 192,
+          "sha256": "cf3f7f9d6abd3c49f2ef84b3e8cf538bf1010b4e0ee8ddfeb3cd5263eeb5fc0c"
+        },
+        {
+          "path": "sprites/dark/obj.towel.png",
+          "bytes": 196,
+          "sha256": "bdad3dc5b9635fff1d8fe385635adc6cb437b263e52cfb65f101d880eec24096"
+        },
+        {
+          "path": "sprites/light/obj.wifi.png",
+          "bytes": 298,
+          "sha256": "1a59dd98567630560d633efb88799d646ca7794e1b7f7c139fd3848f0f06ba96"
+        },
+        {
+          "path": "sprites/dark/obj.wifi.png",
+          "bytes": 299,
+          "sha256": "115b7d96bf2851d3bbfc3fab8225bd122e1fc03fb8c3c0337c0a0cd5e0d6c1b5"
+        },
+        {
+          "path": "sprites/light/obj.window.png",
+          "bytes": 221,
+          "sha256": "2b2c3f0ec6badc034ac57bc4104209482bee557a78813f092eb833655acf288b"
+        },
+        {
+          "path": "sprites/dark/obj.window.png",
+          "bytes": 225,
+          "sha256": "d647ccef3636d6be5a14bdfdadf97fc6c1dd26abbefad820a35b8142dd0f2c9e"
+        },
+        {
+          "path": "sprites/light/scene.hotel-room.png",
+          "bytes": 704,
+          "sha256": "9b530e1d11a889dd6b61c977853286fc9f050ba38555ce39c82d9d568179b60f"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-room.png",
+          "bytes": 724,
+          "sha256": "cb9ced48839e825f2146fc452c39f5fa192562a91f0f54f0c04ad4f720224ca9"
+        }
+      ]
+    },
+    {
+      "id": "a2-25-stopniowanie",
+      "lessonId": "a2-25-stopniowanie",
+      "files": [
+        {
+          "path": "sprites/light/obj.face-happy.png",
+          "bytes": 269,
+          "sha256": "987e663f5b1eb00b6c6ab18b7a466504a7827929a0a88c5fed87ae43fae8ac23"
+        },
+        {
+          "path": "sprites/dark/obj.face-happy.png",
+          "bytes": 280,
+          "sha256": "ee9429706d74e4aa603bf806d9a221a030db84725c0d81cc72e802317041083f"
+        },
+        {
+          "path": "sprites/light/obj.face-sad.png",
+          "bytes": 311,
+          "sha256": "151c5c8591f7cbe45f61f0fafc5fccd260b63eea72ce42cf603a21fb67965c7d"
+        },
+        {
+          "path": "sprites/dark/obj.face-sad.png",
+          "bytes": 317,
+          "sha256": "c496f1b9f31fe12aedd44921a3e42c92178263d192a88cd44ee32234c46909df"
+        },
+        {
+          "path": "sprites/light/obj.price-high.png",
+          "bytes": 224,
+          "sha256": "0d5aa57dbcda182dbfd83d423e64c6b49a954893bfdd0701e3a0d0bdab6c5956"
+        },
+        {
+          "path": "sprites/dark/obj.price-high.png",
+          "bytes": 224,
+          "sha256": "5bb078b2eb5c8dc332013504f2a3073ab61b9602f8c08d1cb3c0fe2753b4c6f3"
+        },
+        {
+          "path": "sprites/light/obj.price-low.png",
+          "bytes": 238,
+          "sha256": "0233b34303fc5fc09be5a198acaf439275dbf6eeafa5b1d9d55825936379177f"
+        },
+        {
+          "path": "sprites/dark/obj.price-low.png",
+          "bytes": 238,
+          "sha256": "b6755254e7b7a79fb00f3100fd3d50ae5ed4b6578c1818bcc09a0ce6919e4596"
+        },
+        {
+          "path": "sprites/light/obj.size-big.png",
+          "bytes": 237,
+          "sha256": "0e0b1dc1a8427fe1d2b689eff91a8c1925d775a93d8e5a73870071abc404258b"
+        },
+        {
+          "path": "sprites/dark/obj.size-big.png",
+          "bytes": 238,
+          "sha256": "1f7c63485a34c507bbc0735984e6e6820990d3907346ca76b4c028fe77af6500"
+        },
+        {
+          "path": "sprites/light/obj.size-small.png",
+          "bytes": 183,
+          "sha256": "86f1447f3c54d21e41b972a25e198e185a68c46d173aed8ad364e7537a6e217f"
+        },
+        {
+          "path": "sprites/dark/obj.size-small.png",
+          "bytes": 183,
+          "sha256": "3c54bc985dc6b89aaa7dd80c162073a35ad6071d18f63349a2777dd828934c1d"
+        },
+        {
+          "path": "sprites/light/scene.study-desk.png",
+          "bytes": 703,
+          "sha256": "09da5c0c5895050ad3c5ab6297dbd399d4b760e234287bfbbce0f6288bdbe87b"
+        },
+        {
+          "path": "sprites/dark/scene.study-desk.png",
+          "bytes": 710,
+          "sha256": "af03336ac9f676728b82b6ec30dedc7f74e01cd343efdd6fb8234d24f67a8b58"
+        }
+      ]
+    },
+    {
+      "id": "a2-26-taksowka",
+      "lessonId": "a2-26-taksowka",
+      "files": [
+        {
+          "path": "sprites/light/obj.address.png",
+          "bytes": 318,
+          "sha256": "1ab4b845e03349bbab2c7ef8532dab90c2097e442b1367f97fadfd989a1f8b63"
+        },
+        {
+          "path": "sprites/dark/obj.address.png",
+          "bytes": 325,
+          "sha256": "25df137e58eeb1cd01baa845c400f11a108e7408d818e6611c8e60180f87c056"
+        },
+        {
+          "path": "sprites/light/obj.driver.png",
+          "bytes": 299,
+          "sha256": "334bc4457eeba6425e5c8a295f435f1dde1848bb26b39c1f50591fbe96cfd3c5"
+        },
+        {
+          "path": "sprites/dark/obj.driver.png",
+          "bytes": 299,
+          "sha256": "69c43bb0af8d74c0e2b632d5b219964932faf45002933ac5670e535415b640d2"
+        },
+        {
+          "path": "sprites/light/obj.meter.png",
+          "bytes": 173,
+          "sha256": "856d4a0166976da865140ec2478cfd33326c1d7e1a9886f029e08e2ef1f4e746"
+        },
+        {
+          "path": "sprites/dark/obj.meter.png",
+          "bytes": 173,
+          "sha256": "6992865bf28cd77b86b3141d43827ab0706ef8bf800bead213e98351ccf0e1e6"
+        },
+        {
+          "path": "sprites/light/obj.receipt.png",
+          "bytes": 161,
+          "sha256": "9b86441f7b197c1407c0b69b1df1b8a2506f606e86cf2eaba3f72e9681093818"
+        },
+        {
+          "path": "sprites/dark/obj.receipt.png",
+          "bytes": 164,
+          "sha256": "902db4139ee0feaeec861be7b865a128e968c0bfe3b1f8314f9b5aeb595b3ebd"
+        },
+        {
+          "path": "sprites/light/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "b29fb74ad8b3db8c9ca3b822d9e56181cbbcba3fe1b55fafb69f1da0a93c5c35"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "7d99195e25a6e5f126e235338c05f34076cd7e4167322e0ecce98a4d8d8be600"
+        },
+        {
+          "path": "sprites/light/obj.taxi.png",
+          "bytes": 298,
+          "sha256": "d1bcc723d70e2936c81bbe8d5b33c45d3e25294db01cafd9269d1b7715832ba8"
+        },
+        {
+          "path": "sprites/dark/obj.taxi.png",
+          "bytes": 302,
+          "sha256": "c4426b2461f665f7423426a47fdeffcc7dc46424d74f94ee7bd115d95832a701"
+        },
+        {
+          "path": "sprites/light/scene.taxi.png",
+          "bytes": 904,
+          "sha256": "abff2cd09da4cb885d849a6f68826c6bef68c098defb3a9994d481aa1cfa740c"
+        },
+        {
+          "path": "sprites/dark/scene.taxi.png",
+          "bytes": 910,
+          "sha256": "efdb37ace5d52fbfe0ffd2a84c668fb9812a8fc2a5af9608fbe7f1126fdf02a7"
+        }
+      ]
+    },
+    {
+      "id": "a2-27-autobus",
+      "lessonId": "a2-27-autobus",
+      "files": [
+        {
+          "path": "sprites/light/obj.bus.png",
+          "bytes": 252,
+          "sha256": "b5cdbf53c437fa0d24c3a2b4e984da87f10d97f4233806f20b829a3f168eb77f"
+        },
+        {
+          "path": "sprites/dark/obj.bus.png",
+          "bytes": 259,
+          "sha256": "5a115ad20a529c0ddefb401de05c669b98f867a59b4d2324b659eb44fa5c55bd"
+        },
+        {
+          "path": "sprites/light/obj.coin.png",
+          "bytes": 285,
+          "sha256": "0f20441515bdeed8e2c8309b112b5cae669a1f341e057d850b9b75ec5505420b"
+        },
+        {
+          "path": "sprites/dark/obj.coin.png",
+          "bytes": 289,
+          "sha256": "9ad71bd574e7af7887ce5978b8c26976e4c38341953d8d83709a88611bcd056a"
+        },
+        {
+          "path": "sprites/light/obj.driver.png",
+          "bytes": 299,
+          "sha256": "334bc4457eeba6425e5c8a295f435f1dde1848bb26b39c1f50591fbe96cfd3c5"
+        },
+        {
+          "path": "sprites/dark/obj.driver.png",
+          "bytes": 299,
+          "sha256": "69c43bb0af8d74c0e2b632d5b219964932faf45002933ac5670e535415b640d2"
+        },
+        {
+          "path": "sprites/light/obj.ticket.png",
+          "bytes": 196,
+          "sha256": "7b54e1174a24936d992d8fb2f8ade424e3e7f2f51aee2a6ba943b3dbe96e9cb0"
+        },
+        {
+          "path": "sprites/dark/obj.ticket.png",
+          "bytes": 200,
+          "sha256": "8d1dd729f5cf90fb2b847ed4339fe884fec0f54aa121810452eddc9cc3384e61"
+        },
+        {
+          "path": "sprites/light/obj.timetable.png",
+          "bytes": 204,
+          "sha256": "905e261b75b2d429864c6d76e2a6f2c468e2ea23d37f05b7364bf08d49b7c24c"
+        },
+        {
+          "path": "sprites/dark/obj.timetable.png",
+          "bytes": 208,
+          "sha256": "cb42bc2f84c002e4b51c47879dfb1e4397af16b8a8f2d4631fed6fcc4bee0d48"
+        },
+        {
+          "path": "sprites/light/place.bus-stop.png",
+          "bytes": 264,
+          "sha256": "d12fb2d5be44c5b60c70c3cb1d771f77fdcf091d81d96882edf796b54211c38e"
+        },
+        {
+          "path": "sprites/dark/place.bus-stop.png",
+          "bytes": 266,
+          "sha256": "902e86dd93f231cd7cd7ffdf9cce525ec970221fe29ddd7cee9c67ac1ccba2bc"
+        },
+        {
+          "path": "sprites/light/scene.bus-stop.png",
+          "bytes": 959,
+          "sha256": "4f35e0a9fd73dc23684dab40c03b500809824f20a74e273bb06999d1e6d04dc2"
+        },
+        {
+          "path": "sprites/light/scene.bus-stop.anim.png",
+          "bytes": 1919,
+          "sha256": "d568f6d3080ee7a25ace690caaf8f173daffaa6310c1d12216ef8e3cd449325a"
+        },
+        {
+          "path": "sprites/dark/scene.bus-stop.png",
+          "bytes": 971,
+          "sha256": "d85f04306a5242ae5f22d7165a5aba884fe5dcda579be832f87addc2d48daed1"
+        },
+        {
+          "path": "sprites/dark/scene.bus-stop.anim.png",
+          "bytes": 1931,
+          "sha256": "540eb5813493a607a1e2f3fcf1d274e76b2f4507f79877dfbe0c471b5aee448d"
+        }
+      ]
+    },
+    {
+      "id": "a2-28-dworzec",
+      "lessonId": "a2-28-dworzec",
+      "files": [
+        {
+          "path": "sprites/light/obj.seat.png",
+          "bytes": 199,
+          "sha256": "5dce69dbdb9daf45a7f7bb8cbfe470b7acc42671930d5560dfb3fb1048ff0e87"
+        },
+        {
+          "path": "sprites/dark/obj.seat.png",
+          "bytes": 199,
+          "sha256": "cf83095a59f541f2abee4c122a4596bd71930fbcc9b11a153c4b5205b823e688"
+        },
+        {
+          "path": "sprites/light/obj.ticket.png",
+          "bytes": 196,
+          "sha256": "7b54e1174a24936d992d8fb2f8ade424e3e7f2f51aee2a6ba943b3dbe96e9cb0"
+        },
+        {
+          "path": "sprites/dark/obj.ticket.png",
+          "bytes": 200,
+          "sha256": "8d1dd729f5cf90fb2b847ed4339fe884fec0f54aa121810452eddc9cc3384e61"
+        },
+        {
+          "path": "sprites/light/obj.timetable.png",
+          "bytes": 204,
+          "sha256": "905e261b75b2d429864c6d76e2a6f2c468e2ea23d37f05b7364bf08d49b7c24c"
+        },
+        {
+          "path": "sprites/dark/obj.timetable.png",
+          "bytes": 208,
+          "sha256": "cb42bc2f84c002e4b51c47879dfb1e4397af16b8a8f2d4631fed6fcc4bee0d48"
+        },
+        {
+          "path": "sprites/light/obj.train.png",
+          "bytes": 229,
+          "sha256": "d6740e108becaef040d82f81107226559df9dc8d5629bcad5926ef73660683b5"
+        },
+        {
+          "path": "sprites/dark/obj.train.png",
+          "bytes": 233,
+          "sha256": "4270d847e1d9addf000a51eddcf466120cddbbca95f547c3d664cfb3cde2d224"
+        },
+        {
+          "path": "sprites/light/place.platform.png",
+          "bytes": 241,
+          "sha256": "dea4105f6944260867004dd2e4e258605a9a850344434f7cef5d5743d8bb15e1"
+        },
+        {
+          "path": "sprites/dark/place.platform.png",
+          "bytes": 245,
+          "sha256": "18a8d607e3672aff5965ea36bb0315d9c9cefe02f3dfe21aa01f88e90a66d121"
+        },
+        {
+          "path": "sprites/light/place.ticket-office.png",
+          "bytes": 230,
+          "sha256": "a1c566eae7be399bbf928ae03c77ceec2ae65d76d3eaf12b68ab8fdff795cf50"
+        },
+        {
+          "path": "sprites/dark/place.ticket-office.png",
+          "bytes": 236,
+          "sha256": "c794de709b0478b4178b19a7420e76e754e1e2536d8d5b7b96dbd448667a2da2"
+        },
+        {
+          "path": "sprites/light/scene.station.png",
+          "bytes": 940,
+          "sha256": "c80fec421bd59bdffe559aa957a9c79afa1a14d5f58fc226f6cb13fb3d59f276"
+        },
+        {
+          "path": "sprites/light/scene.station.anim.png",
+          "bytes": 1763,
+          "sha256": "4708633aaf385bac8fb9f77a0913ccc91d58f5e2d905a0931143ea0865a2539c"
+        },
+        {
+          "path": "sprites/dark/scene.station.png",
+          "bytes": 945,
+          "sha256": "300c3196055c3e4171b26fb222e2bf66077f63d7ad9654971e2ad6a2fa9a4eb0"
+        },
+        {
+          "path": "sprites/dark/scene.station.anim.png",
+          "bytes": 1769,
+          "sha256": "f897f39b7e652a2094c299eb31dc7ad34200d0ab31b78e030512431f065c454b"
+        }
+      ]
+    },
+    {
+      "id": "a2-09-restauracja",
+      "lessonId": "a2-09-restauracja",
+      "files": [
+        {
+          "path": "sprites/light/obj.bill.png",
+          "bytes": 162,
+          "sha256": "5eaa743a17c183e45a88bc1805488074be606002049b3dc7ce39004c543b9243"
+        },
+        {
+          "path": "sprites/dark/obj.bill.png",
+          "bytes": 165,
+          "sha256": "21ae240ea2e4cb375fc52652c8d99a9477ff63dadf140b9d1874ef24a0451145"
+        },
+        {
+          "path": "sprites/light/obj.chicken.png",
+          "bytes": 317,
+          "sha256": "9be1e43170a51a966a3f7728ba884a3b1a85f5fb1f9ae5a81a0c0c922ff56473"
+        },
+        {
+          "path": "sprites/dark/obj.chicken.png",
+          "bytes": 322,
+          "sha256": "8eb6c630f7a76e74f2045cd966db86623327861456e7ea0932608a02810bd88e"
+        },
+        {
+          "path": "sprites/light/obj.menu.png",
+          "bytes": 160,
+          "sha256": "e393dd0b1e04ffd8c24ab8646f46e1fa38b3ba9cfcba3f344e46907e414375e8"
+        },
+        {
+          "path": "sprites/dark/obj.menu.png",
+          "bytes": 160,
+          "sha256": "88808537ea40ab0cba1f704690981dd094773ed1306dffe078a25b0f380d2751"
+        },
+        {
+          "path": "sprites/light/obj.soup.png",
+          "bytes": 304,
+          "sha256": "9b238c41adeaee4771d10dd8ad159861ee59a95f77cdd20590e4001c8d84e4ec"
+        },
+        {
+          "path": "sprites/light/obj.soup.anim.png",
+          "bytes": 472,
+          "sha256": "7af24d73ef4a82fa509f8def694e630fe2b5cc34fed2899b30e194820ccfe1c8"
+        },
+        {
+          "path": "sprites/dark/obj.soup.png",
+          "bytes": 308,
+          "sha256": "f9b5f528716d2782921e6e2ec592c9d605e23ead97f4790cc30a3be81424c8d5"
+        },
+        {
+          "path": "sprites/dark/obj.soup.anim.png",
+          "bytes": 478,
+          "sha256": "806ae614c6eaf2a7dcba4fe063f5842c796745c501560978ed23a583a9701991"
+        },
+        {
+          "path": "sprites/light/obj.table.png",
+          "bytes": 212,
+          "sha256": "ca69887bd22fb048b051a25470e86b9db851a389dffc20ac3ae65e3dbd7ae5fa"
+        },
+        {
+          "path": "sprites/dark/obj.table.png",
+          "bytes": 215,
+          "sha256": "50278aadac317a2c443c6c76d6a560e48208798ff2e305e7e418b93e3af89415"
+        },
+        {
+          "path": "sprites/light/obj.water.png",
+          "bytes": 195,
+          "sha256": "111b89b45e21ec11bc391dba6dbc85acc1bb289af58c0cfa7c781b3cc0e06b1c"
+        },
+        {
+          "path": "sprites/light/obj.water.anim.png",
+          "bytes": 333,
+          "sha256": "61a4f87b54f379da0253aca1c71ed1bcdd45d2552ddba6dadcfccf3d4751ec89"
+        },
+        {
+          "path": "sprites/dark/obj.water.png",
+          "bytes": 200,
+          "sha256": "3c9327257290ef6395046502b17707897bc749a325ec6950de7d702e23714562"
+        },
+        {
+          "path": "sprites/dark/obj.water.anim.png",
+          "bytes": 337,
+          "sha256": "7602fdcc30572d138ace0e1d53f60165556c49199ee432576a15568e172d314a"
+        },
+        {
+          "path": "sprites/light/scene.restaurant.png",
+          "bytes": 1217,
+          "sha256": "60225534f82336c60cc58fad22988b50ee8c449a6267ae42282a3c1133854559"
+        },
+        {
+          "path": "sprites/light/scene.restaurant.anim.png",
+          "bytes": 2111,
+          "sha256": "12da268073ecbb3385d9320b76f03cfef8cdbdc1646c6ec0539f6066a48f520a"
+        },
+        {
+          "path": "sprites/dark/scene.restaurant.png",
+          "bytes": 1231,
+          "sha256": "2dd582a7cd9201c00c9dd42f2eae73c5e295ac3861ff3609d9f4b3e1a80560f6"
+        },
+        {
+          "path": "sprites/dark/scene.restaurant.anim.png",
+          "bytes": 2119,
+          "sha256": "68f5c7c7b0903660ed040cb5bfb125778c8fbcdff9a1677ea20e766923361b4d"
+        }
+      ]
+    },
+    {
+      "id": "a2-30-przedrostki",
+      "lessonId": "a2-30-przedrostki",
+      "files": [
+        {
+          "path": "sprites/light/obj.face-happy.png",
+          "bytes": 269,
+          "sha256": "987e663f5b1eb00b6c6ab18b7a466504a7827929a0a88c5fed87ae43fae8ac23"
+        },
+        {
+          "path": "sprites/dark/obj.face-happy.png",
+          "bytes": 280,
+          "sha256": "ee9429706d74e4aa603bf806d9a221a030db84725c0d81cc72e802317041083f"
+        },
+        {
+          "path": "sprites/light/obj.face-sad.png",
+          "bytes": 311,
+          "sha256": "151c5c8591f7cbe45f61f0fafc5fccd260b63eea72ce42cf603a21fb67965c7d"
+        },
+        {
+          "path": "sprites/dark/obj.face-sad.png",
+          "bytes": 317,
+          "sha256": "c496f1b9f31fe12aedd44921a3e42c92178263d192a88cd44ee32234c46909df"
+        },
+        {
+          "path": "sprites/light/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "b29fb74ad8b3db8c9ca3b822d9e56181cbbcba3fe1b55fafb69f1da0a93c5c35"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "7d99195e25a6e5f126e235338c05f34076cd7e4167322e0ecce98a4d8d8be600"
+        },
+        {
+          "path": "sprites/light/obj.suitcase-open.png",
+          "bytes": 238,
+          "sha256": "c9fc5a8e66c2f1200313c3b021245adbf85194c797ba162d9984c18016bc19d2"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase-open.png",
+          "bytes": 238,
+          "sha256": "653042ba9f376ca6c5e455cc99efe1a0d722f226d6f2e8e6bb8a3bde38091682"
+        },
+        {
+          "path": "sprites/light/obj.thumbs-down.png",
+          "bytes": 189,
+          "sha256": "41ec00d3e70b010e4d9b638955f8c02a578f11e8c319522d78d664a035cf62e0"
+        },
+        {
+          "path": "sprites/dark/obj.thumbs-down.png",
+          "bytes": 189,
+          "sha256": "ef99ba2c57af8385e688e86e372a599cce351e8566aaf170aa250318c1be5302"
+        },
+        {
+          "path": "sprites/light/obj.thumbs-up.png",
+          "bytes": 189,
+          "sha256": "bf03218c4c8de5a72e01a72ee6f077f0c9c076af653c412c2a4a8e6ff012bedb"
+        },
+        {
+          "path": "sprites/dark/obj.thumbs-up.png",
+          "bytes": 190,
+          "sha256": "ac5abf62bbd3b6afd70288ab7548380a39ed66825f754f3771a5368b871d6309"
+        },
+        {
+          "path": "sprites/light/scene.study-desk.png",
+          "bytes": 703,
+          "sha256": "09da5c0c5895050ad3c5ab6297dbd399d4b760e234287bfbbce0f6288bdbe87b"
+        },
+        {
+          "path": "sprites/dark/scene.study-desk.png",
+          "bytes": 710,
+          "sha256": "af03336ac9f676728b82b6ec30dedc7f74e01cd343efdd6fb8234d24f67a8b58"
+        }
+      ]
+    },
+    {
+      "id": "a2-31-sklep-spozywczy",
+      "lessonId": "a2-31-sklep-spozywczy",
+      "files": [
+        {
+          "path": "sprites/light/obj.apple.png",
+          "bytes": 279,
+          "sha256": "ed0eb0a5c8c3b9eace020d89f8f3a79fbf92cb6f5f9d10e5a744e2a26d7f7857"
+        },
+        {
+          "path": "sprites/dark/obj.apple.png",
+          "bytes": 284,
+          "sha256": "d09c44cf906c5e8ad313dc3f88e096f9066df19ad824cf2844fc5d92cdc07f18"
+        },
+        {
+          "path": "sprites/light/obj.basket.png",
+          "bytes": 210,
+          "sha256": "1b0e66cc11a05cf799e551f6631b6affde06b5fe8a333e4318b25e69ad9f92e1"
+        },
+        {
+          "path": "sprites/dark/obj.basket.png",
+          "bytes": 210,
+          "sha256": "f34907dcc194692dd4c8495c7c63dd85dc74c8036b7f92a2556bc2229ac8efcd"
+        },
+        {
+          "path": "sprites/light/obj.bread.png",
+          "bytes": 258,
+          "sha256": "aea0b0c1880942c2da04a7504ac9b81972068a1a6b3e31cd259772ec98d890d8"
+        },
+        {
+          "path": "sprites/dark/obj.bread.png",
+          "bytes": 258,
+          "sha256": "abb87fe07857bb386796c46157f3b126be0fa3c8577a6b50857ae62857bdde68"
+        },
+        {
+          "path": "sprites/light/obj.cheese.png",
+          "bytes": 212,
+          "sha256": "6281249138caed8e0330a4fba880610947dc1c9302d4a3e2d44924a6e00082b5"
+        },
+        {
+          "path": "sprites/dark/obj.cheese.png",
+          "bytes": 212,
+          "sha256": "c69afd27b2ac7a6e566d60b26c633e909b8d12e0c5093bb9883e2ec6733956d4"
+        },
+        {
+          "path": "sprites/light/obj.milk.png",
+          "bytes": 219,
+          "sha256": "46075de60f8393b18e18002d1b42d1e9db2b5554f16612e64d46df0c9aadd066"
+        },
+        {
+          "path": "sprites/dark/obj.milk.png",
+          "bytes": 223,
+          "sha256": "a54e7ec900b1cd5b25e5af3c8456237d17006918af52c1db4fa395d8b58a4c1e"
+        },
+        {
+          "path": "sprites/light/obj.water.png",
+          "bytes": 195,
+          "sha256": "111b89b45e21ec11bc391dba6dbc85acc1bb289af58c0cfa7c781b3cc0e06b1c"
+        },
+        {
+          "path": "sprites/light/obj.water.anim.png",
+          "bytes": 333,
+          "sha256": "61a4f87b54f379da0253aca1c71ed1bcdd45d2552ddba6dadcfccf3d4751ec89"
+        },
+        {
+          "path": "sprites/dark/obj.water.png",
+          "bytes": 200,
+          "sha256": "3c9327257290ef6395046502b17707897bc749a325ec6950de7d702e23714562"
+        },
+        {
+          "path": "sprites/dark/obj.water.anim.png",
+          "bytes": 337,
+          "sha256": "7602fdcc30572d138ace0e1d53f60165556c49199ee432576a15568e172d314a"
+        },
+        {
+          "path": "sprites/light/scene.grocery.png",
+          "bytes": 1112,
+          "sha256": "fcaf69b723033f871e07f397630e75582a96a4427977c55ea899647fbe930e82"
+        },
+        {
+          "path": "sprites/dark/scene.grocery.png",
+          "bytes": 1116,
+          "sha256": "e0fd8d4e25f87aa4c461685c76baa32e78c9e248090e47b7eef3331a88eb1ea5"
+        }
+      ]
+    },
+    {
+      "id": "a2-11-pamiatki",
+      "lessonId": "a2-11-pamiatki",
+      "files": [
+        {
+          "path": "sprites/light/obj.card.png",
+          "bytes": 185,
+          "sha256": "cccb10ad66352c11e3a55e8eb8c54b365f47d6d3df287054ab855e1c23925751"
+        },
+        {
+          "path": "sprites/dark/obj.card.png",
+          "bytes": 189,
+          "sha256": "329b7e7e78fed5f7338b69317677d9b8b825a0ead6461b98d3241408f4e54f28"
+        },
+        {
+          "path": "sprites/light/obj.cash.png",
+          "bytes": 245,
+          "sha256": "cd3bfa1a1908c11936cd554b572539ce59278d02a9b58fa8bfe0d2c8afd34e8c"
+        },
+        {
+          "path": "sprites/dark/obj.cash.png",
+          "bytes": 245,
+          "sha256": "c5ef0d6829946c90368025691829423aa50246beef3237c3390c608363dac0cb"
+        },
+        {
+          "path": "sprites/light/obj.gift.png",
+          "bytes": 201,
+          "sha256": "bb6e6e8938a8e0475caf3b1b33885916195e1e3bc014ce439a5c71cd9d04dd4a"
+        },
+        {
+          "path": "sprites/dark/obj.gift.png",
+          "bytes": 201,
+          "sha256": "4a0f00f9fff04166003df853cd48c616462e70c138b7161a519e2f8d47fe2051"
+        },
+        {
+          "path": "sprites/light/obj.magnet.png",
+          "bytes": 203,
+          "sha256": "bf045a24d2a38778740af6fb84e9511c7b52cea1b282a18e66bc2ae8a7f6bc20"
+        },
+        {
+          "path": "sprites/dark/obj.magnet.png",
+          "bytes": 203,
+          "sha256": "e008a0beb90e8f2ec2e605ae511ec4d3bb9adb03696042cee4d6411290ed6007"
+        },
+        {
+          "path": "sprites/light/obj.postcard.png",
+          "bytes": 215,
+          "sha256": "a41c84bcbea0bef269597a48f2f38b9e2ec9234867a6ff499cc9b22d2e6694c0"
+        },
+        {
+          "path": "sprites/dark/obj.postcard.png",
+          "bytes": 218,
+          "sha256": "cd912abb27a9094c32e47c454804e076352acedc2d1d57bec6182452bcdd4dea"
+        },
+        {
+          "path": "sprites/light/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "03f55c852792dd918f330a6c3d0a7f9819ecd5d31e92bbb9a6f09c165495b051"
+        },
+        {
+          "path": "sprites/dark/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "a1bffcfe2a505b4e263a6a9e632a5e9fd3f916677a76def608ec97bb18007332"
+        },
+        {
+          "path": "sprites/light/scene.souvenir-shop.png",
+          "bytes": 1072,
+          "sha256": "6da98a70d66055665f61c0ba36d670d0d9de2f2da93c13c8d9fda9e9cacb47d7"
+        },
+        {
+          "path": "sprites/light/scene.souvenir-shop.anim.png",
+          "bytes": 2264,
+          "sha256": "2256935c321085eb45ab04288d743b2bcaa92107aeb69c4dd231381c778ab620"
+        },
+        {
+          "path": "sprites/dark/scene.souvenir-shop.png",
+          "bytes": 1085,
+          "sha256": "4853b8d00d698e52f87eeb3ee05c690052e0e1ad4a80d20e1b31150e128347db"
+        },
+        {
+          "path": "sprites/dark/scene.souvenir-shop.anim.png",
+          "bytes": 2274,
+          "sha256": "ee56dba76df02f8181b59c60250fca368cbc7c28b4d7ef0a7762c519810e06c2"
+        }
+      ]
+    },
+    {
+      "id": "a2-33-apteka",
+      "lessonId": "a2-33-apteka",
+      "files": [
+        {
+          "path": "sprites/light/obj.cream.png",
+          "bytes": 294,
+          "sha256": "46875fac7a4aa26badf46e49cd88f2d5a9ca23dfb442697022fa9af61d7fbaed"
+        },
+        {
+          "path": "sprites/dark/obj.cream.png",
+          "bytes": 300,
+          "sha256": "e697b841052421295ccfb9d33c34331d1119c59f041cdecadb4a860a041952d5"
+        },
+        {
+          "path": "sprites/light/obj.medicine.png",
+          "bytes": 176,
+          "sha256": "272e69663d6fdc93f82ad3c2dd8862097912a50e70ceb04c2d0fcf85d4d3b9fe"
+        },
+        {
+          "path": "sprites/dark/obj.medicine.png",
+          "bytes": 178,
+          "sha256": "ee787cab6ab946cc7e178f863a9652ae83bff3fe113fb8736cb2299d6c3bb273"
+        },
+        {
+          "path": "sprites/light/obj.pain.png",
+          "bytes": 305,
+          "sha256": "47ec56ee6095cb39d1f982b6a23a64a98656c4bc5ccdfb7742e4d37508c2d56b"
+        },
+        {
+          "path": "sprites/dark/obj.pain.png",
+          "bytes": 306,
+          "sha256": "de999f2df3e210610868a908a578b37e4306c0fcf8f8fc3f24a2437270c04d83"
+        },
+        {
+          "path": "sprites/light/obj.plaster.png",
+          "bytes": 217,
+          "sha256": "5416e7d4111861f3cc4c875ef3f5e1d3183500d6a5bfa42c81fcfc051aa95f5b"
+        },
+        {
+          "path": "sprites/dark/obj.plaster.png",
+          "bytes": 218,
+          "sha256": "b895c6457009d6e5d06fcb474d2548bf553ea8697ea6c78dc62b68726a6142e4"
+        },
+        {
+          "path": "sprites/light/obj.prescription.png",
+          "bytes": 180,
+          "sha256": "dd2b31ced0bf0fa6a40d9c04cb5f1adde22ebc088e564c19211d78e6d1458573"
+        },
+        {
+          "path": "sprites/dark/obj.prescription.png",
+          "bytes": 184,
+          "sha256": "64f73d9328a715b4a3a17f9527647327373edbfd5b49cd973414235ab2506f91"
+        },
+        {
+          "path": "sprites/light/obj.tablet.png",
+          "bytes": 277,
+          "sha256": "a8f1529bbf75a42f063c4c166bdb74e120db43fd36e35eac583757d6f16261b3"
+        },
+        {
+          "path": "sprites/dark/obj.tablet.png",
+          "bytes": 281,
+          "sha256": "9b337b004781ab77194e4a5d4b134c63e42fd82f6b512975b4eefd9153090ed6"
+        },
+        {
+          "path": "sprites/light/scene.pharmacy.png",
+          "bytes": 887,
+          "sha256": "76fa3ca8a358f35606bdadc413bf6764e06aa92d879fe0c4168b3c60202249a0"
+        },
+        {
+          "path": "sprites/dark/scene.pharmacy.png",
+          "bytes": 895,
+          "sha256": "e0f50774cfa1f98feebee6366b6c70fe0174ea30f3f2a7b8c6d04ead85f0c5f4"
+        }
+      ]
+    },
+    {
+      "id": "a2-34-targ",
+      "lessonId": "a2-34-targ",
+      "files": [
+        {
+          "path": "sprites/light/obj.bag.png",
+          "bytes": 197,
+          "sha256": "f8fd517c61b4d472b6723266d63483c9422797d68f9bfc8f9cc3d60f88d2bf0b"
+        },
+        {
+          "path": "sprites/dark/obj.bag.png",
+          "bytes": 197,
+          "sha256": "6d836a8b42e3d1d33a3d4d2c93bdac226ffabf27fe83839f5d4d61bcd6b2c10f"
+        },
+        {
+          "path": "sprites/light/obj.egg.png",
+          "bytes": 206,
+          "sha256": "d34fb6aa3ae70313980ed8ce10e7cf8c25951d0358849bbb4dc9d70ce4b105f0"
+        },
+        {
+          "path": "sprites/dark/obj.egg.png",
+          "bytes": 209,
+          "sha256": "d3f535b6ca3afb1ee6b439237729bb9417d41f782aa4780a92e80230bef3b55b"
+        },
+        {
+          "path": "sprites/light/obj.honey.png",
+          "bytes": 219,
+          "sha256": "59657e6f949e13a0d57c3993156b45cf82e3280a50e29659b6a087841c33084b"
+        },
+        {
+          "path": "sprites/dark/obj.honey.png",
+          "bytes": 224,
+          "sha256": "8b094efe7abd61253340fe872dc620ac2c493f354dcbec76a663acc0711d8ff0"
+        },
+        {
+          "path": "sprites/light/obj.scales.png",
+          "bytes": 304,
+          "sha256": "64915fdb084bd94309de9d82bf9392a7e57250f31eef9195bfeb71a93c8359cb"
+        },
+        {
+          "path": "sprites/dark/obj.scales.png",
+          "bytes": 305,
+          "sha256": "7829226522ec6c019ee70d98b7dcbf65e6bd426ab453a52ec1349791e21476cc"
+        },
+        {
+          "path": "sprites/light/obj.strawberry.png",
+          "bytes": 322,
+          "sha256": "d6b65ed013cad2a3cf5d2e584f6974a1f7d10789899bbdc0dda97ec04e897c54"
+        },
+        {
+          "path": "sprites/dark/obj.strawberry.png",
+          "bytes": 323,
+          "sha256": "46f03925d6e7f1282dc4cdad09515d2b83c1c8b99500e490b81d26f46b34b423"
+        },
+        {
+          "path": "sprites/light/obj.tomato.png",
+          "bytes": 306,
+          "sha256": "0338c87de8b312a7d51766d1218f99c4c0d054e2452e01e42480bff417cf6ef9"
+        },
+        {
+          "path": "sprites/dark/obj.tomato.png",
+          "bytes": 307,
+          "sha256": "52de90b97c50de433b498d40fe1c8175a9f5ec519ec6675a3b5df727c095034f"
+        },
+        {
+          "path": "sprites/light/scene.market.png",
+          "bytes": 989,
+          "sha256": "d0296db200a69aa0239df5cf6c3e40a89fedd476636fbb7483b5350a86cf46ed"
+        },
+        {
+          "path": "sprites/light/scene.market.anim.png",
+          "bytes": 1842,
+          "sha256": "ecc6e114eda24a98c8bfffde1dd531e55e0e8843179e2be2d19e9d777152389f"
+        },
+        {
+          "path": "sprites/dark/scene.market.png",
+          "bytes": 996,
+          "sha256": "6f1bb38dcdcd9be4d636f4c17ea89ffeb887bb4f7d935e23eff47d329b183561"
+        },
+        {
+          "path": "sprites/dark/scene.market.anim.png",
+          "bytes": 1849,
+          "sha256": "e7254c23cb27edd619f918ce38c2d649acabf21c362eb0033b242e34eee2f047"
+        }
+      ]
+    },
+    {
+      "id": "a2-35-przyrostki",
+      "lessonId": "a2-35-przyrostki",
+      "files": [
+        {
+          "path": "sprites/light/obj.cross.png",
+          "bytes": 236,
+          "sha256": "15601b9c6ca455c042bc191712067e998a19c79aebd01370d98b6abd9f906634"
+        },
+        {
+          "path": "sprites/dark/obj.cross.png",
+          "bytes": 238,
+          "sha256": "b3703bee824693907851f3a902846ffb83bbe3f06f043246a4a01cbe7ac0cb24"
+        },
+        {
+          "path": "sprites/light/obj.driver.png",
+          "bytes": 299,
+          "sha256": "334bc4457eeba6425e5c8a295f435f1dde1848bb26b39c1f50591fbe96cfd3c5"
+        },
+        {
+          "path": "sprites/dark/obj.driver.png",
+          "bytes": 299,
+          "sha256": "69c43bb0af8d74c0e2b632d5b219964932faf45002933ac5670e535415b640d2"
+        },
+        {
+          "path": "sprites/light/obj.helping-hand.png",
+          "bytes": 269,
+          "sha256": "471cdaa9f48194c7c7067fb1810f6aaed55fb9af309f6a750a2d7842d87130c2"
+        },
+        {
+          "path": "sprites/dark/obj.helping-hand.png",
+          "bytes": 271,
+          "sha256": "ac2e7874a663f3358ec5392735ec40b4795ee02445548a236da0d8214c66ec7b"
+        },
+        {
+          "path": "sprites/light/obj.snail.png",
+          "bytes": 348,
+          "sha256": "c9c5fe7ee003d875d5a7cebaa79b0071ad0eb443c0555959814c87da3a68e91a"
+        },
+        {
+          "path": "sprites/dark/obj.snail.png",
+          "bytes": 348,
+          "sha256": "51d3053bf20bc28a1123b8377790f294001a776619bddcedf7f1c8025cc5f100"
+        },
+        {
+          "path": "sprites/light/obj.stopwatch.png",
+          "bytes": 337,
+          "sha256": "d0791e6af88e4fc8428b28656b026f67cb913083591cf0e3afbde5287c49409f"
+        },
+        {
+          "path": "sprites/dark/obj.stopwatch.png",
+          "bytes": 347,
+          "sha256": "5f55dc41ac43be9dff2f6436b9cfe22bb35523ce66b6d6488cdb6c18c4dedc0a"
+        },
+        {
+          "path": "sprites/light/obj.warning.png",
+          "bytes": 242,
+          "sha256": "b9ec3988cd8268657cc9d6292b3bb13ece201645c5b1fde2f70c0187bf7fbcbc"
+        },
+        {
+          "path": "sprites/dark/obj.warning.png",
+          "bytes": 248,
+          "sha256": "a30aba8d9300105e1ca2a57a159a5d2fc795d11f3c9b68fe2d18661c73ae0402"
+        },
+        {
+          "path": "sprites/light/scene.study-desk.png",
+          "bytes": 703,
+          "sha256": "09da5c0c5895050ad3c5ab6297dbd399d4b760e234287bfbbce0f6288bdbe87b"
+        },
+        {
+          "path": "sprites/dark/scene.study-desk.png",
+          "bytes": 710,
+          "sha256": "af03336ac9f676728b82b6ec30dedc7f74e01cd343efdd6fb8234d24f67a8b58"
+        }
+      ]
+    },
+    {
+      "id": "a2-36-muzeum",
+      "lessonId": "a2-36-muzeum",
+      "files": [
+        {
+          "path": "sprites/light/obj.audio-guide.png",
+          "bytes": 221,
+          "sha256": "c188c4ad074acef588e54a1e4e9e62b0a5c91a0176527b28aebf8b924403f750"
+        },
+        {
+          "path": "sprites/dark/obj.audio-guide.png",
+          "bytes": 224,
+          "sha256": "054c1be76be34fb6232ba9e4cadb9b8cdd25f92e7da503d17c64a30b668e2fb4"
+        },
+        {
+          "path": "sprites/light/obj.camera.png",
+          "bytes": 329,
+          "sha256": "4d1fac3350265a33c427ad8a25acdf6ab42963da82a1f22ad15d2b7560922edf"
+        },
+        {
+          "path": "sprites/dark/obj.camera.png",
+          "bytes": 338,
+          "sha256": "cbb66a096a2f935e10aff1ee5d58d77916c8dc262187826bb47c49245360c6ed"
+        },
+        {
+          "path": "sprites/light/obj.map.png",
+          "bytes": 216,
+          "sha256": "71740da257b7fe31f8fa9bcb9d48478085d93bf55c3670687b1a52eee7676b12"
+        },
+        {
+          "path": "sprites/dark/obj.map.png",
+          "bytes": 219,
+          "sha256": "ce9c049bc3ee49ac1a7f5d8f9573e8ffa51e911dfcac2c04c0734e45fd254146"
+        },
+        {
+          "path": "sprites/light/obj.ticket.png",
+          "bytes": 196,
+          "sha256": "7b54e1174a24936d992d8fb2f8ade424e3e7f2f51aee2a6ba943b3dbe96e9cb0"
+        },
+        {
+          "path": "sprites/dark/obj.ticket.png",
+          "bytes": 200,
+          "sha256": "8d1dd729f5cf90fb2b847ed4339fe884fec0f54aa121810452eddc9cc3384e61"
+        },
+        {
+          "path": "sprites/light/place.cloakroom.png",
+          "bytes": 291,
+          "sha256": "f188d789ad096745eeed35e68325cd359e907505c227aa3d75fb8bbf3575a3d9"
+        },
+        {
+          "path": "sprites/dark/place.cloakroom.png",
+          "bytes": 291,
+          "sha256": "8f00de985fdb5250e7af31120300d497de95552e6d9db5c8d4c9cf0d1a43024c"
+        },
+        {
+          "path": "sprites/light/place.museum.png",
+          "bytes": 213,
+          "sha256": "a4483fd4c7504e75192d4a23f45310de6e059ff45e4d5a060340b0b906d952a1"
+        },
+        {
+          "path": "sprites/dark/place.museum.png",
+          "bytes": 216,
+          "sha256": "aaae2a745323215c8b154ed11caf30857eb36c7e82f549644a0683521265c00c"
+        },
+        {
+          "path": "sprites/light/scene.museum.png",
+          "bytes": 840,
+          "sha256": "751aef42796f78826949c56116a85e3540db011f7e3ca8f137952c588de08b20"
+        },
+        {
+          "path": "sprites/light/scene.museum.anim.png",
+          "bytes": 1578,
+          "sha256": "533cab1a958f90545813b3d23185a90d0fe655214f5a3aeb05bedc0b034e4b49"
+        },
+        {
+          "path": "sprites/dark/scene.museum.png",
+          "bytes": 844,
+          "sha256": "291074b5c706af2b61d08e78a7695c1107562cec510dd625873cd637f5d77af1"
+        },
+        {
+          "path": "sprites/dark/scene.museum.anim.png",
+          "bytes": 1588,
+          "sha256": "bbccfe45ddb5ba882806c940f6f50befcde58cce0228c93195537b4dd685bc45"
+        }
+      ]
+    },
+    {
+      "id": "a2-37-kantor",
+      "lessonId": "a2-37-kantor",
+      "files": [
+        {
+          "path": "sprites/light/obj.card.png",
+          "bytes": 185,
+          "sha256": "cccb10ad66352c11e3a55e8eb8c54b365f47d6d3df287054ab855e1c23925751"
+        },
+        {
+          "path": "sprites/dark/obj.card.png",
+          "bytes": 189,
+          "sha256": "329b7e7e78fed5f7338b69317677d9b8b825a0ead6461b98d3241408f4e54f28"
+        },
+        {
+          "path": "sprites/light/obj.cash.png",
+          "bytes": 245,
+          "sha256": "cd3bfa1a1908c11936cd554b572539ce59278d02a9b58fa8bfe0d2c8afd34e8c"
+        },
+        {
+          "path": "sprites/dark/obj.cash.png",
+          "bytes": 245,
+          "sha256": "c5ef0d6829946c90368025691829423aa50246beef3237c3390c608363dac0cb"
+        },
+        {
+          "path": "sprites/light/obj.cash-machine.png",
+          "bytes": 190,
+          "sha256": "006c8d7e6c444b3aaa7e715d6ae74b9743fe53d585ff3dc99d4b6b29e1d22624"
+        },
+        {
+          "path": "sprites/dark/obj.cash-machine.png",
+          "bytes": 195,
+          "sha256": "40c6cd4fc62afd3d8e98f83db821975cec72a9bb9916f78a77ddefd9559d20fc"
+        },
+        {
+          "path": "sprites/light/obj.coin.png",
+          "bytes": 285,
+          "sha256": "0f20441515bdeed8e2c8309b112b5cae669a1f341e057d850b9b75ec5505420b"
+        },
+        {
+          "path": "sprites/dark/obj.coin.png",
+          "bytes": 289,
+          "sha256": "9ad71bd574e7af7887ce5978b8c26976e4c38341953d8d83709a88611bcd056a"
+        },
+        {
+          "path": "sprites/light/obj.pound.png",
+          "bytes": 276,
+          "sha256": "aa8302ac57bfc5749b13ef764e0948d832305692d5a2b3cd0bfbf21ffa143466"
+        },
+        {
+          "path": "sprites/dark/obj.pound.png",
+          "bytes": 276,
+          "sha256": "ef97e0d7c4de133ecda2883d64e4c8c5c24300d9fda24a3f42afa536f6b36869"
+        },
+        {
+          "path": "sprites/light/obj.receipt.png",
+          "bytes": 161,
+          "sha256": "9b86441f7b197c1407c0b69b1df1b8a2506f606e86cf2eaba3f72e9681093818"
+        },
+        {
+          "path": "sprites/dark/obj.receipt.png",
+          "bytes": 164,
+          "sha256": "902db4139ee0feaeec861be7b865a128e968c0bfe3b1f8314f9b5aeb595b3ebd"
+        },
+        {
+          "path": "sprites/light/scene.exchange.png",
+          "bytes": 782,
+          "sha256": "d971e856a8d4fc4a23db201ffb4d2a03d83b556f5db977adf1913a3ed4a3c771"
+        },
+        {
+          "path": "sprites/dark/scene.exchange.png",
+          "bytes": 785,
+          "sha256": "650ddbdaaf223ff20f425b0427b35ea82d3f5fe8c3e38e58c3eeea647c6c64ed"
+        }
+      ]
+    },
+    {
+      "id": "a2-38-wypozyczalnia",
+      "lessonId": "a2-38-wypozyczalnia",
+      "files": [
+        {
+          "path": "sprites/light/obj.bike.png",
+          "bytes": 351,
+          "sha256": "e1a3564bbfe6154d46dcdee5b627c2bc0dbf3ca9034e6c73c7dc5dee75e55313"
+        },
+        {
+          "path": "sprites/dark/obj.bike.png",
+          "bytes": 354,
+          "sha256": "06a75f9faf8ddd3baee1fc6520f08e1f19517c92f53e405c83fdf1bc30ace6d3"
+        },
+        {
+          "path": "sprites/light/obj.car.png",
+          "bytes": 282,
+          "sha256": "acebd3483b2e1d513395bd0156bc9c8cb41331bb02581c56c710bb562a45b8d3"
+        },
+        {
+          "path": "sprites/dark/obj.car.png",
+          "bytes": 282,
+          "sha256": "933062705a774652e8b4f7e6b45782f6e64d6042f6fb9b40c4a4b619e7aad051"
+        },
+        {
+          "path": "sprites/light/obj.driving-licence.png",
+          "bytes": 197,
+          "sha256": "54718b354f431254317427e496d8c4d2722e79ca44dd9f6717b5c7f64b02f1ac"
+        },
+        {
+          "path": "sprites/dark/obj.driving-licence.png",
+          "bytes": 204,
+          "sha256": "08e770ce0b9399cf00340d1688ebdf95a8dd43cba737cbee347358e2e3e0a150"
+        },
+        {
+          "path": "sprites/light/obj.helmet.png",
+          "bytes": 253,
+          "sha256": "c389d1f97ad92234d90b9e8ea7fef8f9cbcbc28e444958c5cbb127d78f282090"
+        },
+        {
+          "path": "sprites/dark/obj.helmet.png",
+          "bytes": 257,
+          "sha256": "f1a1df2df342e6aefc309f15d4669388d8412ef809c146b1d545fe024f3b2796"
+        },
+        {
+          "path": "sprites/light/obj.key.png",
+          "bytes": 242,
+          "sha256": "7d233cb4245f6322ca53fc6e42b4f356f203ec36ddedc4487a23f51998b7f75b"
+        },
+        {
+          "path": "sprites/dark/obj.key.png",
+          "bytes": 247,
+          "sha256": "d5bd02b2e0a7a29bcb40919fad26bd88aa8bfd7de596ea6aa6740c640d883fa2"
+        },
+        {
+          "path": "sprites/light/obj.petrol.png",
+          "bytes": 227,
+          "sha256": "fabb1d663fd76568b06b9dcce97240cae7b20ad052ac339b7d8f662d2da6c37e"
+        },
+        {
+          "path": "sprites/dark/obj.petrol.png",
+          "bytes": 228,
+          "sha256": "cef5f4451dee12b92b9ee19819ff444cfed91f73fb6393dba8e942541873dd29"
+        },
+        {
+          "path": "sprites/light/scene.rental.png",
+          "bytes": 1112,
+          "sha256": "7fe8ec818de6a8c7d4e5c78c7a04321a94822993deaaa691f28655b2df07cbc7"
+        },
+        {
+          "path": "sprites/dark/scene.rental.png",
+          "bytes": 1117,
+          "sha256": "8fa9195d8e58bdd143aeb1327ee51bd7b2838d44020e0251b7deb6482d475045"
+        }
+      ]
+    },
+    {
+      "id": "b1-39-przeszlosc-nieregularna",
+      "lessonId": "b1-39-przeszlosc-nieregularna",
+      "files": [
+        {
+          "path": "sprites/light/obj.bag.png",
+          "bytes": 197,
+          "sha256": "f8fd517c61b4d472b6723266d63483c9422797d68f9bfc8f9cc3d60f88d2bf0b"
+        },
+        {
+          "path": "sprites/dark/obj.bag.png",
+          "bytes": 197,
+          "sha256": "6d836a8b42e3d1d33a3d4d2c93bdac226ffabf27fe83839f5d4d61bcd6b2c10f"
+        },
+        {
+          "path": "sprites/light/obj.camera.png",
+          "bytes": 329,
+          "sha256": "4d1fac3350265a33c427ad8a25acdf6ab42963da82a1f22ad15d2b7560922edf"
+        },
+        {
+          "path": "sprites/dark/obj.camera.png",
+          "bytes": 338,
+          "sha256": "cbb66a096a2f935e10aff1ee5d58d77916c8dc262187826bb47c49245360c6ed"
+        },
+        {
+          "path": "sprites/light/obj.coffee.png",
+          "bytes": 273,
+          "sha256": "29d3cea5f2a9ab74fb86b71a5f6cb04ce628c4f04825721490f6a09fa41f1d80"
+        },
+        {
+          "path": "sprites/dark/obj.coffee.png",
+          "bytes": 278,
+          "sha256": "8840039f5250ed5c0ecbe43e31b45f8e7af30b160274ddd3f4a58b5e49148ebc"
+        },
+        {
+          "path": "sprites/light/obj.eye.png",
+          "bytes": 262,
+          "sha256": "55c3977630c28081c98a644792b3a5ab481fa93a338780295d1495af7d2939f2"
+        },
+        {
+          "path": "sprites/dark/obj.eye.png",
+          "bytes": 270,
+          "sha256": "c85dcf9510fa5431abcfa58f16145e732979b12f25aaba941291d6b8a11499f7"
+        },
+        {
+          "path": "sprites/light/obj.footsteps.png",
+          "bytes": 204,
+          "sha256": "1e90762da653896a43a7b37ac02f1105a661e323802cd9a83f655c83cd4c43b2"
+        },
+        {
+          "path": "sprites/dark/obj.footsteps.png",
+          "bytes": 204,
+          "sha256": "3037b53f33efb1b9da097bbdf5680d83d72c9331991a81b523869a38f00ca0f2"
+        },
+        {
+          "path": "sprites/light/obj.plate.png",
+          "bytes": 248,
+          "sha256": "a31ccd5269e54ad7a24be883e83de17db3c5febdcc5870636229c5454602dc67"
+        },
+        {
+          "path": "sprites/dark/obj.plate.png",
+          "bytes": 255,
+          "sha256": "84469724c14a368e1f8527a4e2df63740db35870fdb240a333132955c1305e46"
+        },
+        {
+          "path": "sprites/light/scene.library.png",
+          "bytes": 1067,
+          "sha256": "7421ee498fc1fc9226295cd724ef540806db598fa13135a8ef12487479acf494"
+        },
+        {
+          "path": "sprites/dark/scene.library.png",
+          "bytes": 1068,
+          "sha256": "901082ba2d27a0cca778aa7dbc03112276e44fa34e5fbf9ba97ddffd8bd640ae"
+        }
+      ]
+    },
+    {
+      "id": "b1-40-lekarz",
+      "lessonId": "b1-40-lekarz",
+      "files": [
+        {
+          "path": "sprites/light/obj.calendar.png",
+          "bytes": 189,
+          "sha256": "b3f97ae76c945c63abd30c9012206cdec4432be3146cea870d3f9c59eda23f9a"
+        },
+        {
+          "path": "sprites/dark/obj.calendar.png",
+          "bytes": 192,
+          "sha256": "1ef19dadee224790ca17df93092ae03f2349da995c58306f589ac156622267d6"
+        },
+        {
+          "path": "sprites/light/obj.doctor.png",
+          "bytes": 307,
+          "sha256": "3adeab69b63631b878820eee517747420a4e733ef7d4d12f3362b79cd4991129"
+        },
+        {
+          "path": "sprites/dark/obj.doctor.png",
+          "bytes": 311,
+          "sha256": "f10c867357bc4728cd63e53b9fd8ddc514377b42d24ee927d645730d30b7ed7e"
+        },
+        {
+          "path": "sprites/light/obj.pain.png",
+          "bytes": 305,
+          "sha256": "47ec56ee6095cb39d1f982b6a23a64a98656c4bc5ccdfb7742e4d37508c2d56b"
+        },
+        {
+          "path": "sprites/dark/obj.pain.png",
+          "bytes": 306,
+          "sha256": "de999f2df3e210610868a908a578b37e4306c0fcf8f8fc3f24a2437270c04d83"
+        },
+        {
+          "path": "sprites/light/obj.stomach.png",
+          "bytes": 326,
+          "sha256": "dec8f69171d11e218ab546fa22c23efc245bec9d3e508223727e7c36dad9bde2"
+        },
+        {
+          "path": "sprites/dark/obj.stomach.png",
+          "bytes": 325,
+          "sha256": "6884408e9b287555dc8a7046b34bad25e2a1dbcfbdda283eff34043e2d188fe9"
+        },
+        {
+          "path": "sprites/light/obj.thermometer.png",
+          "bytes": 212,
+          "sha256": "9c74d35fa999f48f410dbf98277b3fcec96959d0814c943134ceb0717664752d"
+        },
+        {
+          "path": "sprites/dark/obj.thermometer.png",
+          "bytes": 215,
+          "sha256": "0c9e2d540540830a1d73be9a98f022ac2b12046606770723dc6f527caa1ac32f"
+        },
+        {
+          "path": "sprites/light/obj.throat.png",
+          "bytes": 299,
+          "sha256": "2665a66a384326ab023e79dea24ab18cefcce9fd5725f9c002718c4b0c9f1ca5"
+        },
+        {
+          "path": "sprites/dark/obj.throat.png",
+          "bytes": 308,
+          "sha256": "22f88369fcf9109e3cf51b61b2e5da850d5848f57aa10fcefac036d764400861"
+        },
+        {
+          "path": "sprites/light/scene.doctor.png",
+          "bytes": 778,
+          "sha256": "73f3e9555e0437f8e182546b5949f0e98a5da445f59a03e1de034bb38145404c"
+        },
+        {
+          "path": "sprites/dark/scene.doctor.png",
+          "bytes": 785,
+          "sha256": "069042590397c8d05f73f42a6d8f7a7d74c1502f699b680e900ea93c69815354"
+        }
+      ]
+    },
+    {
+      "id": "b1-41-zgubiony-bagaz",
+      "lessonId": "b1-41-zgubiony-bagaz",
+      "files": [
+        {
+          "path": "sprites/light/obj.bag-tag.png",
+          "bytes": 228,
+          "sha256": "f881f4188b84d6b9af27eb8b0e4ba44b473db0cb5e3bb11c9ed7bc947f348851"
+        },
+        {
+          "path": "sprites/dark/obj.bag-tag.png",
+          "bytes": 232,
+          "sha256": "d984d7927a380e628016f0e2cebf39a164a856f340d8e23c3f7451a88b7915b8"
+        },
+        {
+          "path": "sprites/light/obj.boarding-pass.png",
+          "bytes": 187,
+          "sha256": "b11841320b4d87432ad9d9a0e4302744112440df815752392968c6f5949cc3b3"
+        },
+        {
+          "path": "sprites/dark/obj.boarding-pass.png",
+          "bytes": 193,
+          "sha256": "d9be360de5612a3dd5d17ed73e001cee3ba257039afa81402e455f6ec6e807c9"
+        },
+        {
+          "path": "sprites/light/obj.form.png",
+          "bytes": 198,
+          "sha256": "04db921c4bcded9e1d75886fedcad746b9676c0c1d8f10504613f53bdfc44291"
+        },
+        {
+          "path": "sprites/dark/obj.form.png",
+          "bytes": 204,
+          "sha256": "b97368e20c803676eb3b43f67c460459d3ebe7d575e709d435230805e782af28"
+        },
+        {
+          "path": "sprites/light/obj.phone.png",
+          "bytes": 181,
+          "sha256": "18793459561c48cc865afaf90da7aa26d0c176a8b8dd29abbc3753740ef7dce5"
+        },
+        {
+          "path": "sprites/dark/obj.phone.png",
+          "bytes": 181,
+          "sha256": "91c4e56b63218b0df78b1361da2a92fa97e73a39df3a80de0662964a72e041ae"
+        },
+        {
+          "path": "sprites/light/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "b29fb74ad8b3db8c9ca3b822d9e56181cbbcba3fe1b55fafb69f1da0a93c5c35"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "7d99195e25a6e5f126e235338c05f34076cd7e4167322e0ecce98a4d8d8be600"
+        },
+        {
+          "path": "sprites/light/place.hotel.png",
+          "bytes": 229,
+          "sha256": "d58baff46c283dc63aa2b7f15941053e9a77e8405e967bb40e2c895efde211b8"
+        },
+        {
+          "path": "sprites/dark/place.hotel.png",
+          "bytes": 232,
+          "sha256": "7eab24602121139cf5a6eac5bd51e9ec648a0f4e51bc3b638981644984521f08"
+        },
+        {
+          "path": "sprites/light/scene.airport.png",
+          "bytes": 1027,
+          "sha256": "aca1d7cd8ffe1f2bb9deedbf830e2132fbdb8ff061b04967c5b34f606d4ba8a8"
+        },
+        {
+          "path": "sprites/light/scene.airport.anim.png",
+          "bytes": 1863,
+          "sha256": "13bc9c397c0d9e97e50e0f1c3b10d6430c0b05782473f62061e4813420bc7965"
+        },
+        {
+          "path": "sprites/dark/scene.airport.png",
+          "bytes": 1035,
+          "sha256": "20aadde5400f68430063bbca11b83f7ceda89daf3371b8aeb1fb18226a6ab30d"
+        },
+        {
+          "path": "sprites/dark/scene.airport.anim.png",
+          "bytes": 1875,
+          "sha256": "c0a18522a54876b0fc5e0c5d05db2efbd1b5daa3182e57684105861aa2f671e1"
+        }
+      ]
+    },
+    {
+      "id": "b1-42-zgubione-dokumenty",
+      "lessonId": "b1-42-zgubione-dokumenty",
+      "files": [
+        {
+          "path": "sprites/light/obj.id-card.png",
+          "bytes": 194,
+          "sha256": "553e2af37a1b9abd1e5bbdc44e50ad834fe40ed0ee0746ebd70a43123372bf3f"
+        },
+        {
+          "path": "sprites/dark/obj.id-card.png",
+          "bytes": 199,
+          "sha256": "9a42defd7fee0b72540649e57e826ce475b05bc77e11e88ea0676ba331fd9d47"
+        },
+        {
+          "path": "sprites/light/obj.passport.png",
+          "bytes": 159,
+          "sha256": "6e90b37814310aaa5eacf15d64bb39be13eb368d632b6c52c79cab5a92c919ed"
+        },
+        {
+          "path": "sprites/dark/obj.passport.png",
+          "bytes": 160,
+          "sha256": "d9d687494cbe9e6fdec47ae9d65870cb7810d8ec3f82988787ebaa2883b8b5b6"
+        },
+        {
+          "path": "sprites/light/obj.phone.png",
+          "bytes": 181,
+          "sha256": "18793459561c48cc865afaf90da7aa26d0c176a8b8dd29abbc3753740ef7dce5"
+        },
+        {
+          "path": "sprites/dark/obj.phone.png",
+          "bytes": 181,
+          "sha256": "91c4e56b63218b0df78b1361da2a92fa97e73a39df3a80de0662964a72e041ae"
+        },
+        {
+          "path": "sprites/light/obj.report.png",
+          "bytes": 201,
+          "sha256": "9ade628ac43581a08c78df6596f1b65ea859313c55247342d5a19df450fec498"
+        },
+        {
+          "path": "sprites/dark/obj.report.png",
+          "bytes": 205,
+          "sha256": "d5dde2c663617a354f8462f7393d5671ebc45ae68f2e7b7dba7501cdfc66ded0"
+        },
+        {
+          "path": "sprites/light/obj.wallet.png",
+          "bytes": 195,
+          "sha256": "13bc57a3bccf68ff6b9bc67b620b5f0b07daabd130defe894b06146137b9f262"
+        },
+        {
+          "path": "sprites/dark/obj.wallet.png",
+          "bytes": 195,
+          "sha256": "cd6a65869d306e58824c6a407df1558fb79f3d1fb5dc640df503673e9b8517ea"
+        },
+        {
+          "path": "sprites/light/place.police-station.png",
+          "bytes": 255,
+          "sha256": "da2c0738105a19436d6fddf487a9b33a462be4cca371dd2cba5a6fb5029968b9"
+        },
+        {
+          "path": "sprites/dark/place.police-station.png",
+          "bytes": 258,
+          "sha256": "420e361eeab4efe52ff9540439547448151c4d65f379aeba30b7365c1c35a880"
+        },
+        {
+          "path": "sprites/light/scene.police.png",
+          "bytes": 813,
+          "sha256": "9f40b079c49a8b3346fb36ecd648c52ef80eb9c2223afd948e0848ae55285d09"
+        },
+        {
+          "path": "sprites/dark/scene.police.png",
+          "bytes": 820,
+          "sha256": "986055678f3bf8658a84bff8151156a1846fa5d5fef0d3005ef3670cb6b5e0f9"
+        }
+      ]
+    },
+    {
+      "id": "b1-43-czasowniki-z-przyimkami",
+      "lessonId": "b1-43-czasowniki-z-przyimkami",
+      "files": [
+        {
+          "path": "sprites/light/obj.alarm-clock.png",
+          "bytes": 346,
+          "sha256": "ef8008509197b8cc1a2345b442576e6e3f562f26c7e87cf7a62977880c53418f"
+        },
+        {
+          "path": "sprites/dark/obj.alarm-clock.png",
+          "bytes": 352,
+          "sha256": "b7db98f643da163f0c5dc56e67c4cdd17f345bd7d6adf33bd8a2a997eb6b73ce"
+        },
+        {
+          "path": "sprites/light/obj.boarding-pass.png",
+          "bytes": 187,
+          "sha256": "b11841320b4d87432ad9d9a0e4302744112440df815752392968c6f5949cc3b3"
+        },
+        {
+          "path": "sprites/dark/obj.boarding-pass.png",
+          "bytes": 193,
+          "sha256": "d9be360de5612a3dd5d17ed73e001cee3ba257039afa81402e455f6ec6e807c9"
+        },
+        {
+          "path": "sprites/light/obj.light-switch.png",
+          "bytes": 179,
+          "sha256": "406c8c738b3e5b94cea5435ca74e4fc799459ddc5a2d9ee7cdd5b06efa4834cf"
+        },
+        {
+          "path": "sprites/dark/obj.light-switch.png",
+          "bytes": 182,
+          "sha256": "5e0609e2e82b0bb33b10b6db55303f1d58fd3567f9f760c3391562157f94d82e"
+        },
+        {
+          "path": "sprites/light/obj.magnifier.png",
+          "bytes": 264,
+          "sha256": "4e740152484256c59a111f563587b03e587db54a7f30b34a9878a49617425cc5"
+        },
+        {
+          "path": "sprites/dark/obj.magnifier.png",
+          "bytes": 267,
+          "sha256": "1aa268c15dfd458c40a863e290b175888702200b9543651045f1cd0aec771b7e"
+        },
+        {
+          "path": "sprites/light/obj.plane.png",
+          "bytes": 229,
+          "sha256": "916ec59d47c7dec4ce0fcd02d549fdc56708d11235ddd5d509d556deddb2b0f3"
+        },
+        {
+          "path": "sprites/light/obj.plane.anim.png",
+          "bytes": 347,
+          "sha256": "b85848aac0d747b1049fd611f055e4a6d1ca5da0c0eddc6d5469ebc197d76d61"
+        },
+        {
+          "path": "sprites/dark/obj.plane.png",
+          "bytes": 235,
+          "sha256": "775adb6ac491fc63e2997127f111ed079ae7dd64d9f735253c0b6fe9665e146d"
+        },
+        {
+          "path": "sprites/dark/obj.plane.anim.png",
+          "bytes": 358,
+          "sha256": "c765b1e3b2995454ac9bdcf0239d3598ff3187bc29b6af39a428f83b22c01a98"
+        },
+        {
+          "path": "sprites/light/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "b29fb74ad8b3db8c9ca3b822d9e56181cbbcba3fe1b55fafb69f1da0a93c5c35"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "7d99195e25a6e5f126e235338c05f34076cd7e4167322e0ecce98a4d8d8be600"
+        },
+        {
+          "path": "sprites/light/scene.library.png",
+          "bytes": 1067,
+          "sha256": "7421ee498fc1fc9226295cd724ef540806db598fa13135a8ef12487479acf494"
+        },
+        {
+          "path": "sprites/dark/scene.library.png",
+          "bytes": 1068,
+          "sha256": "901082ba2d27a0cca778aa7dbc03112276e44fa34e5fbf9ba97ddffd8bd640ae"
+        }
+      ]
+    },
+    {
+      "id": "b1-44-reklamacja",
+      "lessonId": "b1-44-reklamacja",
+      "files": [
+        {
+          "path": "sprites/light/obj.air-conditioner.png",
+          "bytes": 183,
+          "sha256": "d319e174ad9eab9305a95b2e5ec5b315823c4c6a164ae0c85094a6c94ffe6d16"
+        },
+        {
+          "path": "sprites/dark/obj.air-conditioner.png",
+          "bytes": 186,
+          "sha256": "0c4fe36130c7d3787cbdcee98698fc599e5df4e62bf7c4f4a1e140517996f294"
+        },
+        {
+          "path": "sprites/light/obj.cash.png",
+          "bytes": 245,
+          "sha256": "cd3bfa1a1908c11936cd554b572539ce59278d02a9b58fa8bfe0d2c8afd34e8c"
+        },
+        {
+          "path": "sprites/dark/obj.cash.png",
+          "bytes": 245,
+          "sha256": "c5ef0d6829946c90368025691829423aa50246beef3237c3390c608363dac0cb"
+        },
+        {
+          "path": "sprites/light/obj.key-card.png",
+          "bytes": 185,
+          "sha256": "f05c18528a00b7c6282fd2624bdda0cf99428852367f8e2f4c919958a51d3cd3"
+        },
+        {
+          "path": "sprites/dark/obj.key-card.png",
+          "bytes": 189,
+          "sha256": "7956881b4dea4e4e5bb98b2fe7bce1c14e09611904fca8b8aebcccd36ef35ddc"
+        },
+        {
+          "path": "sprites/light/obj.shower.png",
+          "bytes": 283,
+          "sha256": "d96ec9112f3712af82b1b851f8463877959db1bf359e4578a9e1c87f26225aba"
+        },
+        {
+          "path": "sprites/dark/obj.shower.png",
+          "bytes": 286,
+          "sha256": "247a6b182892335add2f20fb55bfab3412a9dc582d5e3d00c64cade1e83627f2"
+        },
+        {
+          "path": "sprites/light/obj.towel.png",
+          "bytes": 192,
+          "sha256": "cf3f7f9d6abd3c49f2ef84b3e8cf538bf1010b4e0ee8ddfeb3cd5263eeb5fc0c"
+        },
+        {
+          "path": "sprites/dark/obj.towel.png",
+          "bytes": 196,
+          "sha256": "bdad3dc5b9635fff1d8fe385635adc6cb437b263e52cfb65f101d880eec24096"
+        },
+        {
+          "path": "sprites/light/place.reception.png",
+          "bytes": 256,
+          "sha256": "5a35864607198093aa691ad673b6b9bd4dc2f49aef733ead493abc542d69677d"
+        },
+        {
+          "path": "sprites/dark/place.reception.png",
+          "bytes": 260,
+          "sha256": "cd5dcabe63a6b8df5747698b2890ab1e4387a76a59d46ac91c1e8812b17a7e7c"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.png",
+          "bytes": 860,
+          "sha256": "8e90a99ce7b324c413df6dfdaef1e788491eb095ecc7893a02c575f53891918b"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.anim.png",
+          "bytes": 1470,
+          "sha256": "e4b596091e99f2d9f0b17c65d0aa0af4b04be3fe244cff2cb7b02870a01aab45"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.png",
+          "bytes": 866,
+          "sha256": "6cb8ce52273388b0e498b36c8d567512d6127c961193e616db256b56fcb86987"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.anim.png",
+          "bytes": 1482,
+          "sha256": "866f75d52c9efa081c0b64fa5ad7d56ded6e54af999b7963b74aeabf818c9f51"
+        }
+      ]
+    },
+    {
+      "id": "b1-45-rezerwacja-telefon",
+      "lessonId": "b1-45-rezerwacja-telefon",
+      "files": [
+        {
+          "path": "sprites/light/obj.bed.png",
+          "bytes": 259,
+          "sha256": "01b56817d20702afbb6c7d6278b8da58b84a2d7ffb575b67bb3b69192ba4e9e4"
+        },
+        {
+          "path": "sprites/dark/obj.bed.png",
+          "bytes": 261,
+          "sha256": "f515a525e5be7515bee41113f7209873692d2ecdeef083b68566a93a7bffae62"
+        },
+        {
+          "path": "sprites/light/obj.breakfast.png",
+          "bytes": 267,
+          "sha256": "c3094d6075a4534f32ff186a4d6c89d662db305e29f6c336938e42a8cbf94d8e"
+        },
+        {
+          "path": "sprites/dark/obj.breakfast.png",
+          "bytes": 272,
+          "sha256": "c888c342801169c43ff1f0bb0a8020eba0492eda6a8d3fc98290cc13939802dd"
+        },
+        {
+          "path": "sprites/light/obj.calendar.png",
+          "bytes": 189,
+          "sha256": "b3f97ae76c945c63abd30c9012206cdec4432be3146cea870d3f9c59eda23f9a"
+        },
+        {
+          "path": "sprites/dark/obj.calendar.png",
+          "bytes": 192,
+          "sha256": "1ef19dadee224790ca17df93092ae03f2349da995c58306f589ac156622267d6"
+        },
+        {
+          "path": "sprites/light/obj.card.png",
+          "bytes": 185,
+          "sha256": "cccb10ad66352c11e3a55e8eb8c54b365f47d6d3df287054ab855e1c23925751"
+        },
+        {
+          "path": "sprites/dark/obj.card.png",
+          "bytes": 189,
+          "sha256": "329b7e7e78fed5f7338b69317677d9b8b825a0ead6461b98d3241408f4e54f28"
+        },
+        {
+          "path": "sprites/light/obj.phone.png",
+          "bytes": 181,
+          "sha256": "18793459561c48cc865afaf90da7aa26d0c176a8b8dd29abbc3753740ef7dce5"
+        },
+        {
+          "path": "sprites/dark/obj.phone.png",
+          "bytes": 181,
+          "sha256": "91c4e56b63218b0df78b1361da2a92fa97e73a39df3a80de0662964a72e041ae"
+        },
+        {
+          "path": "sprites/light/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "03f55c852792dd918f330a6c3d0a7f9819ecd5d31e92bbb9a6f09c165495b051"
+        },
+        {
+          "path": "sprites/dark/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "a1bffcfe2a505b4e263a6a9e632a5e9fd3f916677a76def608ec97bb18007332"
+        },
+        {
+          "path": "sprites/light/scene.living-room.png",
+          "bytes": 845,
+          "sha256": "c67f49185387b1f08b728f57885f2d04f3d3fa170dafe6b324697a621e343ac9"
+        },
+        {
+          "path": "sprites/dark/scene.living-room.png",
+          "bytes": 852,
+          "sha256": "34eb812cecff3dfdbc61a5c107ca6aba6c35c4e756d216154c101ab173b37c55"
+        }
+      ]
+    },
+    {
+      "id": "b1-46-opozniony-lot",
+      "lessonId": "b1-46-opozniony-lot",
+      "files": [
+        {
+          "path": "sprites/light/obj.clock.png",
+          "bytes": 294,
+          "sha256": "de33fd741b32da45e156bb5bb0821d07bf1b9f4aed9e0dfb43ed951bb0075a4b"
+        },
+        {
+          "path": "sprites/dark/obj.clock.png",
+          "bytes": 300,
+          "sha256": "0ba9f9b2e4da96f4b1ff12c527d4b035bbaae7bf5bc4f0b91ad74ce662155665"
+        },
+        {
+          "path": "sprites/light/obj.flight-board.png",
+          "bytes": 200,
+          "sha256": "972c5e29ae15485828b338e3fd477342e9a5172f02b42262a9725f590b57e749"
+        },
+        {
+          "path": "sprites/dark/obj.flight-board.png",
+          "bytes": 205,
+          "sha256": "4199338a4c1c80e4f1cf7e47d8dd6db3257c93e5c7a924a90f6d99afe744e2d7"
+        },
+        {
+          "path": "sprites/light/obj.plane.png",
+          "bytes": 229,
+          "sha256": "916ec59d47c7dec4ce0fcd02d549fdc56708d11235ddd5d509d556deddb2b0f3"
+        },
+        {
+          "path": "sprites/light/obj.plane.anim.png",
+          "bytes": 347,
+          "sha256": "b85848aac0d747b1049fd611f055e4a6d1ca5da0c0eddc6d5469ebc197d76d61"
+        },
+        {
+          "path": "sprites/dark/obj.plane.png",
+          "bytes": 235,
+          "sha256": "775adb6ac491fc63e2997127f111ed079ae7dd64d9f735253c0b6fe9665e146d"
+        },
+        {
+          "path": "sprites/dark/obj.plane.anim.png",
+          "bytes": 358,
+          "sha256": "c765b1e3b2995454ac9bdcf0239d3598ff3187bc29b6af39a428f83b22c01a98"
+        },
+        {
+          "path": "sprites/light/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "b29fb74ad8b3db8c9ca3b822d9e56181cbbcba3fe1b55fafb69f1da0a93c5c35"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "7d99195e25a6e5f126e235338c05f34076cd7e4167322e0ecce98a4d8d8be600"
+        },
+        {
+          "path": "sprites/light/obj.voucher.png",
+          "bytes": 233,
+          "sha256": "533534f4a999bb8550dc03dad0db4098a562dc4235d1fb898a27f343eff20e66"
+        },
+        {
+          "path": "sprites/dark/obj.voucher.png",
+          "bytes": 239,
+          "sha256": "a18b5e784350f837985a58b577fd94bdaf7da08f8459222f9b8ece74c25b3aec"
+        },
+        {
+          "path": "sprites/light/place.gate.png",
+          "bytes": 212,
+          "sha256": "595b44cf74380f78cc1a98c37c6470265e7a3673ac3e23c37d913208e7cca864"
+        },
+        {
+          "path": "sprites/dark/place.gate.png",
+          "bytes": 212,
+          "sha256": "6ed16340c8588347bacfab0b8cbf4256d3585c18af804443dc800102fafb3697"
+        },
+        {
+          "path": "sprites/light/scene.airport.png",
+          "bytes": 1027,
+          "sha256": "aca1d7cd8ffe1f2bb9deedbf830e2132fbdb8ff061b04967c5b34f606d4ba8a8"
+        },
+        {
+          "path": "sprites/light/scene.airport.anim.png",
+          "bytes": 1863,
+          "sha256": "13bc9c397c0d9e97e50e0f1c3b10d6430c0b05782473f62061e4813420bc7965"
+        },
+        {
+          "path": "sprites/dark/scene.airport.png",
+          "bytes": 1035,
+          "sha256": "20aadde5400f68430063bbca11b83f7ceda89daf3371b8aeb1fb18226a6ab30d"
+        },
+        {
+          "path": "sprites/dark/scene.airport.anim.png",
+          "bytes": 1875,
+          "sha256": "c0a18522a54876b0fc5e0c5d05db2efbd1b5daa3182e57684105861aa2f671e1"
+        }
+      ]
+    },
+    {
+      "id": "b1-47-wycieczka",
+      "lessonId": "b1-47-wycieczka",
+      "files": [
+        {
+          "path": "sprites/light/obj.camera.png",
+          "bytes": 329,
+          "sha256": "4d1fac3350265a33c427ad8a25acdf6ab42963da82a1f22ad15d2b7560922edf"
+        },
+        {
+          "path": "sprites/dark/obj.camera.png",
+          "bytes": 338,
+          "sha256": "cbb66a096a2f935e10aff1ee5d58d77916c8dc262187826bb47c49245360c6ed"
+        },
+        {
+          "path": "sprites/light/obj.guide.png",
+          "bytes": 338,
+          "sha256": "d6f6456fc0b49c8d1314f1f13c9d1421625da6ca5fb94dc08ed2704fd840f85f"
+        },
+        {
+          "path": "sprites/dark/obj.guide.png",
+          "bytes": 340,
+          "sha256": "95c0a619db93ac3cef72e449efa7f50b4cdac1dbfae956c8c585bb5d66e6b07b"
+        },
+        {
+          "path": "sprites/light/obj.map.png",
+          "bytes": 216,
+          "sha256": "71740da257b7fe31f8fa9bcb9d48478085d93bf55c3670687b1a52eee7676b12"
+        },
+        {
+          "path": "sprites/dark/obj.map.png",
+          "bytes": 219,
+          "sha256": "ce9c049bc3ee49ac1a7f5d8f9573e8ffa51e911dfcac2c04c0734e45fd254146"
+        },
+        {
+          "path": "sprites/light/obj.ticket.png",
+          "bytes": 196,
+          "sha256": "7b54e1174a24936d992d8fb2f8ade424e3e7f2f51aee2a6ba943b3dbe96e9cb0"
+        },
+        {
+          "path": "sprites/dark/obj.ticket.png",
+          "bytes": 200,
+          "sha256": "8d1dd729f5cf90fb2b847ed4339fe884fec0f54aa121810452eddc9cc3384e61"
+        },
+        {
+          "path": "sprites/light/place.castle.png",
+          "bytes": 286,
+          "sha256": "35a832be74f817bddcd16df7bcfb64400548242db928caeaf89ef0ddd6544948"
+        },
+        {
+          "path": "sprites/dark/place.castle.png",
+          "bytes": 287,
+          "sha256": "3c819d9fe93394c64390c4c196af465a9a1f51e50bfba9d86182bd98d94680df"
+        },
+        {
+          "path": "sprites/light/place.church.png",
+          "bytes": 293,
+          "sha256": "9acad85fb00051178859a8117c27179a6cd5d4768c473c095eb84dc42f216177"
+        },
+        {
+          "path": "sprites/dark/place.church.png",
+          "bytes": 296,
+          "sha256": "bf7d393b1ebdaafe541275cd834c4c577f932f075370e512b3d680046b2172f3"
+        },
+        {
+          "path": "sprites/light/scene.old-town.png",
+          "bytes": 1401,
+          "sha256": "641474ae74ca6f0fa378af6f3b170745477e449b081b667362579e4647744899"
+        },
+        {
+          "path": "sprites/light/scene.old-town.anim.png",
+          "bytes": 2329,
+          "sha256": "3c18a2b38b53918659ee2327f38315fe321a978a99b35461b693f83f36174271"
+        },
+        {
+          "path": "sprites/dark/scene.old-town.png",
+          "bytes": 1409,
+          "sha256": "b19c40dc2a7183f8673d2063c4dd6c770724bfc333251aea4b084432a497af12"
+        },
+        {
+          "path": "sprites/dark/scene.old-town.anim.png",
+          "bytes": 2340,
+          "sha256": "d2d9208257ff5d6f612f35e15e19acb95b3d909d9bf7a7cd01c6157fa7fa176d"
+        }
+      ]
+    },
+    {
+      "id": "b1-48-zaproszenie",
+      "lessonId": "b1-48-zaproszenie",
+      "files": [
+        {
+          "path": "sprites/light/obj.cake.png",
+          "bytes": 238,
+          "sha256": "b7ae6b549101d611f96cd84ea5c8268abeafd243dc0c944dd766155b174cfccc"
+        },
+        {
+          "path": "sprites/dark/obj.cake.png",
+          "bytes": 243,
+          "sha256": "8b3f8ae3702947a1206358c17b8d0ffee2a1a534ad4417d903e390252d4a1df0"
+        },
+        {
+          "path": "sprites/light/obj.flowers.png",
+          "bytes": 397,
+          "sha256": "807c49536506b58eab1d205a25516a8a79b4bee0a6b9fcb8f54aa2a21594645c"
+        },
+        {
+          "path": "sprites/dark/obj.flowers.png",
+          "bytes": 403,
+          "sha256": "f46627e74d2b1bfcc49cd3d1b671b9cd1883355e54ab03a67da0a4a39b9cd576"
+        },
+        {
+          "path": "sprites/light/obj.gift.png",
+          "bytes": 201,
+          "sha256": "bb6e6e8938a8e0475caf3b1b33885916195e1e3bc014ce439a5c71cd9d04dd4a"
+        },
+        {
+          "path": "sprites/dark/obj.gift.png",
+          "bytes": 201,
+          "sha256": "4a0f00f9fff04166003df853cd48c616462e70c138b7161a519e2f8d47fe2051"
+        },
+        {
+          "path": "sprites/light/obj.invitation.png",
+          "bytes": 199,
+          "sha256": "40eb96f5558921c27ee13b95a2f70528d1505b190d2fdc7cea678ba1099abd84"
+        },
+        {
+          "path": "sprites/dark/obj.invitation.png",
+          "bytes": 203,
+          "sha256": "97d7141cc4da4e62b9aea9d5a79e19302b91445009fa953b250da8a5b45e6977"
+        },
+        {
+          "path": "sprites/light/obj.plate.png",
+          "bytes": 248,
+          "sha256": "a31ccd5269e54ad7a24be883e83de17db3c5febdcc5870636229c5454602dc67"
+        },
+        {
+          "path": "sprites/dark/obj.plate.png",
+          "bytes": 255,
+          "sha256": "84469724c14a368e1f8527a4e2df63740db35870fdb240a333132955c1305e46"
+        },
+        {
+          "path": "sprites/light/obj.tea.png",
+          "bytes": 287,
+          "sha256": "f4c3a90016fed78e8434073e5533e06a2e52db344446252c24202005bad128e6"
+        },
+        {
+          "path": "sprites/dark/obj.tea.png",
+          "bytes": 293,
+          "sha256": "71a9da364d9667a9e24a6acfe54617f61df7d23dec7880cbe06b48574bba5054"
+        },
+        {
+          "path": "sprites/light/scene.dinner-table.png",
+          "bytes": 951,
+          "sha256": "de5ca56b4f8493f12a31993ac3aa91572906d4a34cb2f661e0d857dc12b390fd"
+        },
+        {
+          "path": "sprites/light/scene.dinner-table.anim.png",
+          "bytes": 1792,
+          "sha256": "d221eeea6a42c1a13f9cf10be546c188571d7ff54d83a922b3646db2af7be7d3"
+        },
+        {
+          "path": "sprites/dark/scene.dinner-table.png",
+          "bytes": 958,
+          "sha256": "4b0dcab95a611743ecfa492111720d02ff576686ac347c762f7af898df654e1b"
+        },
+        {
+          "path": "sprites/dark/scene.dinner-table.anim.png",
+          "bytes": 1797,
+          "sha256": "5ed0a19b435eb5841989b7d2ca3139beb5cc1c5debab18b0df729a43eefd7a79"
+        }
+      ]
+    },
+    {
+      "id": "b1-49-nagla-sytuacja",
+      "lessonId": "b1-49-nagla-sytuacja",
+      "files": [
+        {
+          "path": "sprites/light/obj.ambulance.png",
+          "bytes": 335,
+          "sha256": "30a30cefd7638427018265b0a4f8ed583fb23a7d6bf74023eb23bfe59fd1540c"
+        },
+        {
+          "path": "sprites/dark/obj.ambulance.png",
+          "bytes": 344,
+          "sha256": "7f40b852e01be24b038d1bdd15d38a5bc40479a00907ba1ff140c609a382b891"
+        },
+        {
+          "path": "sprites/light/obj.fire.png",
+          "bytes": 273,
+          "sha256": "f8ac684a75617a3ef980f5cce20baf2de43d4f4bae5713c01b6f908c065e6f7a"
+        },
+        {
+          "path": "sprites/dark/obj.fire.png",
+          "bytes": 275,
+          "sha256": "b03573fc9879db19a8fb3598537662b11fa3bfb30789144582295eb57fd619f3"
+        },
+        {
+          "path": "sprites/light/obj.phone.png",
+          "bytes": 181,
+          "sha256": "18793459561c48cc865afaf90da7aa26d0c176a8b8dd29abbc3753740ef7dce5"
+        },
+        {
+          "path": "sprites/dark/obj.phone.png",
+          "bytes": 181,
+          "sha256": "91c4e56b63218b0df78b1361da2a92fa97e73a39df3a80de0662964a72e041ae"
+        },
+        {
+          "path": "sprites/light/obj.police-car.png",
+          "bytes": 285,
+          "sha256": "5d0285c0a327ff02aff6bf58c9c35afb17f132ad4f1ce63ec2dbe59722ce930f"
+        },
+        {
+          "path": "sprites/dark/obj.police-car.png",
+          "bytes": 292,
+          "sha256": "d2b67df03a5a8e1a912e10985ab8f74ef1608da773bfce93c10500f563d11729"
+        },
+        {
+          "path": "sprites/light/obj.siren.png",
+          "bytes": 242,
+          "sha256": "910ef371fc197939cd52fb05e17665e4f65830c48df42abf0aaf89a798fa460f"
+        },
+        {
+          "path": "sprites/dark/obj.siren.png",
+          "bytes": 242,
+          "sha256": "f647cea0b951cbe57f9ae82986a89eb5476ec49d1a80fc758f9c84ea6f9dcd09"
+        },
+        {
+          "path": "sprites/light/place.hospital.png",
+          "bytes": 225,
+          "sha256": "a188ae6761b07404c180c2e6eab1e9365e11bae5b0d0aab044f13607e3e05d48"
+        },
+        {
+          "path": "sprites/dark/place.hospital.png",
+          "bytes": 229,
+          "sha256": "40695513c05a5658e7c73a9ac583f1a9a57a26ac0f94cd81d86bd12b9f67d8b0"
+        },
+        {
+          "path": "sprites/light/scene.night-street.png",
+          "bytes": 845,
+          "sha256": "95c1e508ef5b68a26b113eb25e227f3ff06969bfd5d9c505ff5696d2aa40a494"
+        },
+        {
+          "path": "sprites/dark/scene.night-street.png",
+          "bytes": 855,
+          "sha256": "e1f92576269e88024fdf6954cb657f2375d0d579c68b70df8a153e496275eefb"
+        }
+      ]
+    },
+    {
+      "id": "b1-50-wymeldowanie",
+      "lessonId": "b1-50-wymeldowanie",
+      "files": [
+        {
+          "path": "sprites/light/obj.bill.png",
+          "bytes": 162,
+          "sha256": "5eaa743a17c183e45a88bc1805488074be606002049b3dc7ce39004c543b9243"
+        },
+        {
+          "path": "sprites/dark/obj.bill.png",
+          "bytes": 165,
+          "sha256": "21ae240ea2e4cb375fc52652c8d99a9477ff63dadf140b9d1874ef24a0451145"
+        },
+        {
+          "path": "sprites/light/obj.key-card.png",
+          "bytes": 185,
+          "sha256": "f05c18528a00b7c6282fd2624bdda0cf99428852367f8e2f4c919958a51d3cd3"
+        },
+        {
+          "path": "sprites/dark/obj.key-card.png",
+          "bytes": 189,
+          "sha256": "7956881b4dea4e4e5bb98b2fe7bce1c14e09611904fca8b8aebcccd36ef35ddc"
+        },
+        {
+          "path": "sprites/light/obj.minibar.png",
+          "bytes": 186,
+          "sha256": "a860e5d68b3f8a35055ec5fe2603065895c10917454b82431ddbbd5d3907b2e1"
+        },
+        {
+          "path": "sprites/dark/obj.minibar.png",
+          "bytes": 189,
+          "sha256": "4bfd33cc5c05657a222c396757910823ce06af30c6537086b12f4d49df3f84c5"
+        },
+        {
+          "path": "sprites/light/obj.receipt.png",
+          "bytes": 161,
+          "sha256": "9b86441f7b197c1407c0b69b1df1b8a2506f606e86cf2eaba3f72e9681093818"
+        },
+        {
+          "path": "sprites/dark/obj.receipt.png",
+          "bytes": 164,
+          "sha256": "902db4139ee0feaeec861be7b865a128e968c0bfe3b1f8314f9b5aeb595b3ebd"
+        },
+        {
+          "path": "sprites/light/obj.taxi.png",
+          "bytes": 298,
+          "sha256": "d1bcc723d70e2936c81bbe8d5b33c45d3e25294db01cafd9269d1b7715832ba8"
+        },
+        {
+          "path": "sprites/dark/obj.taxi.png",
+          "bytes": 302,
+          "sha256": "c4426b2461f665f7423426a47fdeffcc7dc46424d74f94ee7bd115d95832a701"
+        },
+        {
+          "path": "sprites/light/place.reception.png",
+          "bytes": 256,
+          "sha256": "5a35864607198093aa691ad673b6b9bd4dc2f49aef733ead493abc542d69677d"
+        },
+        {
+          "path": "sprites/dark/place.reception.png",
+          "bytes": 260,
+          "sha256": "cd5dcabe63a6b8df5747698b2890ab1e4387a76a59d46ac91c1e8812b17a7e7c"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.png",
+          "bytes": 860,
+          "sha256": "8e90a99ce7b324c413df6dfdaef1e788491eb095ecc7893a02c575f53891918b"
+        },
+        {
+          "path": "sprites/light/scene.hotel-lobby.anim.png",
+          "bytes": 1470,
+          "sha256": "e4b596091e99f2d9f0b17c65d0aa0af4b04be3fe244cff2cb7b02870a01aab45"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.png",
+          "bytes": 866,
+          "sha256": "6cb8ce52273388b0e498b36c8d567512d6127c961193e616db256b56fcb86987"
+        },
+        {
+          "path": "sprites/dark/scene.hotel-lobby.anim.png",
+          "bytes": 1482,
+          "sha256": "866f75d52c9efa081c0b64fa5ad7d56ded6e54af999b7963b74aeabf818c9f51"
+        }
+      ]
+    },
+    {
+      "id": "b1-51-bylem-widzialem",
+      "lessonId": "b1-51-bylem-widzialem",
+      "files": [
+        {
+          "path": "sprites/light/obj.calendar.png",
+          "bytes": 189,
+          "sha256": "b3f97ae76c945c63abd30c9012206cdec4432be3146cea870d3f9c59eda23f9a"
+        },
+        {
+          "path": "sprites/dark/obj.calendar.png",
+          "bytes": 192,
+          "sha256": "1ef19dadee224790ca17df93092ae03f2349da995c58306f589ac156622267d6"
+        },
+        {
+          "path": "sprites/light/obj.calendar-year.png",
+          "bytes": 197,
+          "sha256": "e6e1ea4e17428c4357649f0d7a5cacfc29708107be00cc2c69faf04cac3d6af9"
+        },
+        {
+          "path": "sprites/dark/obj.calendar-year.png",
+          "bytes": 201,
+          "sha256": "c0867fe1dd1aeb62e155dce8c629e641a97818c38e9a1a047672ed398761b7b5"
+        },
+        {
+          "path": "sprites/light/obj.check.png",
+          "bytes": 202,
+          "sha256": "8d2ee258fac4432a30bfd45a87b8e3530a094a6c58650a46257dd6461be890bc"
+        },
+        {
+          "path": "sprites/dark/obj.check.png",
+          "bytes": 203,
+          "sha256": "8af7369ca272bc0c7684e89b97e019127e35dfbbaa73a9f3760ebc30751d2e72"
+        },
+        {
+          "path": "sprites/light/obj.cross.png",
+          "bytes": 236,
+          "sha256": "15601b9c6ca455c042bc191712067e998a19c79aebd01370d98b6abd9f906634"
+        },
+        {
+          "path": "sprites/dark/obj.cross.png",
+          "bytes": 238,
+          "sha256": "b3703bee824693907851f3a902846ffb83bbe3f06f043246a4a01cbe7ac0cb24"
+        },
+        {
+          "path": "sprites/light/obj.hourglass.png",
+          "bytes": 268,
+          "sha256": "f8c1d8d93ffc567d5564c9d4f525126f9ce978a7800c7f7ae5bd126b1570758e"
+        },
+        {
+          "path": "sprites/dark/obj.hourglass.png",
+          "bytes": 268,
+          "sha256": "ec772eaebfafa51b0048ee5fee1c302bae9e5c5d5ccec6b06e78f0e6a637fbe5"
+        },
+        {
+          "path": "sprites/light/obj.question.png",
+          "bytes": 266,
+          "sha256": "19c5db3be46a274260cbf503e34ca0bb975593e10a07188650bcd483e24dd949"
+        },
+        {
+          "path": "sprites/dark/obj.question.png",
+          "bytes": 274,
+          "sha256": "0a516842ebf0811f4d4510fda94fd176b9b4ef6482358670b4c51cc7ea07d56f"
+        },
+        {
+          "path": "sprites/light/scene.library.png",
+          "bytes": 1067,
+          "sha256": "7421ee498fc1fc9226295cd724ef540806db598fa13135a8ef12487479acf494"
+        },
+        {
+          "path": "sprites/dark/scene.library.png",
+          "bytes": 1068,
+          "sha256": "901082ba2d27a0cca778aa7dbc03112276e44fa34e5fbf9ba97ddffd8bd640ae"
+        }
+      ]
+    },
+    {
+      "id": "b1-52-uprzejme-prosby",
+      "lessonId": "b1-52-uprzejme-prosby",
+      "files": [
+        {
+          "path": "sprites/light/obj.gift.png",
+          "bytes": 201,
+          "sha256": "bb6e6e8938a8e0475caf3b1b33885916195e1e3bc014ce439a5c71cd9d04dd4a"
+        },
+        {
+          "path": "sprites/dark/obj.gift.png",
+          "bytes": 201,
+          "sha256": "4a0f00f9fff04166003df853cd48c616462e70c138b7161a519e2f8d47fe2051"
+        },
+        {
+          "path": "sprites/light/obj.head.png",
+          "bytes": 308,
+          "sha256": "f6cc1221a5329aa80aef458ec72caed2cd72ccadb8b37a6fbdc5507efcae4a76"
+        },
+        {
+          "path": "sprites/dark/obj.head.png",
+          "bytes": 312,
+          "sha256": "d09cce1ffa7a9764d76402777dadd187106624df72144b84cf9200cf83a27592"
+        },
+        {
+          "path": "sprites/light/obj.help.png",
+          "bytes": 269,
+          "sha256": "ec15dafec7c4875b7732716463a5624aa87362887e63ffe5233696ee1a5b93a3"
+        },
+        {
+          "path": "sprites/dark/obj.help.png",
+          "bytes": 269,
+          "sha256": "e8745f9c5dcf704126ae60e0f9bb4e393b5e751225420d85891dba368fbdff47"
+        },
+        {
+          "path": "sprites/light/obj.question.png",
+          "bytes": 266,
+          "sha256": "19c5db3be46a274260cbf503e34ca0bb975593e10a07188650bcd483e24dd949"
+        },
+        {
+          "path": "sprites/dark/obj.question.png",
+          "bytes": 274,
+          "sha256": "0a516842ebf0811f4d4510fda94fd176b9b4ef6482358670b4c51cc7ea07d56f"
+        },
+        {
+          "path": "sprites/light/obj.speech-bubble.png",
+          "bytes": 190,
+          "sha256": "30a192ba2f365e7aadc53927494d01e36e99b9924b37b86ddbcaec358ff26f69"
+        },
+        {
+          "path": "sprites/dark/obj.speech-bubble.png",
+          "bytes": 194,
+          "sha256": "a7faae844680f75dc90d6b6ff9b0fac11ea972ca92abd2a1b46185f4077f6d44"
+        },
+        {
+          "path": "sprites/light/obj.wave.png",
+          "bytes": 317,
+          "sha256": "b2914bf9551504fed09da9f29a0969f8951aaf0b33519542c6df19137d0589d4"
+        },
+        {
+          "path": "sprites/dark/obj.wave.png",
+          "bytes": 316,
+          "sha256": "7a0fac7746b58f86696e4946453f06bbbd6c8970cd8a9f06f4c515c491dfe8f6"
+        },
+        {
+          "path": "sprites/light/scene.library.png",
+          "bytes": 1067,
+          "sha256": "7421ee498fc1fc9226295cd724ef540806db598fa13135a8ef12487479acf494"
+        },
+        {
+          "path": "sprites/dark/scene.library.png",
+          "bytes": 1068,
+          "sha256": "901082ba2d27a0cca778aa7dbc03112276e44fa34e5fbf9ba97ddffd8bd640ae"
+        }
+      ]
+    },
+    {
+      "id": "b1-53-plaza",
+      "lessonId": "b1-53-plaza",
+      "files": [
+        {
+          "path": "sprites/light/obj.deckchair.png",
+          "bytes": 334,
+          "sha256": "1b8d0e1e8fef7aa3e12ff0eb7a26fc8062d328c8cbefed2a451c3cb8afca54fa"
+        },
+        {
+          "path": "sprites/dark/obj.deckchair.png",
+          "bytes": 342,
+          "sha256": "26e97e38cef11d0c5f7213c92f05e7c08da2e7ee56cac39bd1c03b013ffb3699"
+        },
+        {
+          "path": "sprites/light/obj.sun-cream.png",
+          "bytes": 229,
+          "sha256": "5f6e618c3037b51d1b25a744d8a15039b6976dfceb4c24a60836e593d52b95d6"
+        },
+        {
+          "path": "sprites/dark/obj.sun-cream.png",
+          "bytes": 233,
+          "sha256": "0898b09cba37ca3f1546f434471d025bce4a31755c6be5f3b932acebd1bb920b"
+        },
+        {
+          "path": "sprites/light/obj.towel.png",
+          "bytes": 192,
+          "sha256": "cf3f7f9d6abd3c49f2ef84b3e8cf538bf1010b4e0ee8ddfeb3cd5263eeb5fc0c"
+        },
+        {
+          "path": "sprites/dark/obj.towel.png",
+          "bytes": 196,
+          "sha256": "bdad3dc5b9635fff1d8fe385635adc6cb437b263e52cfb65f101d880eec24096"
+        },
+        {
+          "path": "sprites/light/obj.umbrella.png",
+          "bytes": 311,
+          "sha256": "f8353983e92c14657ccc5813ede9df76c72fd30c23de421584cb95d059334eb1"
+        },
+        {
+          "path": "sprites/dark/obj.umbrella.png",
+          "bytes": 316,
+          "sha256": "b6b3e596398ead59c1d31357e579e8fb48ba7b312011151dbe5d655f6b727e27"
+        },
+        {
+          "path": "sprites/light/place.beach.png",
+          "bytes": 287,
+          "sha256": "260f55813342fd02b5fba05b63acd3b2585d5591f33515eccbfb2d3e2cdf2f48"
+        },
+        {
+          "path": "sprites/dark/place.beach.png",
+          "bytes": 293,
+          "sha256": "1b0f13a5b091e74f38d9e4854cdaf3b18e93da53a2e049c18bf970722f84b445"
+        },
+        {
+          "path": "sprites/light/place.sea.png",
+          "bytes": 273,
+          "sha256": "6063bd1008db82a39fe717bf82593169d545d48df982ea10fe21147048892d73"
+        },
+        {
+          "path": "sprites/dark/place.sea.png",
+          "bytes": 278,
+          "sha256": "f13d9d8ad8f28bac5fbc55a038893b8f5beb1e3bf93b2b97fcdc1377937e68a5"
+        },
+        {
+          "path": "sprites/light/scene.beach.png",
+          "bytes": 906,
+          "sha256": "fb488e966f4b40f8d25aedd44d3a694802525d6b6bdd4ca87849d0e8c699ee91"
+        },
+        {
+          "path": "sprites/light/scene.beach.anim.png",
+          "bytes": 1754,
+          "sha256": "56018970536c8c84622a629fedf4ed2587673fd183720c32dc77056782d3a476"
+        },
+        {
+          "path": "sprites/dark/scene.beach.png",
+          "bytes": 914,
+          "sha256": "260f03f41497ead5a500a7818ffae53dee67b4b1875c86acf12ffa953bfc4b52"
+        },
+        {
+          "path": "sprites/dark/scene.beach.anim.png",
+          "bytes": 1765,
+          "sha256": "3c5cb09623e36e44af1c1f5d1e2cfd4753c48396ed7542d4ba568480b63633c8"
+        }
+      ]
+    },
+    {
+      "id": "b2-54-strona-bierna",
+      "lessonId": "b2-54-strona-bierna",
+      "files": [
+        {
+          "path": "sprites/light/obj.broken-box.png",
+          "bytes": 261,
+          "sha256": "bc7f9d9a05a6953a5160acb6381da804c28019c4a76e9a1a864601b3b06cfd98"
+        },
+        {
+          "path": "sprites/dark/obj.broken-box.png",
+          "bytes": 264,
+          "sha256": "55b99771e0762356e4f9d65fb813b3354835797a788738b75f38f085fc01b623"
+        },
+        {
+          "path": "sprites/light/obj.lost-tag.png",
+          "bytes": 251,
+          "sha256": "30ee16290d8e39c374bea49cec8e31734ec3689e613cb789a053f24056161390"
+        },
+        {
+          "path": "sprites/dark/obj.lost-tag.png",
+          "bytes": 254,
+          "sha256": "93a2b7ef079fd4979fb2bef4fb5b5f15e3967b8cf693bebf15920b2cd08b3d68"
+        },
+        {
+          "path": "sprites/light/obj.magnifier.png",
+          "bytes": 264,
+          "sha256": "4e740152484256c59a111f563587b03e587db54a7f30b34a9878a49617425cc5"
+        },
+        {
+          "path": "sprites/dark/obj.magnifier.png",
+          "bytes": 267,
+          "sha256": "1aa268c15dfd458c40a863e290b175888702200b9543651045f1cd0aec771b7e"
+        },
+        {
+          "path": "sprites/light/obj.parcel.png",
+          "bytes": 173,
+          "sha256": "bd8dbd9c054250febcceb0d51d602e780ab371a04343ae005bacb9ddc6f036c2"
+        },
+        {
+          "path": "sprites/dark/obj.parcel.png",
+          "bytes": 176,
+          "sha256": "2bee8ffc6cdee9c1b4bf1df7cc194c608d8e2739d74778046c79ab9147e60c82"
+        },
+        {
+          "path": "sprites/light/obj.thief.png",
+          "bytes": 298,
+          "sha256": "7ef98e01e7cfaf14424ecdbeaaba53615677d77d08401d07f1ea4af9676fa8b3"
+        },
+        {
+          "path": "sprites/dark/obj.thief.png",
+          "bytes": 304,
+          "sha256": "edd588e6645e47ee2092dd79cc61f8761a9d230137d31d38c0ff0724df035463"
+        },
+        {
+          "path": "sprites/light/obj.wrench.png",
+          "bytes": 248,
+          "sha256": "108005c460db7c3084fc41d0b89a3530128bfaf3573452c577ed3ee84738e1c0"
+        },
+        {
+          "path": "sprites/dark/obj.wrench.png",
+          "bytes": 248,
+          "sha256": "894f1b2b1fb3e43b5dd1d1dbf1d2ff69ef967be6795d181898de3406025f744e"
+        },
+        {
+          "path": "sprites/light/scene.library.png",
+          "bytes": 1067,
+          "sha256": "7421ee498fc1fc9226295cd724ef540806db598fa13135a8ef12487479acf494"
+        },
+        {
+          "path": "sprites/dark/scene.library.png",
+          "bytes": 1068,
+          "sha256": "901082ba2d27a0cca778aa7dbc03112276e44fa34e5fbf9ba97ddffd8bd640ae"
+        }
+      ]
+    },
+    {
+      "id": "b2-55-wynajem-mieszkania",
+      "lessonId": "b2-55-wynajem-mieszkania",
+      "files": [
+        {
+          "path": "sprites/light/obj.bill.png",
+          "bytes": 162,
+          "sha256": "5eaa743a17c183e45a88bc1805488074be606002049b3dc7ce39004c543b9243"
+        },
+        {
+          "path": "sprites/dark/obj.bill.png",
+          "bytes": 165,
+          "sha256": "21ae240ea2e4cb375fc52652c8d99a9477ff63dadf140b9d1874ef24a0451145"
+        },
+        {
+          "path": "sprites/light/obj.coin.png",
+          "bytes": 285,
+          "sha256": "0f20441515bdeed8e2c8309b112b5cae669a1f341e057d850b9b75ec5505420b"
+        },
+        {
+          "path": "sprites/dark/obj.coin.png",
+          "bytes": 289,
+          "sha256": "9ad71bd574e7af7887ce5978b8c26976e4c38341953d8d83709a88611bcd056a"
+        },
+        {
+          "path": "sprites/light/obj.contract.png",
+          "bytes": 226,
+          "sha256": "ff0fcaa064cb1b5420039728d646b9c23583776911e6ff8ff8e6b1786bcd1be0"
+        },
+        {
+          "path": "sprites/dark/obj.contract.png",
+          "bytes": 230,
+          "sha256": "7d83af1304bf3f071d5939ba140deba5f125489a9b5c08772388f12d91252844"
+        },
+        {
+          "path": "sprites/light/obj.house.png",
+          "bytes": 284,
+          "sha256": "2d5f719313ada45953e123e110f28c2682c1ee828d2a8dbc16bcc9678ab292fd"
+        },
+        {
+          "path": "sprites/dark/obj.house.png",
+          "bytes": 286,
+          "sha256": "492f707c5537101370a738423faf0fbe52f8c28ff2c1f6c9ab7d65c76a84e58e"
+        },
+        {
+          "path": "sprites/light/obj.key.png",
+          "bytes": 242,
+          "sha256": "7d233cb4245f6322ca53fc6e42b4f356f203ec36ddedc4487a23f51998b7f75b"
+        },
+        {
+          "path": "sprites/dark/obj.key.png",
+          "bytes": 247,
+          "sha256": "d5bd02b2e0a7a29bcb40919fad26bd88aa8bfd7de596ea6aa6740c640d883fa2"
+        },
+        {
+          "path": "sprites/light/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "03f55c852792dd918f330a6c3d0a7f9819ecd5d31e92bbb9a6f09c165495b051"
+        },
+        {
+          "path": "sprites/dark/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "a1bffcfe2a505b4e263a6a9e632a5e9fd3f916677a76def608ec97bb18007332"
+        },
+        {
+          "path": "sprites/light/scene.apartment.png",
+          "bytes": 865,
+          "sha256": "99ff8d01a5ae15ef634448682eb3a4879e3216c78611b0af1434f0e32cff8e00"
+        },
+        {
+          "path": "sprites/dark/scene.apartment.png",
+          "bytes": 870,
+          "sha256": "1f74502228df6ac341b9d2defcf478557d6b24d98aaa2260d4989e3c6ed222d3"
+        }
+      ]
+    },
+    {
+      "id": "b2-56-mowa-zalezna",
+      "lessonId": "b2-56-mowa-zalezna",
+      "files": [
+        {
+          "path": "sprites/light/obj.answer.png",
+          "bytes": 220,
+          "sha256": "3770c6be191811f8bc6a6ef6282aab6fef9010d4520f256e3d6cf331b2667018"
+        },
+        {
+          "path": "sprites/dark/obj.answer.png",
+          "bytes": 224,
+          "sha256": "82c6dd72d87fd71cf8c6be4593a8c8b630eb63cf87833ed7f37893f0792ab62d"
+        },
+        {
+          "path": "sprites/light/obj.envelope.png",
+          "bytes": 281,
+          "sha256": "7bced1a2a94af9d28b819e42fdad6d17b623929c59277bbb1a7dfe8cc2dc4e91"
+        },
+        {
+          "path": "sprites/dark/obj.envelope.png",
+          "bytes": 290,
+          "sha256": "d1c10b1ca57a27d58b8389ebcf3e3ef063eaaae7c29069313f58f86cc2c89919"
+        },
+        {
+          "path": "sprites/light/obj.handshake.png",
+          "bytes": 200,
+          "sha256": "e08893da1c8e444412cd70342ac40a43009a23b4715c0c5e0a3d3cbcd43d9b28"
+        },
+        {
+          "path": "sprites/dark/obj.handshake.png",
+          "bytes": 200,
+          "sha256": "ea130c55f72b4c050b99d3b2fc22ce970a0f1111bd01086ca4af2d4199ae0093"
+        },
+        {
+          "path": "sprites/light/obj.question.png",
+          "bytes": 266,
+          "sha256": "19c5db3be46a274260cbf503e34ca0bb975593e10a07188650bcd483e24dd949"
+        },
+        {
+          "path": "sprites/dark/obj.question.png",
+          "bytes": 274,
+          "sha256": "0a516842ebf0811f4d4510fda94fd176b9b4ef6482358670b4c51cc7ea07d56f"
+        },
+        {
+          "path": "sprites/light/obj.speech-arrow.png",
+          "bytes": 239,
+          "sha256": "146c2c4f637e7ccdd4f35b74782c60cfcb3883915e5b772e5686a85b235d5f25"
+        },
+        {
+          "path": "sprites/dark/obj.speech-arrow.png",
+          "bytes": 242,
+          "sha256": "10601f008b78c5dcde35b33763e8e97f0a979716920a0b6b2dd4e32ff76a9853"
+        },
+        {
+          "path": "sprites/light/obj.speech-bubble.png",
+          "bytes": 190,
+          "sha256": "30a192ba2f365e7aadc53927494d01e36e99b9924b37b86ddbcaec358ff26f69"
+        },
+        {
+          "path": "sprites/dark/obj.speech-bubble.png",
+          "bytes": 194,
+          "sha256": "a7faae844680f75dc90d6b6ff9b0fac11ea972ca92abd2a1b46185f4077f6d44"
+        },
+        {
+          "path": "sprites/light/scene.library.png",
+          "bytes": 1067,
+          "sha256": "7421ee498fc1fc9226295cd724ef540806db598fa13135a8ef12487479acf494"
+        },
+        {
+          "path": "sprites/dark/scene.library.png",
+          "bytes": 1068,
+          "sha256": "901082ba2d27a0cca778aa7dbc03112276e44fa34e5fbf9ba97ddffd8bd640ae"
+        }
+      ]
+    },
+    {
+      "id": "b2-57-negocjacje",
+      "lessonId": "b2-57-negocjacje",
+      "files": [
+        {
+          "path": "sprites/light/obj.arrow-down.png",
+          "bytes": 192,
+          "sha256": "75b6f2a3d3ce2cac68fca7a7af4f22be440f208c2323ede85b654414f7dbdb74"
+        },
+        {
+          "path": "sprites/dark/obj.arrow-down.png",
+          "bytes": 192,
+          "sha256": "46e1d5251537e723809f58af343cdf62d0ca54410b019d4317074c364aa47d7f"
+        },
+        {
+          "path": "sprites/light/obj.cash.png",
+          "bytes": 245,
+          "sha256": "cd3bfa1a1908c11936cd554b572539ce59278d02a9b58fa8bfe0d2c8afd34e8c"
+        },
+        {
+          "path": "sprites/dark/obj.cash.png",
+          "bytes": 245,
+          "sha256": "c5ef0d6829946c90368025691829423aa50246beef3237c3390c608363dac0cb"
+        },
+        {
+          "path": "sprites/light/obj.discount-tag.png",
+          "bytes": 275,
+          "sha256": "f8a247215250db487b7e9dae0c7a839ac362468cf6d0bef2d9f6b2e5155f03cb"
+        },
+        {
+          "path": "sprites/dark/obj.discount-tag.png",
+          "bytes": 282,
+          "sha256": "03c791acdeeaa8d7e5d8c8b67fe851cef75b426cd0bc325e22e0b6e9ab36a6be"
+        },
+        {
+          "path": "sprites/light/obj.hand-coins.png",
+          "bytes": 298,
+          "sha256": "184b7f2b97b5fa7fc7b07aeeb2abc15087add4e33354fce1c30ddd5cc349f1b4"
+        },
+        {
+          "path": "sprites/dark/obj.hand-coins.png",
+          "bytes": 299,
+          "sha256": "43dc65084bec686090e2cb2b56e2e59034498553710fdd9bfe23e7aba5c01cb9"
+        },
+        {
+          "path": "sprites/light/obj.handshake.png",
+          "bytes": 200,
+          "sha256": "e08893da1c8e444412cd70342ac40a43009a23b4715c0c5e0a3d3cbcd43d9b28"
+        },
+        {
+          "path": "sprites/dark/obj.handshake.png",
+          "bytes": 200,
+          "sha256": "ea130c55f72b4c050b99d3b2fc22ce970a0f1111bd01086ca4af2d4199ae0093"
+        },
+        {
+          "path": "sprites/light/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "03f55c852792dd918f330a6c3d0a7f9819ecd5d31e92bbb9a6f09c165495b051"
+        },
+        {
+          "path": "sprites/dark/obj.price-tag.png",
+          "bytes": 209,
+          "sha256": "a1bffcfe2a505b4e263a6a9e632a5e9fd3f916677a76def608ec97bb18007332"
+        },
+        {
+          "path": "sprites/light/scene.market.png",
+          "bytes": 989,
+          "sha256": "d0296db200a69aa0239df5cf6c3e40a89fedd476636fbb7483b5350a86cf46ed"
+        },
+        {
+          "path": "sprites/light/scene.market.anim.png",
+          "bytes": 1842,
+          "sha256": "ecc6e114eda24a98c8bfffde1dd531e55e0e8843179e2be2d19e9d777152389f"
+        },
+        {
+          "path": "sprites/dark/scene.market.png",
+          "bytes": 996,
+          "sha256": "6f1bb38dcdcd9be4d636f4c17ea89ffeb887bb4f7d935e23eff47d329b183561"
+        },
+        {
+          "path": "sprites/dark/scene.market.anim.png",
+          "bytes": 1849,
+          "sha256": "e7254c23cb27edd619f918ce38c2d649acabf21c362eb0033b242e34eee2f047"
+        }
+      ]
+    },
+    {
+      "id": "b2-58-gdybym",
+      "lessonId": "b2-58-gdybym",
+      "files": [
+        {
+          "path": "sprites/light/obj.key.png",
+          "bytes": 242,
+          "sha256": "7d233cb4245f6322ca53fc6e42b4f356f203ec36ddedc4487a23f51998b7f75b"
+        },
+        {
+          "path": "sprites/dark/obj.key.png",
+          "bytes": 247,
+          "sha256": "d5bd02b2e0a7a29bcb40919fad26bd88aa8bfd7de596ea6aa6740c640d883fa2"
+        },
+        {
+          "path": "sprites/light/obj.map.png",
+          "bytes": 216,
+          "sha256": "71740da257b7fe31f8fa9bcb9d48478085d93bf55c3670687b1a52eee7676b12"
+        },
+        {
+          "path": "sprites/dark/obj.map.png",
+          "bytes": 219,
+          "sha256": "ce9c049bc3ee49ac1a7f5d8f9573e8ffa51e911dfcac2c04c0734e45fd254146"
+        },
+        {
+          "path": "sprites/light/obj.passport.png",
+          "bytes": 159,
+          "sha256": "6e90b37814310aaa5eacf15d64bb39be13eb368d632b6c52c79cab5a92c919ed"
+        },
+        {
+          "path": "sprites/dark/obj.passport.png",
+          "bytes": 160,
+          "sha256": "d9d687494cbe9e6fdec47ae9d65870cb7810d8ec3f82988787ebaa2883b8b5b6"
+        },
+        {
+          "path": "sprites/light/obj.ticket.png",
+          "bytes": 196,
+          "sha256": "7b54e1174a24936d992d8fb2f8ade424e3e7f2f51aee2a6ba943b3dbe96e9cb0"
+        },
+        {
+          "path": "sprites/dark/obj.ticket.png",
+          "bytes": 200,
+          "sha256": "8d1dd729f5cf90fb2b847ed4339fe884fec0f54aa121810452eddc9cc3384e61"
+        },
+        {
+          "path": "sprites/light/obj.train.png",
+          "bytes": 229,
+          "sha256": "d6740e108becaef040d82f81107226559df9dc8d5629bcad5926ef73660683b5"
+        },
+        {
+          "path": "sprites/dark/obj.train.png",
+          "bytes": 233,
+          "sha256": "4270d847e1d9addf000a51eddcf466120cddbbca95f547c3d664cfb3cde2d224"
+        },
+        {
+          "path": "sprites/light/obj.umbrella.png",
+          "bytes": 311,
+          "sha256": "f8353983e92c14657ccc5813ede9df76c72fd30c23de421584cb95d059334eb1"
+        },
+        {
+          "path": "sprites/dark/obj.umbrella.png",
+          "bytes": 316,
+          "sha256": "b6b3e596398ead59c1d31357e579e8fb48ba7b312011151dbe5d655f6b727e27"
+        },
+        {
+          "path": "sprites/light/scene.library.png",
+          "bytes": 1067,
+          "sha256": "7421ee498fc1fc9226295cd724ef540806db598fa13135a8ef12487479acf494"
+        },
+        {
+          "path": "sprites/dark/scene.library.png",
+          "bytes": 1068,
+          "sha256": "901082ba2d27a0cca778aa7dbc03112276e44fa34e5fbf9ba97ddffd8bd640ae"
+        }
+      ]
+    },
+    {
+      "id": "b2-59-ubezpieczenie",
+      "lessonId": "b2-59-ubezpieczenie",
+      "files": [
+        {
+          "path": "sprites/light/obj.insurance-card.png",
+          "bytes": 218,
+          "sha256": "c05fbc01fd11e721102e97e8f756196416f04c00b22980f61397431f8d085b7a"
+        },
+        {
+          "path": "sprites/dark/obj.insurance-card.png",
+          "bytes": 224,
+          "sha256": "90d4e2e50ccc0d6293b4153cc12a36c7b1f6c1bd92af8b31ca7f823774a458b7"
+        },
+        {
+          "path": "sprites/light/obj.medicine.png",
+          "bytes": 176,
+          "sha256": "272e69663d6fdc93f82ad3c2dd8862097912a50e70ceb04c2d0fcf85d4d3b9fe"
+        },
+        {
+          "path": "sprites/dark/obj.medicine.png",
+          "bytes": 178,
+          "sha256": "ee787cab6ab946cc7e178f863a9652ae83bff3fe113fb8736cb2299d6c3bb273"
+        },
+        {
+          "path": "sprites/light/obj.prescription.png",
+          "bytes": 180,
+          "sha256": "dd2b31ced0bf0fa6a40d9c04cb5f1adde22ebc088e564c19211d78e6d1458573"
+        },
+        {
+          "path": "sprites/dark/obj.prescription.png",
+          "bytes": 184,
+          "sha256": "64f73d9328a715b4a3a17f9527647327373edbfd5b49cd973414235ab2506f91"
+        },
+        {
+          "path": "sprites/light/obj.receipt.png",
+          "bytes": 161,
+          "sha256": "9b86441f7b197c1407c0b69b1df1b8a2506f606e86cf2eaba3f72e9681093818"
+        },
+        {
+          "path": "sprites/dark/obj.receipt.png",
+          "bytes": 164,
+          "sha256": "902db4139ee0feaeec861be7b865a128e968c0bfe3b1f8314f9b5aeb595b3ebd"
+        },
+        {
+          "path": "sprites/light/obj.stethoscope.png",
+          "bytes": 262,
+          "sha256": "c5755a258f16c83b382e8b1db7b776ef9f5a43b06dfe97d72af223a5ae7f59fb"
+        },
+        {
+          "path": "sprites/dark/obj.stethoscope.png",
+          "bytes": 265,
+          "sha256": "13c9c97f3222d83de459ed0110e5e6232a354bb6529942397231506b8229e084"
+        },
+        {
+          "path": "sprites/light/place.hospital.png",
+          "bytes": 225,
+          "sha256": "a188ae6761b07404c180c2e6eab1e9365e11bae5b0d0aab044f13607e3e05d48"
+        },
+        {
+          "path": "sprites/dark/place.hospital.png",
+          "bytes": 229,
+          "sha256": "40695513c05a5658e7c73a9ac583f1a9a57a26ac0f94cd81d86bd12b9f67d8b0"
+        },
+        {
+          "path": "sprites/light/scene.doctor.png",
+          "bytes": 778,
+          "sha256": "73f3e9555e0437f8e182546b5949f0e98a5da445f59a03e1de034bb38145404c"
+        },
+        {
+          "path": "sprites/dark/scene.doctor.png",
+          "bytes": 785,
+          "sha256": "069042590397c8d05f73f42a6d8f7a7d74c1502f699b680e900ea93c69815354"
+        }
+      ]
+    },
+    {
+      "id": "b2-60-opinie",
+      "lessonId": "b2-60-opinie",
+      "files": [
+        {
+          "path": "sprites/light/obj.face-happy.png",
+          "bytes": 269,
+          "sha256": "987e663f5b1eb00b6c6ab18b7a466504a7827929a0a88c5fed87ae43fae8ac23"
+        },
+        {
+          "path": "sprites/dark/obj.face-happy.png",
+          "bytes": 280,
+          "sha256": "ee9429706d74e4aa603bf806d9a221a030db84725c0d81cc72e802317041083f"
+        },
+        {
+          "path": "sprites/light/obj.face-sad.png",
+          "bytes": 311,
+          "sha256": "151c5c8591f7cbe45f61f0fafc5fccd260b63eea72ce42cf603a21fb67965c7d"
+        },
+        {
+          "path": "sprites/dark/obj.face-sad.png",
+          "bytes": 317,
+          "sha256": "c496f1b9f31fe12aedd44921a3e42c92178263d192a88cd44ee32234c46909df"
+        },
+        {
+          "path": "sprites/light/obj.question.png",
+          "bytes": 266,
+          "sha256": "19c5db3be46a274260cbf503e34ca0bb975593e10a07188650bcd483e24dd949"
+        },
+        {
+          "path": "sprites/dark/obj.question.png",
+          "bytes": 274,
+          "sha256": "0a516842ebf0811f4d4510fda94fd176b9b4ef6482358670b4c51cc7ea07d56f"
+        },
+        {
+          "path": "sprites/light/obj.speech-bubble.png",
+          "bytes": 190,
+          "sha256": "30a192ba2f365e7aadc53927494d01e36e99b9924b37b86ddbcaec358ff26f69"
+        },
+        {
+          "path": "sprites/dark/obj.speech-bubble.png",
+          "bytes": 194,
+          "sha256": "a7faae844680f75dc90d6b6ff9b0fac11ea972ca92abd2a1b46185f4077f6d44"
+        },
+        {
+          "path": "sprites/light/obj.thumbs-down.png",
+          "bytes": 189,
+          "sha256": "41ec00d3e70b010e4d9b638955f8c02a578f11e8c319522d78d664a035cf62e0"
+        },
+        {
+          "path": "sprites/dark/obj.thumbs-down.png",
+          "bytes": 189,
+          "sha256": "ef99ba2c57af8385e688e86e372a599cce351e8566aaf170aa250318c1be5302"
+        },
+        {
+          "path": "sprites/light/obj.thumbs-up.png",
+          "bytes": 189,
+          "sha256": "bf03218c4c8de5a72e01a72ee6f077f0c9c076af653c412c2a4a8e6ff012bedb"
+        },
+        {
+          "path": "sprites/dark/obj.thumbs-up.png",
+          "bytes": 190,
+          "sha256": "ac5abf62bbd3b6afd70288ab7548380a39ed66825f754f3771a5368b871d6309"
+        },
+        {
+          "path": "sprites/light/scene.dinner-table.png",
+          "bytes": 951,
+          "sha256": "de5ca56b4f8493f12a31993ac3aa91572906d4a34cb2f661e0d857dc12b390fd"
+        },
+        {
+          "path": "sprites/light/scene.dinner-table.anim.png",
+          "bytes": 1792,
+          "sha256": "d221eeea6a42c1a13f9cf10be546c188571d7ff54d83a922b3646db2af7be7d3"
+        },
+        {
+          "path": "sprites/dark/scene.dinner-table.png",
+          "bytes": 958,
+          "sha256": "4b0dcab95a611743ecfa492111720d02ff576686ac347c762f7af898df654e1b"
+        },
+        {
+          "path": "sprites/dark/scene.dinner-table.anim.png",
+          "bytes": 1797,
+          "sha256": "5ed0a19b435eb5841989b7d2ca3139beb5cc1c5debab18b0df729a43eefd7a79"
+        }
+      ]
+    },
+    {
+      "id": "b2-61-historia-z-podrozy",
+      "lessonId": "b2-61-historia-z-podrozy",
+      "files": [
+        {
+          "path": "sprites/light/obj.camera.png",
+          "bytes": 329,
+          "sha256": "4d1fac3350265a33c427ad8a25acdf6ab42963da82a1f22ad15d2b7560922edf"
+        },
+        {
+          "path": "sprites/dark/obj.camera.png",
+          "bytes": 338,
+          "sha256": "cbb66a096a2f935e10aff1ee5d58d77916c8dc262187826bb47c49245360c6ed"
+        },
+        {
+          "path": "sprites/light/obj.map.png",
+          "bytes": 216,
+          "sha256": "71740da257b7fe31f8fa9bcb9d48478085d93bf55c3670687b1a52eee7676b12"
+        },
+        {
+          "path": "sprites/dark/obj.map.png",
+          "bytes": 219,
+          "sha256": "ce9c049bc3ee49ac1a7f5d8f9573e8ffa51e911dfcac2c04c0734e45fd254146"
+        },
+        {
+          "path": "sprites/light/obj.photo.png",
+          "bytes": 214,
+          "sha256": "36f13e6b72be44e65f565ea4d71faf3dc1c91837cae188897dc1e9ce2563d49c"
+        },
+        {
+          "path": "sprites/dark/obj.photo.png",
+          "bytes": 217,
+          "sha256": "45803cb1050f6d3c7a5ec887b21e8f7f2bf648e0808d40e5f2fe38e5889ef9bf"
+        },
+        {
+          "path": "sprites/light/obj.rain.png",
+          "bytes": 268,
+          "sha256": "d4898b0c488b2bab0a3d4170c02033dcc0a036d825d8784b2a46f65bd8dc3ccb"
+        },
+        {
+          "path": "sprites/dark/obj.rain.png",
+          "bytes": 271,
+          "sha256": "d1a0ac40702d77c6402fc502b18ac0dc8de03e03232d0763a5b47b993a8e9206"
+        },
+        {
+          "path": "sprites/light/place.castle.png",
+          "bytes": 286,
+          "sha256": "35a832be74f817bddcd16df7bcfb64400548242db928caeaf89ef0ddd6544948"
+        },
+        {
+          "path": "sprites/dark/place.castle.png",
+          "bytes": 287,
+          "sha256": "3c819d9fe93394c64390c4c196af465a9a1f51e50bfba9d86182bd98d94680df"
+        },
+        {
+          "path": "sprites/light/place.church.png",
+          "bytes": 293,
+          "sha256": "9acad85fb00051178859a8117c27179a6cd5d4768c473c095eb84dc42f216177"
+        },
+        {
+          "path": "sprites/dark/place.church.png",
+          "bytes": 296,
+          "sha256": "bf7d393b1ebdaafe541275cd834c4c577f932f075370e512b3d680046b2172f3"
+        },
+        {
+          "path": "sprites/light/scene.old-town.png",
+          "bytes": 1401,
+          "sha256": "641474ae74ca6f0fa378af6f3b170745477e449b081b667362579e4647744899"
+        },
+        {
+          "path": "sprites/light/scene.old-town.anim.png",
+          "bytes": 2329,
+          "sha256": "3c18a2b38b53918659ee2327f38315fe321a978a99b35461b693f83f36174271"
+        },
+        {
+          "path": "sprites/dark/scene.old-town.png",
+          "bytes": 1409,
+          "sha256": "b19c40dc2a7183f8673d2063c4dd6c770724bfc333251aea4b084432a497af12"
+        },
+        {
+          "path": "sprites/dark/scene.old-town.anim.png",
+          "bytes": 2340,
+          "sha256": "d2d9208257ff5d6f612f35e15e19acb95b3d909d9bf7a7cd01c6157fa7fa176d"
+        }
+      ]
+    },
+    {
+      "id": "b2-62-zwyczaje",
+      "lessonId": "b2-62-zwyczaje",
+      "files": [
+        {
+          "path": "sprites/light/obj.bread.png",
+          "bytes": 258,
+          "sha256": "aea0b0c1880942c2da04a7504ac9b81972068a1a6b3e31cd259772ec98d890d8"
+        },
+        {
+          "path": "sprites/dark/obj.bread.png",
+          "bytes": 258,
+          "sha256": "abb87fe07857bb386796c46157f3b126be0fa3c8577a6b50857ae62857bdde68"
+        },
+        {
+          "path": "sprites/light/obj.coin.png",
+          "bytes": 285,
+          "sha256": "0f20441515bdeed8e2c8309b112b5cae669a1f341e057d850b9b75ec5505420b"
+        },
+        {
+          "path": "sprites/dark/obj.coin.png",
+          "bytes": 289,
+          "sha256": "9ad71bd574e7af7887ce5978b8c26976e4c38341953d8d83709a88611bcd056a"
+        },
+        {
+          "path": "sprites/light/obj.flowers.png",
+          "bytes": 397,
+          "sha256": "807c49536506b58eab1d205a25516a8a79b4bee0a6b9fcb8f54aa2a21594645c"
+        },
+        {
+          "path": "sprites/dark/obj.flowers.png",
+          "bytes": 403,
+          "sha256": "f46627e74d2b1bfcc49cd3d1b671b9cd1883355e54ab03a67da0a4a39b9cd576"
+        },
+        {
+          "path": "sprites/light/obj.gift.png",
+          "bytes": 201,
+          "sha256": "bb6e6e8938a8e0475caf3b1b33885916195e1e3bc014ce439a5c71cd9d04dd4a"
+        },
+        {
+          "path": "sprites/dark/obj.gift.png",
+          "bytes": 201,
+          "sha256": "4a0f00f9fff04166003df853cd48c616462e70c138b7161a519e2f8d47fe2051"
+        },
+        {
+          "path": "sprites/light/obj.shoes.png",
+          "bytes": 221,
+          "sha256": "0b0bc8b5ecbde8ce5356bee5242a85f90ba003223576fa8081ee4a229ef3a394"
+        },
+        {
+          "path": "sprites/dark/obj.shoes.png",
+          "bytes": 228,
+          "sha256": "1b7c484a8bbb8a8da6da15fb7fbe275c4de312db198580fcdefa59bd96552add"
+        },
+        {
+          "path": "sprites/light/obj.tea.png",
+          "bytes": 287,
+          "sha256": "f4c3a90016fed78e8434073e5533e06a2e52db344446252c24202005bad128e6"
+        },
+        {
+          "path": "sprites/dark/obj.tea.png",
+          "bytes": 293,
+          "sha256": "71a9da364d9667a9e24a6acfe54617f61df7d23dec7880cbe06b48574bba5054"
+        },
+        {
+          "path": "sprites/light/scene.dinner-table.png",
+          "bytes": 951,
+          "sha256": "de5ca56b4f8493f12a31993ac3aa91572906d4a34cb2f661e0d857dc12b390fd"
+        },
+        {
+          "path": "sprites/light/scene.dinner-table.anim.png",
+          "bytes": 1792,
+          "sha256": "d221eeea6a42c1a13f9cf10be546c188571d7ff54d83a922b3646db2af7be7d3"
+        },
+        {
+          "path": "sprites/dark/scene.dinner-table.png",
+          "bytes": 958,
+          "sha256": "4b0dcab95a611743ecfa492111720d02ff576686ac347c762f7af898df654e1b"
+        },
+        {
+          "path": "sprites/dark/scene.dinner-table.anim.png",
+          "bytes": 1797,
+          "sha256": "5ed0a19b435eb5841989b7d2ca3139beb5cc1c5debab18b0df729a43eefd7a79"
+        }
+      ]
+    },
+    {
+      "id": "b2-63-odwolany-lot",
+      "lessonId": "b2-63-odwolany-lot",
+      "files": [
+        {
+          "path": "sprites/light/obj.boarding-pass.png",
+          "bytes": 187,
+          "sha256": "b11841320b4d87432ad9d9a0e4302744112440df815752392968c6f5949cc3b3"
+        },
+        {
+          "path": "sprites/dark/obj.boarding-pass.png",
+          "bytes": 193,
+          "sha256": "d9be360de5612a3dd5d17ed73e001cee3ba257039afa81402e455f6ec6e807c9"
+        },
+        {
+          "path": "sprites/light/obj.cash.png",
+          "bytes": 245,
+          "sha256": "cd3bfa1a1908c11936cd554b572539ce59278d02a9b58fa8bfe0d2c8afd34e8c"
+        },
+        {
+          "path": "sprites/dark/obj.cash.png",
+          "bytes": 245,
+          "sha256": "c5ef0d6829946c90368025691829423aa50246beef3237c3390c608363dac0cb"
+        },
+        {
+          "path": "sprites/light/obj.plane.png",
+          "bytes": 229,
+          "sha256": "916ec59d47c7dec4ce0fcd02d549fdc56708d11235ddd5d509d556deddb2b0f3"
+        },
+        {
+          "path": "sprites/light/obj.plane.anim.png",
+          "bytes": 347,
+          "sha256": "b85848aac0d747b1049fd611f055e4a6d1ca5da0c0eddc6d5469ebc197d76d61"
+        },
+        {
+          "path": "sprites/dark/obj.plane.png",
+          "bytes": 235,
+          "sha256": "775adb6ac491fc63e2997127f111ed079ae7dd64d9f735253c0b6fe9665e146d"
+        },
+        {
+          "path": "sprites/dark/obj.plane.anim.png",
+          "bytes": 358,
+          "sha256": "c765b1e3b2995454ac9bdcf0239d3598ff3187bc29b6af39a428f83b22c01a98"
+        },
+        {
+          "path": "sprites/light/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "b29fb74ad8b3db8c9ca3b822d9e56181cbbcba3fe1b55fafb69f1da0a93c5c35"
+        },
+        {
+          "path": "sprites/dark/obj.suitcase.png",
+          "bytes": 283,
+          "sha256": "7d99195e25a6e5f126e235338c05f34076cd7e4167322e0ecce98a4d8d8be600"
+        },
+        {
+          "path": "sprites/light/obj.voucher.png",
+          "bytes": 233,
+          "sha256": "533534f4a999bb8550dc03dad0db4098a562dc4235d1fb898a27f343eff20e66"
+        },
+        {
+          "path": "sprites/dark/obj.voucher.png",
+          "bytes": 239,
+          "sha256": "a18b5e784350f837985a58b577fd94bdaf7da08f8459222f9b8ece74c25b3aec"
+        },
+        {
+          "path": "sprites/light/place.info-desk.png",
+          "bytes": 272,
+          "sha256": "3c8875b4f5901d8ee60ea6921e28c54aca5880d0e4bb111e4e56216c10651a86"
+        },
+        {
+          "path": "sprites/dark/place.info-desk.png",
+          "bytes": 279,
+          "sha256": "3c81fd66aed654ace47b00cd4d0d5c160e57243af9ac5a11a6f4d44fa941515d"
+        },
+        {
+          "path": "sprites/light/scene.airport.png",
+          "bytes": 1027,
+          "sha256": "aca1d7cd8ffe1f2bb9deedbf830e2132fbdb8ff061b04967c5b34f606d4ba8a8"
+        },
+        {
+          "path": "sprites/light/scene.airport.anim.png",
+          "bytes": 1863,
+          "sha256": "13bc9c397c0d9e97e50e0f1c3b10d6430c0b05782473f62061e4813420bc7965"
+        },
+        {
+          "path": "sprites/dark/scene.airport.png",
+          "bytes": 1035,
+          "sha256": "20aadde5400f68430063bbca11b83f7ceda89daf3371b8aeb1fb18226a6ab30d"
+        },
+        {
+          "path": "sprites/dark/scene.airport.anim.png",
+          "bytes": 1875,
+          "sha256": "c0a18522a54876b0fc5e0c5d05db2efbd1b5daa3182e57684105861aa2f671e1"
+        }
+      ]
+    }
+  ]
+}

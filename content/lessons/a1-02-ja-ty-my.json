@@ -1,0 +1,373 @@
+{
+  "id": "a1-02-ja-ty-my",
+  "level": "A1",
+  "order": 2,
+  "free": false,
+  "title_pl": "Ja, ty, on, my",
+  "title_en": "I, you, he, we",
+  "situation": "Stoisz w holu hotelu z żoną albo mężem. Recepcjonista pyta, kim jesteście i skąd.",
+  "scene": "scene.hotel-lobby",
+  "grammar": "g-to-be",
+  "goals": [
+    "Umiem powiedzieć, że jestem z Polski.",
+    "Umiem powiedzieć „my” zamiast „ja”.",
+    "Umiem przedstawić żonę albo męża.",
+    "Umiem powiedzieć, że się zgubiłem."
+  ],
+  "vocab": [
+    {
+      "id": "a1-02-ja-ty-my.w01",
+      "en": "I",
+      "pl": "ja",
+      "phon": "aj",
+      "sprite": "obj.person-me",
+      "category": "podstawy",
+      "textHash": "a83dd0ccbffe39d0"
+    },
+    {
+      "id": "a1-02-ja-ty-my.w02",
+      "en": "you",
+      "pl": "ty, Pan, Pani",
+      "phon": "ju",
+      "sprite": "obj.person-you",
+      "category": "podstawy",
+      "textHash": "bb0347a468d97e98"
+    },
+    {
+      "id": "a1-02-ja-ty-my.w03",
+      "en": "he",
+      "pl": "on",
+      "phon": "hi",
+      "sprite": "obj.man",
+      "category": "podstawy",
+      "textHash": "372f7e2fd2d01ce2"
+    },
+    {
+      "id": "a1-02-ja-ty-my.w04",
+      "en": "she",
+      "pl": "ona",
+      "phon": "szi",
+      "sprite": "obj.woman",
+      "category": "podstawy",
+      "textHash": "2cda85e504e155f3"
+    },
+    {
+      "id": "a1-02-ja-ty-my.w05",
+      "en": "we",
+      "pl": "my",
+      "phon": "łi",
+      "sprite": "obj.group-we",
+      "category": "podstawy",
+      "textHash": "dc7c811b9561739d"
+    },
+    {
+      "id": "a1-02-ja-ty-my.w06",
+      "en": "they",
+      "pl": "oni",
+      "phon": "dej",
+      "sprite": "obj.group-they",
+      "category": "podstawy",
+      "textHash": "151e58a831306903"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-02-ja-ty-my.p01",
+      "en": "I am from Poland.",
+      "pl": "Jestem z Polski.",
+      "phon": "aj em from poł-lend",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "poland"
+      ],
+      "accept": [
+        "from Poland",
+        "I from Poland"
+      ],
+      "textHash": "61808bf85734b80a"
+    },
+    {
+      "id": "a1-02-ja-ty-my.p02",
+      "en": "We are from Poland.",
+      "pl": "Jesteśmy z Polski.",
+      "phon": "łi a from poł-lend",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "we",
+        "poland"
+      ],
+      "accept": [
+        "we from Poland"
+      ],
+      "textHash": "6335586384d797ff"
+    },
+    {
+      "id": "a1-02-ja-ty-my.p03",
+      "en": "Are you okay?",
+      "pl": "Czy wszystko w porządku?",
+      "phon": "a ju oł-kej",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "okay"
+      ],
+      "accept": [
+        "you okay",
+        "are you ok"
+      ],
+      "replies": [
+        {
+          "en": "Yes, I am okay.",
+          "pl": "Tak, wszystko dobrze."
+        },
+        {
+          "en": "No, I am lost.",
+          "pl": "Nie, zgubiłem się."
+        },
+        {
+          "en": "No, I need help.",
+          "pl": "Nie, potrzebuję pomocy."
+        }
+      ],
+      "textHash": "c7e055a695603f2b"
+    },
+    {
+      "id": "a1-02-ja-ty-my.p04",
+      "en": "She is my wife.",
+      "pl": "To moja żona.",
+      "phon": "szi yz maj łajf",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "wife"
+      ],
+      "accept": [
+        "my wife",
+        "she my wife"
+      ],
+      "textHash": "7fb7beeb51bed87c"
+    },
+    {
+      "id": "a1-02-ja-ty-my.p05",
+      "en": "We are tourists.",
+      "pl": "Jesteśmy turystami.",
+      "phon": "łi a tu-rysts",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "tourists"
+      ],
+      "accept": [
+        "tourists",
+        "we tourists"
+      ],
+      "textHash": "659ff9cb1ee5c15e"
+    },
+    {
+      "id": "a1-02-ja-ty-my.p06",
+      "en": "I am lost.",
+      "pl": "Zgubiłem się.",
+      "phon": "aj em lost",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "lost"
+      ],
+      "accept": [
+        "I lost",
+        "I am lost"
+      ],
+      "replies": [
+        {
+          "en": "Where do you want to go?",
+          "pl": "Dokąd chce Pan/Pani iść?"
+        },
+        {
+          "en": "Do you have a map?",
+          "pl": "Ma Pan/Pani mapę?"
+        },
+        {
+          "en": "Come with me.",
+          "pl": "Proszę iść ze mną."
+        }
+      ],
+      "textHash": "8ec102d897032bcc"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a1-02-ja-ty-my.g01",
+      "en": "He is a tourist.",
+      "pl": "On jest turystą.",
+      "phon": "hi yz e tu-ryst",
+      "textHash": "748a8468d01abf45"
+    },
+    {
+      "id": "a1-02-ja-ty-my.g02",
+      "en": "You are very kind.",
+      "pl": "Jest Pan/Pani bardzo miły/miła.",
+      "phon": "ju a we-ri kajnd",
+      "textHash": "95ebae39003d0fd4"
+    },
+    {
+      "id": "a1-02-ja-ty-my.g03",
+      "en": "They are in the hotel.",
+      "pl": "Oni są w hotelu.",
+      "phon": "dej a yn de hoł-tel",
+      "textHash": "9956220aaa514683"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a1-02-ja-ty-my.p01",
+      "hint": "I am from ..."
+    },
+    {
+      "item": "a1-02-ja-ty-my.p05",
+      "hint": "We are ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a1-02-ja-ty-my.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good evening. Are you tourists?",
+      "pl": "Dobry wieczór. Czy Państwo są turystami?",
+      "textHash": "8b58ec7fafc5fdce"
+    },
+    {
+      "id": "a1-02-ja-ty-my.d02",
+      "who": "learner",
+      "expect": [
+        "a1-02-ja-ty-my.p05"
+      ],
+      "hint_pl": "Powiedz, że jesteście turystami.",
+      "options": [
+        {
+          "item": "a1-02-ja-ty-my.p05",
+          "ok": true
+        },
+        {
+          "item": "a1-02-ja-ty-my.p06",
+          "ok": false,
+          "feedback_pl": "To znaczy „zgubiłem się”. Pytają, kim jesteście."
+        },
+        {
+          "item": "a1-02-ja-ty-my.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie zadajesz Ty komuś innemu. Tu trzeba odpowiedzieć."
+        }
+      ]
+    },
+    {
+      "id": "a1-02-ja-ty-my.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Welcome. Where are you from?",
+      "pl": "Witamy. Skąd Państwo są?",
+      "textHash": "415ed2119766e952"
+    },
+    {
+      "id": "a1-02-ja-ty-my.d04",
+      "who": "learner",
+      "expect": [
+        "a1-02-ja-ty-my.p02"
+      ],
+      "hint_pl": "Powiedz, że jesteście z Polski. Mówisz za oboje.",
+      "options": [
+        {
+          "item": "a1-02-ja-ty-my.p01",
+          "ok": false,
+          "feedback_pl": "„I am” to tylko Ty. Pytanie jest do Was obojga, więc potrzebne jest „we”."
+        },
+        {
+          "item": "a1-02-ja-ty-my.p02",
+          "ok": true
+        },
+        {
+          "item": "a1-02-ja-ty-my.p04",
+          "ok": false,
+          "feedback_pl": "To przedstawia żonę. Pytają, skąd jesteście."
+        }
+      ]
+    },
+    {
+      "id": "a1-02-ja-ty-my.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Is she your wife?",
+      "pl": "Czy to Pana żona?",
+      "textHash": "f361479e800a29b2"
+    },
+    {
+      "id": "a1-02-ja-ty-my.d06",
+      "who": "learner",
+      "expect": [
+        "a1-02-ja-ty-my.p04"
+      ],
+      "hint_pl": "Powiedz, że to Twoja żona.",
+      "options": [
+        {
+          "item": "a1-02-ja-ty-my.p04",
+          "ok": true
+        },
+        {
+          "item": "a1-02-ja-ty-my.p02",
+          "ok": false,
+          "feedback_pl": "Już powiedzieliście, skąd jesteście. Teraz pytają o żonę."
+        },
+        {
+          "item": "a1-02-ja-ty-my.p05",
+          "ok": false,
+          "feedback_pl": "To odpowiedź na pytanie „kim jesteście”, a pytają o żonę."
+        }
+      ]
+    },
+    {
+      "id": "a1-02-ja-ty-my.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Can I help you? Are you lost?",
+      "pl": "Czy mogę pomóc? Czy się Pan zgubił?",
+      "textHash": "d6b10a6dd3612c58"
+    },
+    {
+      "id": "a1-02-ja-ty-my.d08",
+      "who": "learner",
+      "expect": [
+        "a1-02-ja-ty-my.p06"
+      ],
+      "hint_pl": "Powiedz, że się zgubiłeś.",
+      "options": [
+        {
+          "item": "a1-02-ja-ty-my.p01",
+          "ok": false,
+          "feedback_pl": "To mówi, skąd jesteś. Pytają, czy się zgubiłeś."
+        },
+        {
+          "item": "a1-02-ja-ty-my.p06",
+          "ok": true
+        },
+        {
+          "item": "a1-02-ja-ty-my.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie do kogoś. Ty masz odpowiedzieć, że się zgubiłeś."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a1-02-ja-ty-my.p01",
+      "a1-02-ja-ty-my.p02",
+      "a1-02-ja-ty-my.p04",
+      "a1-02-ja-ty-my.p05"
+    ],
+    "rescue": "a1-02-ja-ty-my.p06",
+    "tip_pl": "Mówisz za siebie i za współpodróżnych? Zamień „I am” na „we are”."
+  },
+  "external": {}
+}

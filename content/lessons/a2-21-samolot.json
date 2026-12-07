@@ -1,0 +1,378 @@
+{
+  "id": "a2-21-samolot",
+  "level": "A2",
+  "order": 21,
+  "free": false,
+  "title_pl": "W samolocie",
+  "title_en": "On the plane",
+  "situation": "Wchodzisz na pokład i szukasz swojego miejsca. Poprosisz stewardesę o pomoc, koc i wodę oraz zapytasz o toaletę.",
+  "scene": "scene.plane-cabin",
+  "grammar": "g-polite-requests",
+  "goals": [
+    "Umiem uprzejmie poprosić o wodę lub koc.",
+    "Umiem poprosić o pomoc z torbą.",
+    "Umiem powiedzieć, że ktoś siedzi na moim miejscu.",
+    "Umiem zapytać, gdzie jest toaleta."
+  ],
+  "vocab": [
+    {
+      "id": "a2-21-samolot.w01",
+      "en": "seat",
+      "pl": "miejsce",
+      "phon": "sit",
+      "sprite": "obj.seat",
+      "category": "lotnisko",
+      "textHash": "5d2c13d6f9fa4211"
+    },
+    {
+      "id": "a2-21-samolot.w02",
+      "en": "seat belt",
+      "pl": "pas bezpieczeństwa",
+      "phon": "sit belt",
+      "sprite": "obj.seat-belt",
+      "category": "lotnisko",
+      "textHash": "f64da5bec28c5009"
+    },
+    {
+      "id": "a2-21-samolot.w03",
+      "en": "window",
+      "pl": "okno",
+      "phon": "łyn-doł",
+      "sprite": "obj.window",
+      "category": "lotnisko",
+      "textHash": "44ff7b02c80d38b2"
+    },
+    {
+      "id": "a2-21-samolot.w04",
+      "en": "blanket",
+      "pl": "koc",
+      "phon": "blen-kit",
+      "sprite": "obj.blanket",
+      "category": "lotnisko",
+      "textHash": "7cd0fc6ee61e2a57"
+    },
+    {
+      "id": "a2-21-samolot.w05",
+      "en": "water",
+      "pl": "woda",
+      "phon": "ło-te",
+      "sprite": "obj.water",
+      "category": "lotnisko",
+      "textHash": "0f4168490e38b844"
+    },
+    {
+      "id": "a2-21-samolot.w06",
+      "en": "toilet",
+      "pl": "toaleta",
+      "phon": "toj-let",
+      "sprite": "place.toilet",
+      "category": "lotnisko",
+      "textHash": "74f7fd1cf08b145c"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-21-samolot.p01",
+      "en": "Excuse me, this is my seat.",
+      "pl": "Przepraszam, to jest moje miejsce.",
+      "phon": "yk-skjuz mi, dys yz maj sit",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "seat"
+      ],
+      "accept": [
+        "my seat",
+        "this my seat"
+      ],
+      "replies": [
+        {
+          "en": "Sorry, my mistake.",
+          "pl": "Przepraszam, to moja pomyłka."
+        },
+        {
+          "en": "Let me check.",
+          "pl": "Sprawdzę."
+        }
+      ],
+      "textHash": "7afa7403dee666b3"
+    },
+    {
+      "id": "a2-21-samolot.p02",
+      "en": "Could I have some water, please?",
+      "pl": "Czy mogę prosić wodę?",
+      "phon": "kud aj hew sam ło-te, pliz",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "water"
+      ],
+      "accept": [
+        "some water",
+        "water please"
+      ],
+      "replies": [
+        {
+          "en": "Of course.",
+          "pl": "Oczywiście."
+        },
+        {
+          "en": "Yes, one moment.",
+          "pl": "Tak, chwileczkę."
+        }
+      ],
+      "textHash": "7b4ec1f7e8aaadf4"
+    },
+    {
+      "id": "a2-21-samolot.p03",
+      "en": "Could I have a blanket?",
+      "pl": "Czy mogę prosić koc?",
+      "phon": "kud aj hew e blen-kit",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "blanket"
+      ],
+      "accept": [
+        "a blanket",
+        "blanket please"
+      ],
+      "textHash": "ae82c444717200ea"
+    },
+    {
+      "id": "a2-21-samolot.p04",
+      "en": "Could I change my seat?",
+      "pl": "Czy mogę zmienić miejsce?",
+      "phon": "kud aj czejndż maj sit",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "change",
+        "seat"
+      ],
+      "accept": [
+        "change seat",
+        "change my seat"
+      ],
+      "textHash": "de5a0d12bf5c57fc"
+    },
+    {
+      "id": "a2-21-samolot.p05",
+      "en": "Where is the toilet?",
+      "pl": "Gdzie jest toaleta?",
+      "phon": "łer yz de toj-let",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "toilet"
+      ],
+      "accept": [
+        "where toilet",
+        "the toilet"
+      ],
+      "replies": [
+        {
+          "en": "At the back.",
+          "pl": "Z tyłu."
+        },
+        {
+          "en": "In front, on the left.",
+          "pl": "Z przodu, po lewej."
+        }
+      ],
+      "textHash": "10c0accd59fdc72c"
+    },
+    {
+      "id": "a2-21-samolot.p06",
+      "en": "Could you help me with my bag?",
+      "pl": "Czy może mi Pan/Pani pomóc z torbą?",
+      "phon": "kud ju help mi łyd maj beg",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "help",
+        "bag"
+      ],
+      "accept": [
+        "help me bag",
+        "help with bag"
+      ],
+      "textHash": "2002f80694cf5ff8"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-21-samolot.g01",
+      "en": "Could I have some water?",
+      "pl": "Czy mogę prosić wodę?",
+      "phon": "kud aj hew sam ło-te",
+      "textHash": "e00032cb9b1c111a"
+    },
+    {
+      "id": "a2-21-samolot.g02",
+      "en": "Would you help me, please?",
+      "pl": "Czy mógłby Pan/mogłaby Pani mi pomóc?",
+      "phon": "łud ju help mi, pliz",
+      "textHash": "2dd02f8be0b84410"
+    },
+    {
+      "id": "a2-21-samolot.g03",
+      "en": "Would you mind moving, please?",
+      "pl": "Czy mógłby Pan/mogłaby Pani się przesunąć?",
+      "phon": "łud ju majnd mu-wing, pliz",
+      "textHash": "606050e6c881d88f"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-21-samolot.p02",
+      "hint": "Could I have ..."
+    },
+    {
+      "item": "a2-21-samolot.p05",
+      "hint": "Where is ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-21-samolot.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Welcome on board. Can I help you?",
+      "pl": "Witamy na pokładzie. Czy mogę pomóc?",
+      "textHash": "9a0b4f72c1eac212"
+    },
+    {
+      "id": "a2-21-samolot.d02",
+      "who": "learner",
+      "expect": [
+        "a2-21-samolot.p06"
+      ],
+      "hint_pl": "Poproś o pomoc z torbą.",
+      "options": [
+        {
+          "item": "a2-21-samolot.p06",
+          "ok": true
+        },
+        {
+          "item": "a2-21-samolot.p05",
+          "ok": false,
+          "feedback_pl": "Toaleta może poczekać. Teraz potrzebujesz pomocy z torbą."
+        },
+        {
+          "item": "a2-21-samolot.p02",
+          "ok": false,
+          "feedback_pl": "Woda będzie później. Najpierw torba."
+        }
+      ]
+    },
+    {
+      "id": "a2-21-samolot.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. Your seat is here.",
+      "pl": "Oczywiście. Pana/Pani miejsce jest tutaj.",
+      "textHash": "6f87120b43414ee4"
+    },
+    {
+      "id": "a2-21-samolot.d04",
+      "who": "learner",
+      "expect": [
+        "a2-21-samolot.p03"
+      ],
+      "hint_pl": "Poproś o koc.",
+      "options": [
+        {
+          "item": "a2-21-samolot.p01",
+          "ok": false,
+          "feedback_pl": "Miejsce jest wolne. Poproś o koc."
+        },
+        {
+          "item": "a2-21-samolot.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-21-samolot.p04",
+          "ok": false,
+          "feedback_pl": "Miejsce jest dobre. Tu prosisz o koc."
+        }
+      ]
+    },
+    {
+      "id": "a2-21-samolot.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, one moment. Anything else?",
+      "pl": "Tak, chwileczkę. Coś jeszcze?",
+      "textHash": "ff496eeeff44ce84"
+    },
+    {
+      "id": "a2-21-samolot.d06",
+      "who": "learner",
+      "expect": [
+        "a2-21-samolot.p02"
+      ],
+      "hint_pl": "Poproś o wodę.",
+      "options": [
+        {
+          "item": "a2-21-samolot.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-21-samolot.p03",
+          "ok": false,
+          "feedback_pl": "Koc już jest w drodze. Poproś o coś innego."
+        },
+        {
+          "item": "a2-21-samolot.p06",
+          "ok": false,
+          "feedback_pl": "Torbę już schowano. Poproś o wodę."
+        }
+      ]
+    },
+    {
+      "id": "a2-21-samolot.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. Here you are.",
+      "pl": "Oczywiście. Proszę bardzo.",
+      "textHash": "f5f4c53ccf03a703"
+    },
+    {
+      "id": "a2-21-samolot.d08",
+      "who": "learner",
+      "expect": [
+        "a2-21-samolot.p05"
+      ],
+      "hint_pl": "Zapytaj, gdzie jest toaleta.",
+      "options": [
+        {
+          "item": "a2-21-samolot.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-21-samolot.p02",
+          "ok": false,
+          "feedback_pl": "Wodę już masz. Zapytaj o toaletę."
+        },
+        {
+          "item": "a2-21-samolot.p04",
+          "ok": false,
+          "feedback_pl": "Nie musisz zmieniać miejsca. Zapytaj, gdzie jest toaleta."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-21-samolot.p01",
+      "a2-21-samolot.p02",
+      "a2-21-samolot.p03",
+      "a2-21-samolot.p05",
+      "a2-21-samolot.p06"
+    ],
+    "rescue": "a2-21-samolot.p04",
+    "tip_pl": "Zaczynaj prośby od „Could I...?” i dodaj „please”. Tak mówią Brytyjczycy i to otwiera drzwi."
+  },
+  "external": {}
+}

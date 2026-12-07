@@ -1,0 +1,389 @@
+{
+  "id": "b1-51-bylem-widzialem",
+  "level": "B1",
+  "order": 51,
+  "free": false,
+  "title_pl": "Byłem, widziałem: present perfect czy past simple",
+  "title_en": "Have you ever...? Present perfect or past simple",
+  "situation": "Rozmawiasz o tym, co już zrobiłeś w podróży. Uczysz się odróżniać „kiedyś, w życiu” od „wczoraj, rok temu”.",
+  "scene": "scene.library",
+  "grammar": "g-perfect-vs-past",
+  "goals": [
+    "Umiem zapytać, czy ktoś kiedyś był w jakimś miejscu.",
+    "Umiem powiedzieć, że czegoś jeszcze nigdy nie robiłem.",
+    "Umiem opowiedzieć, co zrobiłem wczoraj albo dawno temu.",
+    "Umiem powiedzieć, że coś już zrobiłem, na przykład kupiłem bilet."
+  ],
+  "vocab": [
+    {
+      "id": "b1-51-bylem-widzialem.w01",
+      "en": "ever",
+      "pl": "kiedykolwiek",
+      "phon": "e-we",
+      "sprite": "obj.question",
+      "category": "podstawy",
+      "textHash": "63212655f2e25a8f"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.w02",
+      "en": "never",
+      "pl": "nigdy",
+      "phon": "ne-we",
+      "sprite": "obj.cross",
+      "category": "podstawy",
+      "textHash": "6497e4b3d7bed169"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.w03",
+      "en": "yesterday",
+      "pl": "wczoraj",
+      "phon": "jes-te-dej",
+      "sprite": "obj.calendar",
+      "category": "podstawy",
+      "textHash": "9523d9fbe79bcf3e"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.w04",
+      "en": "already",
+      "pl": "już",
+      "phon": "ol-re-di",
+      "sprite": "obj.check",
+      "category": "podstawy",
+      "textHash": "ea53396caebc40d7"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.w05",
+      "en": "last year",
+      "pl": "w zeszłym roku",
+      "phon": "last jie",
+      "sprite": "obj.calendar-year",
+      "category": "podstawy",
+      "textHash": "2793b49185e3d647"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.w06",
+      "en": "ago",
+      "pl": "temu",
+      "phon": "e-goł",
+      "sprite": "obj.hourglass",
+      "category": "podstawy",
+      "textHash": "1d8e08fd63268284"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-51-bylem-widzialem.p01",
+      "en": "Have you ever been to London?",
+      "pl": "Czy był Pan/Pani kiedyś w Londynie?",
+      "phon": "hew ju e-we bin tu lan-den",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "ever",
+        "London"
+      ],
+      "accept": [
+        "you ever London",
+        "ever been London"
+      ],
+      "replies": [
+        {
+          "en": "Yes, I have. Many times.",
+          "pl": "Tak, byłem. Wiele razy."
+        },
+        {
+          "en": "No, never.",
+          "pl": "Nie, nigdy."
+        }
+      ],
+      "textHash": "a6b72f9a39a22ef6"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.p02",
+      "en": "I have never tried this dish.",
+      "pl": "Nigdy nie próbowałem tego dania.",
+      "phon": "aj hew ne-we trajd dys dysz",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "never",
+        "tried"
+      ],
+      "accept": [
+        "never tried",
+        "I never tried this"
+      ],
+      "textHash": "068dc23075f2e154"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.p03",
+      "en": "I visited the castle yesterday.",
+      "pl": "Wczoraj zwiedzałem zamek.",
+      "phon": "aj wy-zy-tyd de ka-sl jes-te-dej",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "visited",
+        "yesterday"
+      ],
+      "accept": [
+        "visited castle yesterday",
+        "I visit the castle yesterday"
+      ],
+      "textHash": "191d4cede074e5bd"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.p04",
+      "en": "I have already bought a ticket.",
+      "pl": "Już kupiłem bilet.",
+      "phon": "aj hew ol-re-di bot e ty-kit",
+      "category": "podstawy",
+      "show_phone": false,
+      "keywords": [
+        "already",
+        "ticket"
+      ],
+      "accept": [
+        "already bought ticket",
+        "I already buy a ticket"
+      ],
+      "textHash": "1d4608d78a8acd43"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.p05",
+      "en": "I lost my bag two days ago.",
+      "pl": "Zgubiłem torbę dwa dni temu.",
+      "phon": "aj lost maj beg tu dejz e-goł",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "lost",
+        "ago"
+      ],
+      "accept": [
+        "lost my bag",
+        "I losed my bag two days ago"
+      ],
+      "replies": [
+        {
+          "en": "Where did you lose it?",
+          "pl": "Gdzie Pan/Pani ją zgubił/a?"
+        },
+        {
+          "en": "Please fill in this form.",
+          "pl": "Proszę wypełnić ten formularz."
+        }
+      ],
+      "textHash": "3f5edce8cd584641"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.p06",
+      "en": "Could you say that again, please?",
+      "pl": "Czy może Pan/Pani powtórzyć, proszę?",
+      "phon": "kud ju sej det e-gen, pliz",
+      "category": "podstawy",
+      "show_phone": true,
+      "keywords": [
+        "again"
+      ],
+      "accept": [
+        "say again",
+        "again please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Sorry. I will say it more slowly.",
+          "pl": "Przepraszam. Powiem wolniej."
+        }
+      ],
+      "textHash": "1534c878b6ccec86"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-51-bylem-widzialem.g01",
+      "en": "I have been to Paris.",
+      "pl": "Byłem w Paryżu (kiedyś w życiu).",
+      "phon": "aj hew bin tu pe-ris",
+      "textHash": "324efccef9667e85"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.g02",
+      "en": "I went to Paris last year.",
+      "pl": "Pojechałem do Paryża w zeszłym roku.",
+      "phon": "aj łent tu pe-ris last jie",
+      "textHash": "65114e058c291423"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.g03",
+      "en": "Have you seen it? I saw it yesterday.",
+      "pl": "Widział Pan/Pani to? Ja widziałem wczoraj.",
+      "phon": "hew ju sin yt, aj so yt jes-te-dej",
+      "textHash": "c9e3d8bab9aa15e9"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-51-bylem-widzialem.p01",
+      "hint": "Have you ever been to ..."
+    },
+    {
+      "item": "b1-51-bylem-widzialem.p03",
+      "hint": "I visited the castle ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-51-bylem-widzialem.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Have you ever tried this dish?",
+      "pl": "Czy kiedyś próbował Pan/Pani tego dania?",
+      "textHash": "dafd409c716a7abe"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.d02",
+      "who": "learner",
+      "expect": [
+        "b1-51-bylem-widzialem.p02"
+      ],
+      "hint_pl": "Powiedz, że nigdy tego nie próbowałeś.",
+      "options": [
+        {
+          "item": "b1-51-bylem-widzialem.p02",
+          "ok": true
+        },
+        {
+          "item": "b1-51-bylem-widzialem.p03",
+          "ok": false,
+          "feedback_pl": "To zdanie o wczoraj i o zamku. Tu pytają o całe życie."
+        },
+        {
+          "item": "b1-51-bylem-widzialem.p04",
+          "ok": false,
+          "feedback_pl": "Bilet to inna sprawa. Tu mówimy o daniu."
+        }
+      ]
+    },
+    {
+      "id": "b1-51-bylem-widzialem.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "And when did you visit the castle?",
+      "pl": "A kiedy zwiedzał Pan/Pani zamek?",
+      "textHash": "c79af180941d67f2"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.d04",
+      "who": "learner",
+      "expect": [
+        "b1-51-bylem-widzialem.p03"
+      ],
+      "hint_pl": "Powiedz, że byłeś w zamku wczoraj.",
+      "options": [
+        {
+          "item": "b1-51-bylem-widzialem.p01",
+          "ok": false,
+          "feedback_pl": "To pytanie do rozmówcy. Ty masz odpowiedzieć."
+        },
+        {
+          "item": "b1-51-bylem-widzialem.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-51-bylem-widzialem.p02",
+          "ok": false,
+          "feedback_pl": "Pytają o konkretny czas, a to zdanie mówi o całym życiu."
+        }
+      ]
+    },
+    {
+      "id": "b1-51-bylem-widzialem.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Do you need a ticket for the museum?",
+      "pl": "Czy potrzebuje Pan/Pani biletu do muzeum?",
+      "textHash": "e28689c163035ff8"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.d06",
+      "who": "learner",
+      "expect": [
+        "b1-51-bylem-widzialem.p04"
+      ],
+      "hint_pl": "Powiedz, że już kupiłeś bilet.",
+      "options": [
+        {
+          "item": "b1-51-bylem-widzialem.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-51-bylem-widzialem.p05",
+          "ok": false,
+          "feedback_pl": "Zgubiona torba to inny temat."
+        },
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "Rachunek jest w restauracji."
+        }
+      ]
+    },
+    {
+      "id": "b1-51-bylem-widzialem.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Oh no. What happened?",
+      "pl": "O nie. Co się stało?",
+      "textHash": "94fa1ac3e0d820e3"
+    },
+    {
+      "id": "b1-51-bylem-widzialem.d08",
+      "who": "learner",
+      "expect": [
+        "b1-51-bylem-widzialem.p05"
+      ],
+      "hint_pl": "Powiedz, że dwa dni temu zgubiłeś torbę.",
+      "options": [
+        {
+          "item": "b1-51-bylem-widzialem.p05",
+          "ok": true
+        },
+        {
+          "item": "b1-51-bylem-widzialem.p03",
+          "ok": false,
+          "feedback_pl": "Zamek to była wesoła wycieczka. Tu jest problem z torbą."
+        },
+        {
+          "item": "b1-51-bylem-widzialem.p04",
+          "ok": false,
+          "feedback_pl": "Bilet już masz. Teraz mówimy o zgubionej torbie."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-51-bylem-widzialem.p01",
+      "b1-51-bylem-widzialem.p02",
+      "b1-51-bylem-widzialem.p03",
+      "b1-51-bylem-widzialem.p04",
+      "b1-51-bylem-widzialem.p05"
+    ],
+    "rescue": "b1-51-bylem-widzialem.p06",
+    "tip_pl": "Gdy mówisz „kiedyś, w życiu”, użyj have. Gdy podajesz czas (wczoraj, rok temu), użyj czasu przeszłego. Rozmówca zrozumie nawet pomyłkę."
+  },
+  "external": {
+    "a2-09-restauracja.p05": {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "textHash": "31b7ae75f7c30a86"
+    }
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "id": "a2-09-restauracja",
+  "level": "A2",
+  "order": 29,
+  "free": true,
+  "title_pl": "W restauracji",
+  "title_en": "At the restaurant",
+  "situation": "Wchodzisz do restauracji. Chcesz dostać stolik, zamówić obiad i zapłacić.",
+  "scene": "scene.restaurant",
+  "grammar": "g-future-simple",
+  "goals": [
+    "Umiem poprosić o stolik i menu.",
+    "Umiem zamówić danie.",
+    "Umiem powiedzieć o alergii.",
+    "Umiem poprosić o rachunek."
+  ],
+  "vocab": [
+    {
+      "id": "a2-09-restauracja.w01",
+      "en": "menu",
+      "pl": "menu, karta dań",
+      "phon": "me-nju",
+      "sprite": "obj.menu",
+      "category": "restauracja",
+      "textHash": "398991009da1d251"
+    },
+    {
+      "id": "a2-09-restauracja.w02",
+      "en": "water",
+      "pl": "woda",
+      "phon": "ło-te",
+      "sprite": "obj.water",
+      "category": "restauracja",
+      "textHash": "0f4168490e38b844"
+    },
+    {
+      "id": "a2-09-restauracja.w03",
+      "en": "soup",
+      "pl": "zupa",
+      "phon": "sup",
+      "sprite": "obj.soup",
+      "category": "restauracja",
+      "textHash": "9014fac8184d7ba9"
+    },
+    {
+      "id": "a2-09-restauracja.w04",
+      "en": "chicken",
+      "pl": "kurczak",
+      "phon": "czy-kin",
+      "sprite": "obj.chicken",
+      "category": "restauracja",
+      "textHash": "811eb81b9d11d65a"
+    },
+    {
+      "id": "a2-09-restauracja.w05",
+      "en": "table",
+      "pl": "stolik",
+      "phon": "tej-bl",
+      "sprite": "obj.table",
+      "category": "restauracja",
+      "textHash": "0d4fc4a78d3706ed"
+    },
+    {
+      "id": "a2-09-restauracja.w06",
+      "en": "bill",
+      "pl": "rachunek",
+      "phon": "byl",
+      "sprite": "obj.bill",
+      "category": "restauracja",
+      "us_en": "check",
+      "textHash": "623210167553939c"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-09-restauracja.p01",
+      "en": "A table for two, please.",
+      "pl": "Stolik dla dwóch osób, proszę.",
+      "phon": "e tej-bl fo tu, pliz",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "table",
+        "two"
+      ],
+      "accept": [
+        "table for two",
+        "table for two please"
+      ],
+      "replies": [
+        {
+          "en": "Follow me, please.",
+          "pl": "Proszę za mną."
+        },
+        {
+          "en": "Sorry, we are full.",
+          "pl": "Przepraszam, nie mamy wolnych miejsc."
+        },
+        {
+          "en": "Please wait ten minutes.",
+          "pl": "Proszę poczekać dziesięć minut."
+        }
+      ],
+      "textHash": "48cb0fd06a005a6c"
+    },
+    {
+      "id": "a2-09-restauracja.p02",
+      "en": "Can I see the menu?",
+      "pl": "Czy mogę zobaczyć menu?",
+      "phon": "ken aj si de me-nju",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "menu"
+      ],
+      "accept": [
+        "menu please",
+        "the menu please"
+      ],
+      "textHash": "e78f6ac2f7557b5b"
+    },
+    {
+      "id": "a2-09-restauracja.p03",
+      "en": "I would like soup.",
+      "pl": "Poproszę zupę.",
+      "phon": "aj łud lajk sup",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "soup"
+      ],
+      "accept": [
+        "soup please",
+        "I like soup"
+      ],
+      "textHash": "458398012d164f2d"
+    },
+    {
+      "id": "a2-09-restauracja.p04",
+      "en": "I will have the chicken.",
+      "pl": "Wezmę kurczaka.",
+      "phon": "aj łyl hew de czy-kin",
+      "category": "restauracja",
+      "show_phone": false,
+      "keywords": [
+        "chicken"
+      ],
+      "accept": [
+        "chicken please",
+        "I will have chicken",
+        "I will has the chicken"
+      ],
+      "textHash": "0bb1324990533e0b"
+    },
+    {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "bill"
+      ],
+      "accept": [
+        "bill please",
+        "the check please"
+      ],
+      "us_en": "The check, please.",
+      "replies": [
+        {
+          "en": "Of course, one moment.",
+          "pl": "Oczywiście, chwileczkę."
+        },
+        {
+          "en": "Card or cash?",
+          "pl": "Kartą czy gotówką?"
+        }
+      ],
+      "textHash": "31b7ae75f7c30a86"
+    },
+    {
+      "id": "a2-09-restauracja.p06",
+      "en": "I am allergic to nuts.",
+      "pl": "Mam alergię na orzechy.",
+      "phon": "aj em e-le-dżyk tu nats",
+      "category": "restauracja",
+      "show_phone": true,
+      "keywords": [
+        "allergic",
+        "nuts"
+      ],
+      "accept": [
+        "allergic to nuts",
+        "allergic nuts",
+        "no nuts"
+      ],
+      "replies": [
+        {
+          "en": "This dish has no nuts.",
+          "pl": "To danie nie ma orzechów."
+        },
+        {
+          "en": "This dish has nuts.",
+          "pl": "To danie ma orzechy."
+        },
+        {
+          "en": "I will ask the chef.",
+          "pl": "Zapytam szefa kuchni."
+        }
+      ],
+      "textHash": "34d21e3716177e0c"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-09-restauracja.g01",
+      "en": "I will eat.",
+      "pl": "Zjem.",
+      "phon": "aj łyl it",
+      "textHash": "185e2d9be6f60aa0"
+    },
+    {
+      "id": "a2-09-restauracja.g02",
+      "en": "She will eat.",
+      "pl": "Ona zje.",
+      "phon": "szi łyl it",
+      "textHash": "1dcf0f14422c15de"
+    },
+    {
+      "id": "a2-09-restauracja.g03",
+      "en": "They will pay.",
+      "pl": "Oni zapłacą.",
+      "phon": "dej łyl pej",
+      "textHash": "4e7605f6a73b494a"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-09-restauracja.p01",
+      "hint": "A table for ..."
+    },
+    {
+      "item": "a2-09-restauracja.p04",
+      "hint": "I will have ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-09-restauracja.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello! How many people?",
+      "pl": "Dzień dobry! Ile osób?",
+      "textHash": "3d204b73b81f2d4e"
+    },
+    {
+      "id": "a2-09-restauracja.d02",
+      "who": "learner",
+      "expect": [
+        "a2-09-restauracja.p01"
+      ],
+      "hint_pl": "Poproś o stolik dla dwóch osób.",
+      "options": [
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "O rachunek prosi się na końcu posiłku."
+        },
+        {
+          "item": "a2-09-restauracja.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-05-lotnisko.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie jest z lotniska."
+        }
+      ]
+    },
+    {
+      "id": "a2-09-restauracja.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Here is the menu. What would you like?",
+      "pl": "Oto menu. Co podać?",
+      "textHash": "8b3eff09e96137c7"
+    },
+    {
+      "id": "a2-09-restauracja.d04",
+      "who": "learner",
+      "expect": [
+        "a2-09-restauracja.p04",
+        "a2-09-restauracja.p03"
+      ],
+      "hint_pl": "Zamów danie.",
+      "options": [
+        {
+          "item": "a2-05-lotnisko.p01",
+          "ok": false,
+          "feedback_pl": "Paszport przyda się na lotnisku."
+        },
+        {
+          "item": "a2-09-restauracja.p06",
+          "ok": false,
+          "feedback_pl": "Ważne zdanie! Ale kelner pyta teraz, co chcesz zjeść."
+        },
+        {
+          "item": "a2-09-restauracja.p04",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-09-restauracja.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Anything else?",
+      "pl": "Coś jeszcze?",
+      "textHash": "554e6ec0bec97ecc"
+    },
+    {
+      "id": "a2-09-restauracja.d06",
+      "who": "learner",
+      "expect": [
+        "a2-09-restauracja.p05"
+      ],
+      "hint_pl": "Poproś o rachunek.",
+      "options": [
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-05-lotnisko.p03",
+          "ok": false,
+          "feedback_pl": "To pytanie z lotniska."
+        },
+        {
+          "item": "a2-05-lotnisko.p02",
+          "ok": false,
+          "feedback_pl": "To zdanie z lotniska."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-09-restauracja.p01",
+      "a2-09-restauracja.p02",
+      "a2-09-restauracja.p04",
+      "a2-09-restauracja.p05",
+      "a2-09-restauracja.p06"
+    ],
+    "rescue": "a2-05-lotnisko.p05",
+    "tip_pl": "O alergii powiedz od razu, zanim zamówisz."
+  },
+  "external": {
+    "a2-05-lotnisko.p04": {
+      "id": "a2-05-lotnisko.p04",
+      "en": "I am flying to Warsaw.",
+      "pl": "Lecę do Warszawy.",
+      "phon": "aj em flaj-ing tu ło-so",
+      "textHash": "839e7565ffdc94ee"
+    },
+    "a2-05-lotnisko.p01": {
+      "id": "a2-05-lotnisko.p01",
+      "en": "Here is my passport.",
+      "pl": "Oto mój paszport.",
+      "phon": "hijer yz maj pas-pot",
+      "textHash": "f1eb28a1f8a8851f"
+    },
+    "a2-05-lotnisko.p03": {
+      "id": "a2-05-lotnisko.p03",
+      "en": "Where is gate twelve?",
+      "pl": "Gdzie jest wyjście numer dwanaście?",
+      "phon": "łer yz gejt tłelw",
+      "textHash": "1652550a05765fa6"
+    },
+    "a2-05-lotnisko.p02": {
+      "id": "a2-05-lotnisko.p02",
+      "en": "I have one suitcase.",
+      "pl": "Mam jedną walizkę.",
+      "phon": "aj hew łan sut-kejs",
+      "textHash": "6d0590e9f36d7f8e"
+    },
+    "a2-05-lotnisko.p05": {
+      "id": "a2-05-lotnisko.p05",
+      "en": "Could you speak slowly, please?",
+      "pl": "Czy może Pan/Pani mówić wolniej?",
+      "phon": "kud ju spik słoł-li, pliz",
+      "textHash": "95e83a592ac5034b"
+    }
+  }
+}

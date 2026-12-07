@@ -1,0 +1,385 @@
+{
+  "id": "b1-46-opozniony-lot",
+  "level": "B1",
+  "order": 46,
+  "free": false,
+  "title_pl": "Opóźniony lot i przesiadka",
+  "title_en": "A delayed flight and a connection",
+  "situation": "Twój lot się opóźnił i boisz się, że nie zdążysz na przesiadkę. Pytasz obsługę, co będzie dalej.",
+  "scene": "scene.airport",
+  "grammar": "g-first-conditional",
+  "goals": [
+    "Umiem powiedzieć, że mój lot jest opóźniony.",
+    "Umiem zapytać, co będzie, jeśli nie zdążę na przesiadkę.",
+    "Umiem zapytać o wyjście do następnego lotu.",
+    "Umiem zapytać, czy bagaż poleci dalej."
+  ],
+  "vocab": [
+    {
+      "id": "b1-46-opozniony-lot.w01",
+      "en": "delay",
+      "pl": "opóźnienie",
+      "phon": "dy-lej",
+      "sprite": "obj.clock",
+      "category": "lotnisko",
+      "textHash": "6e16db102267e6e7"
+    },
+    {
+      "id": "b1-46-opozniony-lot.w02",
+      "en": "connecting flight",
+      "pl": "lot z przesiadką",
+      "phon": "ke-nek-ting flajt",
+      "sprite": "obj.plane",
+      "category": "lotnisko",
+      "textHash": "73611ae15b46c270"
+    },
+    {
+      "id": "b1-46-opozniony-lot.w03",
+      "en": "departure board",
+      "pl": "tablica odlotów",
+      "phon": "dy-pa-cze bod",
+      "sprite": "obj.flight-board",
+      "category": "lotnisko",
+      "textHash": "33545049fc04beae"
+    },
+    {
+      "id": "b1-46-opozniony-lot.w04",
+      "en": "gate",
+      "pl": "wyjście do samolotu",
+      "phon": "gejt",
+      "sprite": "place.gate",
+      "category": "lotnisko",
+      "textHash": "c974e17b8e7321ce"
+    },
+    {
+      "id": "b1-46-opozniony-lot.w05",
+      "en": "voucher",
+      "pl": "bon na posiłek",
+      "phon": "wał-cze",
+      "sprite": "obj.voucher",
+      "category": "lotnisko",
+      "textHash": "8923fedfd16a77b1"
+    },
+    {
+      "id": "b1-46-opozniony-lot.w06",
+      "en": "luggage",
+      "pl": "bagaż",
+      "phon": "la-gydż",
+      "sprite": "obj.suitcase",
+      "category": "lotnisko",
+      "us_en": "baggage",
+      "textHash": "f59e7a4ed324acd6"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "b1-46-opozniony-lot.p01",
+      "en": "My flight is delayed. Will I miss my connection?",
+      "pl": "Mój lot jest opóźniony. Czy nie zdążę na przesiadkę?",
+      "phon": "maj flajt yz dy-lejd. łyl aj mys maj ke-nek-szyn",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "delayed",
+        "connection"
+      ],
+      "accept": [
+        "flight delayed",
+        "miss connection"
+      ],
+      "replies": [
+        {
+          "en": "Maybe. Let me check.",
+          "pl": "Możliwe. Sprawdzę."
+        },
+        {
+          "en": "Do not worry. We will help you.",
+          "pl": "Proszę się nie martwić. Pomożemy."
+        }
+      ],
+      "textHash": "e7341290df64eee6"
+    },
+    {
+      "id": "b1-46-opozniony-lot.p02",
+      "en": "If I miss it, what will happen?",
+      "pl": "Co będzie, jeśli nie zdążę?",
+      "phon": "yf aj mys yt, łot łyl he-pen",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "miss",
+        "happen"
+      ],
+      "accept": [
+        "if I miss what happen",
+        "what will happen"
+      ],
+      "textHash": "81f70ebfc2740759"
+    },
+    {
+      "id": "b1-46-opozniony-lot.p03",
+      "en": "Can you book me on the next flight?",
+      "pl": "Czy może mnie Pan/Pani wpisać na następny lot?",
+      "phon": "ken ju buk mi on de nekst flajt",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "book",
+        "next",
+        "flight"
+      ],
+      "accept": [
+        "book me next flight",
+        "next flight please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, there is a flight at six.",
+          "pl": "Tak, jest lot o szóstej."
+        },
+        {
+          "en": "Let me check. One moment.",
+          "pl": "Sprawdzę. Chwileczkę."
+        }
+      ],
+      "textHash": "fe169ea76b60964f"
+    },
+    {
+      "id": "b1-46-opozniony-lot.p04",
+      "en": "Which gate is my connecting flight?",
+      "pl": "Które wyjście jest do mojego lotu z przesiadką?",
+      "phon": "łycz gejt yz maj ke-nek-ting flajt",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "gate",
+        "connecting"
+      ],
+      "accept": [
+        "which gate",
+        "gate connecting flight"
+      ],
+      "textHash": "28792218899d6437"
+    },
+    {
+      "id": "b1-46-opozniony-lot.p05",
+      "en": "How long is the delay?",
+      "pl": "Jak długie jest opóźnienie?",
+      "phon": "hał long yz de dy-lej",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "long",
+        "delay"
+      ],
+      "accept": [
+        "how long delay",
+        "how long is delay"
+      ],
+      "replies": [
+        {
+          "en": "About two hours.",
+          "pl": "Około dwóch godzin."
+        },
+        {
+          "en": "We do not know yet.",
+          "pl": "Jeszcze nie wiemy."
+        }
+      ],
+      "textHash": "a6e2ae61529ae877"
+    },
+    {
+      "id": "b1-46-opozniony-lot.p06",
+      "en": "Will my luggage go to the next plane?",
+      "pl": "Czy mój bagaż poleci następnym samolotem?",
+      "phon": "łyl maj la-gydż goł tu de nekst plejn",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "luggage",
+        "next",
+        "plane"
+      ],
+      "accept": [
+        "luggage next plane",
+        "will luggage go"
+      ],
+      "textHash": "2639418ce122cb1e"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "b1-46-opozniony-lot.g01",
+      "en": "If it is late, I will wait.",
+      "pl": "Jeśli będzie spóźniony, poczekam.",
+      "phon": "yf yt yz lejt, aj łyl łejt",
+      "textHash": "ccbd6bfc753c9078"
+    },
+    {
+      "id": "b1-46-opozniony-lot.g02",
+      "en": "If I miss it, I will call you.",
+      "pl": "Jeśli nie zdążę, zadzwonię do Pana/Pani.",
+      "phon": "yf aj mys yt, aj łyl kol ju",
+      "textHash": "99ffacb879759292"
+    },
+    {
+      "id": "b1-46-opozniony-lot.g03",
+      "en": "If we hurry, we will not miss it.",
+      "pl": "Jeśli się pospieszymy, zdążymy.",
+      "phon": "yf łi ha-ri, łi łyl not mys yt",
+      "textHash": "d6e8b6b288f59df6"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "b1-46-opozniony-lot.p01",
+      "hint": "My flight is ..."
+    },
+    {
+      "item": "b1-46-opozniony-lot.p03",
+      "hint": "Can you book ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "b1-46-opozniony-lot.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. How can I help you?",
+      "pl": "Dzień dobry. W czym mogę pomóc?",
+      "textHash": "e43e5a36e61f0482"
+    },
+    {
+      "id": "b1-46-opozniony-lot.d02",
+      "who": "learner",
+      "expect": [
+        "b1-46-opozniony-lot.p01"
+      ],
+      "hint_pl": "Powiedz, że lot jest opóźniony i martwisz się o przesiadkę.",
+      "options": [
+        {
+          "item": "b1-46-opozniony-lot.p01",
+          "ok": true
+        },
+        {
+          "item": "b1-46-opozniony-lot.p06",
+          "ok": false,
+          "feedback_pl": "Pytanie o bagaż jest dobre, ale najpierw wyjaśnij problem."
+        },
+        {
+          "item": "b1-46-opozniony-lot.p03",
+          "ok": false,
+          "feedback_pl": "Najpierw powiedz, co się stało, potem proś o nowy lot."
+        }
+      ]
+    },
+    {
+      "id": "b1-46-opozniony-lot.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Maybe. If you hurry, you will make it.",
+      "pl": "Możliwe. Jeśli się Pan/Pani pospieszy, zdąży.",
+      "textHash": "b78463d77c928481"
+    },
+    {
+      "id": "b1-46-opozniony-lot.d04",
+      "who": "learner",
+      "expect": [
+        "b1-46-opozniony-lot.p04"
+      ],
+      "hint_pl": "Zapytaj, które wyjście jest do następnego lotu.",
+      "options": [
+        {
+          "item": "b1-46-opozniony-lot.p05",
+          "ok": false,
+          "feedback_pl": "Opóźnienie już znasz. Teraz zapytaj, dokąd iść."
+        },
+        {
+          "item": "b1-46-opozniony-lot.p04",
+          "ok": true
+        },
+        {
+          "item": "b1-46-opozniony-lot.p06",
+          "ok": false,
+          "feedback_pl": "Bagaż poczeka. Teraz zapytaj o wyjście."
+        }
+      ]
+    },
+    {
+      "id": "b1-46-opozniony-lot.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Gate 24. If you miss it, there is another flight at six.",
+      "pl": "Wyjście 24. Jeśli nie zdążysz, jest inny lot o szóstej.",
+      "textHash": "e69f059ba9670627"
+    },
+    {
+      "id": "b1-46-opozniony-lot.d06",
+      "who": "learner",
+      "expect": [
+        "b1-46-opozniony-lot.p03"
+      ],
+      "hint_pl": "Poproś o wpisanie na następny lot.",
+      "options": [
+        {
+          "item": "b1-46-opozniony-lot.p03",
+          "ok": true
+        },
+        {
+          "item": "b1-46-opozniony-lot.p01",
+          "ok": false,
+          "feedback_pl": "To już powiedziałeś. Teraz poproś o nowy lot."
+        },
+        {
+          "item": "b1-46-opozniony-lot.p05",
+          "ok": false,
+          "feedback_pl": "Pasuje do wcześniejszej rozmowy, ale teraz poproś o lot o szóstej."
+        }
+      ]
+    },
+    {
+      "id": "b1-46-opozniony-lot.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Of course. If you wait here, I will print a new boarding pass.",
+      "pl": "Oczywiście. Jeśli Pan/Pani poczeka, wydrukuję nową kartę pokładową.",
+      "textHash": "fe14ca8a377ddb9b"
+    },
+    {
+      "id": "b1-46-opozniony-lot.d08",
+      "who": "learner",
+      "expect": [
+        "b1-46-opozniony-lot.p06"
+      ],
+      "hint_pl": "Zapytaj, czy bagaż poleci następnym samolotem.",
+      "options": [
+        {
+          "item": "b1-46-opozniony-lot.p02",
+          "ok": false,
+          "feedback_pl": "Już wiesz, co będzie. Teraz zapytaj o bagaż."
+        },
+        {
+          "item": "b1-46-opozniony-lot.p06",
+          "ok": true
+        },
+        {
+          "item": "b1-46-opozniony-lot.p04",
+          "ok": false,
+          "feedback_pl": "Wyjście już znasz. Teraz zapytaj o bagaż."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "b1-46-opozniony-lot.p01",
+      "b1-46-opozniony-lot.p03",
+      "b1-46-opozniony-lot.p04",
+      "b1-46-opozniony-lot.p05",
+      "b1-46-opozniony-lot.p06"
+    ],
+    "rescue": "b1-46-opozniony-lot.p02",
+    "tip_pl": "Przy dłuższym opóźnieniu zapytaj o bon na posiłek. Zrób zdjęcie tablicy odlotów, żeby mieć dowód godziny."
+  },
+  "external": {}
+}

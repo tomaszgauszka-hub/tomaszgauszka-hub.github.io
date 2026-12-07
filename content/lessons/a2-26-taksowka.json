@@ -1,0 +1,401 @@
+{
+  "id": "a2-26-taksowka",
+  "level": "A2",
+  "order": 26,
+  "free": false,
+  "title_pl": "Taksówka",
+  "title_en": "Taking a taxi",
+  "situation": "Wsiadasz do taksówki. Podajesz adres i pytasz o cenę oraz czas jazdy.",
+  "scene": "scene.taxi",
+  "grammar": "g-going-to",
+  "goals": [
+    "Umiem powiedzieć kierowcy, dokąd jadę.",
+    "Umiem zapytać, ile potrwa jazda.",
+    "Umiem zapytać o cenę.",
+    "Umiem poprosić o zatrzymanie i paragon."
+  ],
+  "vocab": [
+    {
+      "id": "a2-26-taksowka.w01",
+      "en": "taxi",
+      "pl": "taksówka",
+      "phon": "tek-si",
+      "sprite": "obj.taxi",
+      "category": "transport",
+      "us_en": "cab",
+      "textHash": "12796d3d5f4e1323"
+    },
+    {
+      "id": "a2-26-taksowka.w02",
+      "en": "driver",
+      "pl": "kierowca",
+      "phon": "draj-we",
+      "sprite": "obj.driver",
+      "category": "transport",
+      "textHash": "b4def8217cadae26"
+    },
+    {
+      "id": "a2-26-taksowka.w03",
+      "en": "address",
+      "pl": "adres",
+      "phon": "e-dres",
+      "sprite": "obj.address",
+      "category": "transport",
+      "textHash": "d80c9bf910f14473"
+    },
+    {
+      "id": "a2-26-taksowka.w04",
+      "en": "meter",
+      "pl": "taksometr",
+      "phon": "mi-te",
+      "sprite": "obj.meter",
+      "category": "transport",
+      "textHash": "5eff322a1bd4164e"
+    },
+    {
+      "id": "a2-26-taksowka.w05",
+      "en": "suitcase",
+      "pl": "walizka",
+      "phon": "sut-kejs",
+      "sprite": "obj.suitcase",
+      "category": "transport",
+      "textHash": "9817a64167e5ea6c"
+    },
+    {
+      "id": "a2-26-taksowka.w06",
+      "en": "receipt",
+      "pl": "paragon",
+      "phon": "ry-sit",
+      "sprite": "obj.receipt",
+      "category": "transport",
+      "textHash": "6f32860910ca0fb2"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-26-taksowka.p01",
+      "en": "I am going to this address.",
+      "pl": "Jadę pod ten adres.",
+      "phon": "aj em goł-ing tu dys e-dres",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "going",
+        "address"
+      ],
+      "accept": [
+        "to this address",
+        "going this address"
+      ],
+      "replies": [
+        {
+          "en": "OK. Please get in.",
+          "pl": "Dobrze. Proszę wsiadać."
+        },
+        {
+          "en": "Yes, I know it.",
+          "pl": "Tak, znam to miejsce."
+        },
+        {
+          "en": "Sorry, can you show me again?",
+          "pl": "Przepraszam, może Pan/Pani pokazać jeszcze raz?"
+        }
+      ],
+      "textHash": "c4ab34865f295320"
+    },
+    {
+      "id": "a2-26-taksowka.p02",
+      "en": "Can you take me to the station?",
+      "pl": "Czy może mnie Pan zawieźć na dworzec?",
+      "phon": "ken ju tejk mi tu de stej-szyn",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "take",
+        "station"
+      ],
+      "accept": [
+        "take me station",
+        "station please"
+      ],
+      "textHash": "012f5b6730f89e66"
+    },
+    {
+      "id": "a2-26-taksowka.p03",
+      "en": "How much is it going to be?",
+      "pl": "Ile to będzie kosztować?",
+      "phon": "hał macz yz yt goł-ing tu bi",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "how",
+        "much"
+      ],
+      "accept": [
+        "how much",
+        "how much is it"
+      ],
+      "replies": [
+        {
+          "en": "About twenty pounds.",
+          "pl": "Około dwudziestu funtów."
+        },
+        {
+          "en": "It is on the meter.",
+          "pl": "Jest na taksometrze."
+        }
+      ],
+      "textHash": "2a2e6380b2aa97ef"
+    },
+    {
+      "id": "a2-26-taksowka.p04",
+      "en": "How long is it going to take?",
+      "pl": "Ile to potrwa?",
+      "phon": "hał long yz yt goł-ing tu tejk",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "how",
+        "long"
+      ],
+      "accept": [
+        "how long",
+        "how long take"
+      ],
+      "textHash": "861cb02eee5a90db"
+    },
+    {
+      "id": "a2-26-taksowka.p05",
+      "en": "Can you stop here, please?",
+      "pl": "Czy może się Pan zatrzymać tutaj?",
+      "phon": "ken ju stop hijer, pliz",
+      "category": "transport",
+      "show_phone": false,
+      "keywords": [
+        "stop",
+        "here"
+      ],
+      "accept": [
+        "stop here",
+        "stop here please"
+      ],
+      "textHash": "54b83ff3f234976a"
+    },
+    {
+      "id": "a2-26-taksowka.p06",
+      "en": "Can I have a receipt, please?",
+      "pl": "Czy mogę prosić o paragon?",
+      "phon": "ken aj hew e ri-sit, pliz",
+      "category": "transport",
+      "show_phone": true,
+      "keywords": [
+        "receipt"
+      ],
+      "accept": [
+        "a receipt",
+        "receipt please"
+      ],
+      "replies": [
+        {
+          "en": "Yes, of course.",
+          "pl": "Tak, oczywiście."
+        },
+        {
+          "en": "Here you are.",
+          "pl": "Proszę bardzo."
+        }
+      ],
+      "textHash": "513ddc0f179d840e"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-26-taksowka.g01",
+      "en": "I am going to take a taxi.",
+      "pl": "Zamierzam wziąć taksówkę.",
+      "phon": "aj em goł-ing tu tejk e tek-si",
+      "textHash": "8309b8d9c2acf9c2"
+    },
+    {
+      "id": "a2-26-taksowka.g02",
+      "en": "We are going to the hotel.",
+      "pl": "Jedziemy do hotelu.",
+      "phon": "łi a goł-ing tu de hoł-tel",
+      "textHash": "68759ad0fef15170"
+    },
+    {
+      "id": "a2-26-taksowka.g03",
+      "en": "He is going to wait here.",
+      "pl": "On zamierza tu poczekać.",
+      "phon": "hi yz goł-ing tu łejt hijer",
+      "textHash": "7065e8fc0ba89cf0"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-26-taksowka.p01",
+      "hint": "I am going to ..."
+    },
+    {
+      "item": "a2-26-taksowka.p04",
+      "hint": "How long is ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-26-taksowka.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Hello. Where are you going?",
+      "pl": "Dzień dobry. Dokąd jedziemy?",
+      "textHash": "849666b821a530e8"
+    },
+    {
+      "id": "a2-26-taksowka.d02",
+      "who": "learner",
+      "expect": [
+        "a2-26-taksowka.p01"
+      ],
+      "hint_pl": "Pokaż adres i powiedz, dokąd jedziesz.",
+      "options": [
+        {
+          "item": "a2-26-taksowka.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-26-taksowka.p05",
+          "ok": false,
+          "feedback_pl": "Zatrzymanie będzie na końcu jazdy. Najpierw podaj adres."
+        },
+        {
+          "item": "a2-05-lotnisko.p04",
+          "ok": false,
+          "feedback_pl": "To zdanie jest o locie. Tu jedziesz taksówką."
+        }
+      ]
+    },
+    {
+      "id": "a2-26-taksowka.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "OK. Please get in.",
+      "pl": "Dobrze. Proszę wsiadać.",
+      "textHash": "307532068343c47a"
+    },
+    {
+      "id": "a2-26-taksowka.d04",
+      "who": "learner",
+      "expect": [
+        "a2-26-taksowka.p04"
+      ],
+      "hint_pl": "Zapytaj, ile potrwa jazda.",
+      "options": [
+        {
+          "item": "a2-26-taksowka.p06",
+          "ok": false,
+          "feedback_pl": "Paragon prosisz na końcu jazdy."
+        },
+        {
+          "item": "a2-26-taksowka.p02",
+          "ok": false,
+          "feedback_pl": "Cel już podałeś. Teraz pytasz, jak długo pojedziecie."
+        },
+        {
+          "item": "a2-26-taksowka.p04",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-26-taksowka.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "About twenty minutes.",
+      "pl": "Około dwudziestu minut.",
+      "textHash": "a42ea5e71742d11c"
+    },
+    {
+      "id": "a2-26-taksowka.d06",
+      "who": "learner",
+      "expect": [
+        "a2-26-taksowka.p03"
+      ],
+      "hint_pl": "Zapytaj o cenę.",
+      "options": [
+        {
+          "item": "a2-26-taksowka.p04",
+          "ok": false,
+          "feedback_pl": "O czas już zapytałeś. Teraz zapytaj o cenę."
+        },
+        {
+          "item": "a2-09-restauracja.p05",
+          "ok": false,
+          "feedback_pl": "Rachunek jest w restauracji."
+        },
+        {
+          "item": "a2-26-taksowka.p03",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "a2-26-taksowka.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "About twenty pounds. Where do you want to stop?",
+      "pl": "Około dwudziestu funtów. Gdzie się zatrzymać?",
+      "textHash": "e048a1d4d2d1c2b1"
+    },
+    {
+      "id": "a2-26-taksowka.d08",
+      "who": "learner",
+      "expect": [
+        "a2-26-taksowka.p05"
+      ],
+      "hint_pl": "Poproś, żeby kierowca zatrzymał się tutaj.",
+      "options": [
+        {
+          "item": "a2-26-taksowka.p01",
+          "ok": false,
+          "feedback_pl": "Adres już podałeś. Teraz poproś o zatrzymanie."
+        },
+        {
+          "item": "a2-26-taksowka.p05",
+          "ok": true
+        },
+        {
+          "item": "a2-26-taksowka.p06",
+          "ok": false,
+          "feedback_pl": "Paragon poprosisz po zatrzymaniu. Najpierw wysiądź."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-26-taksowka.p01",
+      "a2-26-taksowka.p02",
+      "a2-26-taksowka.p03",
+      "a2-26-taksowka.p04",
+      "a2-26-taksowka.p06"
+    ],
+    "rescue": "a2-26-taksowka.p05",
+    "tip_pl": "Zapisz adres hotelu w telefonie i pokaż go kierowcy. Zapytaj o cenę przed jazdą, jeśli nie ma taksometru."
+  },
+  "external": {
+    "a2-05-lotnisko.p04": {
+      "id": "a2-05-lotnisko.p04",
+      "en": "I am flying to Warsaw.",
+      "pl": "Lecę do Warszawy.",
+      "phon": "aj em flaj-ing tu ło-so",
+      "textHash": "839e7565ffdc94ee"
+    },
+    "a2-09-restauracja.p05": {
+      "id": "a2-09-restauracja.p05",
+      "en": "The bill, please.",
+      "pl": "Rachunek, proszę.",
+      "phon": "de byl, pliz",
+      "textHash": "31b7ae75f7c30a86"
+    }
+  }
+}

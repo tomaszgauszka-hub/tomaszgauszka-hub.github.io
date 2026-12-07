@@ -1,0 +1,384 @@
+{
+  "id": "a2-20-kontrola",
+  "level": "A2",
+  "order": 20,
+  "free": false,
+  "title_pl": "Kontrola bezpieczeństwa i wyjście do samolotu",
+  "title_en": "Security and boarding",
+  "situation": "Przechodzisz kontrolę bezpieczeństwa, a potem szukasz swojego wyjścia do samolotu. Zrozumiesz proste polecenia i zapytasz o to, czego nie wiesz.",
+  "scene": "scene.airport",
+  "grammar": "g-present-continuous",
+  "goals": [
+    "Umiem powiedzieć, że mam laptopa w torbie.",
+    "Umiem zapytać, czy mam zdjąć pasek.",
+    "Umiem zapytać, czy samolot już zaprasza pasażerów.",
+    "Umiem powiedzieć, którego wyjścia szukam."
+  ],
+  "vocab": [
+    {
+      "id": "a2-20-kontrola.w01",
+      "en": "tray",
+      "pl": "tacka",
+      "phon": "trej",
+      "sprite": "obj.tray",
+      "category": "lotnisko",
+      "textHash": "ad9a0cab12eef906"
+    },
+    {
+      "id": "a2-20-kontrola.w02",
+      "en": "laptop",
+      "pl": "laptop",
+      "phon": "lep-top",
+      "sprite": "obj.laptop",
+      "category": "lotnisko",
+      "textHash": "5eec0dc419aa8337"
+    },
+    {
+      "id": "a2-20-kontrola.w03",
+      "en": "bottle",
+      "pl": "butelka",
+      "phon": "bo-tl",
+      "sprite": "obj.bottle",
+      "category": "lotnisko",
+      "textHash": "7def9c79e5be6d7a"
+    },
+    {
+      "id": "a2-20-kontrola.w04",
+      "en": "belt",
+      "pl": "pasek",
+      "phon": "belt",
+      "sprite": "obj.belt",
+      "category": "lotnisko",
+      "textHash": "5f4f045d317c6bb4"
+    },
+    {
+      "id": "a2-20-kontrola.w05",
+      "en": "gate",
+      "pl": "wyjście do samolotu",
+      "phon": "gejt",
+      "sprite": "place.gate",
+      "category": "lotnisko",
+      "textHash": "c974e17b8e7321ce"
+    },
+    {
+      "id": "a2-20-kontrola.w06",
+      "en": "boarding pass",
+      "pl": "karta pokładowa",
+      "phon": "bo-ding pas",
+      "sprite": "obj.boarding-pass",
+      "category": "lotnisko",
+      "textHash": "cb5cb6d2cd8500c9"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a2-20-kontrola.p01",
+      "en": "Do I take off my belt?",
+      "pl": "Czy mam zdjąć pasek?",
+      "phon": "du aj tejk of maj belt",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "belt"
+      ],
+      "accept": [
+        "take off belt",
+        "my belt"
+      ],
+      "replies": [
+        {
+          "en": "Yes, please.",
+          "pl": "Tak, proszę."
+        },
+        {
+          "en": "No, you can keep it.",
+          "pl": "Nie, może go Pan/Pani zostawić."
+        }
+      ],
+      "textHash": "d77da907aeebb933"
+    },
+    {
+      "id": "a2-20-kontrola.p02",
+      "en": "I have a laptop in my bag.",
+      "pl": "Mam laptopa w torbie.",
+      "phon": "aj hew e lep-top yn maj beg",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "laptop",
+        "bag"
+      ],
+      "accept": [
+        "laptop in bag",
+        "a laptop"
+      ],
+      "textHash": "547f1266faa7a10d"
+    },
+    {
+      "id": "a2-20-kontrola.p03",
+      "en": "Is my flight boarding yet?",
+      "pl": "Czy mój lot już zaprasza pasażerów?",
+      "phon": "yz maj flajt bo-ding jet",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "flight",
+        "boarding"
+      ],
+      "accept": [
+        "flight boarding",
+        "is boarding yet"
+      ],
+      "replies": [
+        {
+          "en": "Not yet.",
+          "pl": "Jeszcze nie."
+        },
+        {
+          "en": "Yes, go to the gate.",
+          "pl": "Tak, proszę iść do wyjścia."
+        },
+        {
+          "en": "Yes, please hurry.",
+          "pl": "Tak, proszę się pospieszyć."
+        }
+      ],
+      "textHash": "7ef17173020c1171"
+    },
+    {
+      "id": "a2-20-kontrola.p04",
+      "en": "I am looking for gate twelve.",
+      "pl": "Szukam wyjścia numer dwanaście.",
+      "phon": "aj em luk-ing fo gejt tłelw",
+      "category": "lotnisko",
+      "show_phone": true,
+      "keywords": [
+        "gate",
+        "twelve"
+      ],
+      "accept": [
+        "gate twelve",
+        "looking for gate twelve"
+      ],
+      "replies": [
+        {
+          "en": "Go straight ahead.",
+          "pl": "Proszę iść prosto."
+        },
+        {
+          "en": "Follow the signs.",
+          "pl": "Proszę iść za znakami."
+        }
+      ],
+      "textHash": "e7aa44635291b61b"
+    },
+    {
+      "id": "a2-20-kontrola.p05",
+      "en": "I am waiting for my wife.",
+      "pl": "Czekam na żonę.",
+      "phon": "aj em łej-ting fo maj łajf",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "waiting",
+        "wife"
+      ],
+      "accept": [
+        "waiting for wife",
+        "I waiting for my wife"
+      ],
+      "textHash": "371875c6d046189b"
+    },
+    {
+      "id": "a2-20-kontrola.p06",
+      "en": "Could you help me, please?",
+      "pl": "Czy może mi Pan/Pani pomóc?",
+      "phon": "kud ju help mi, pliz",
+      "category": "lotnisko",
+      "show_phone": false,
+      "keywords": [
+        "help"
+      ],
+      "accept": [
+        "help me please",
+        "you help me"
+      ],
+      "textHash": "6e3a43c8ddb9fbe9"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "id": "a2-20-kontrola.g01",
+      "en": "I am looking for my gate.",
+      "pl": "Szukam mojego wyjścia.",
+      "phon": "aj em luk-ing fo maj gejt",
+      "textHash": "687ce2177a13a95a"
+    },
+    {
+      "id": "a2-20-kontrola.g02",
+      "en": "The queue is moving.",
+      "pl": "Kolejka się porusza.",
+      "phon": "de kju yz mu-wing",
+      "textHash": "85abb519c0fca153"
+    },
+    {
+      "id": "a2-20-kontrola.g03",
+      "en": "They are waiting for the plane.",
+      "pl": "Oni czekają na samolot.",
+      "phon": "dej a łej-ting fo de plejn",
+      "textHash": "524a2f3785a04899"
+    }
+  ],
+  "dictation": [
+    {
+      "item": "a2-20-kontrola.p01",
+      "hint": "Do I take off ..."
+    },
+    {
+      "item": "a2-20-kontrola.p04",
+      "hint": "I am looking for ..."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "a2-20-kontrola.d01",
+      "who": "staff",
+      "voice": "m",
+      "en": "Good morning. Any laptop or liquids?",
+      "pl": "Dzień dobry. Laptop lub płyny?",
+      "textHash": "c38b20a62f9fdb00"
+    },
+    {
+      "id": "a2-20-kontrola.d02",
+      "who": "learner",
+      "expect": [
+        "a2-20-kontrola.p02"
+      ],
+      "hint_pl": "Powiedz, że masz laptopa w torbie.",
+      "options": [
+        {
+          "item": "a2-20-kontrola.p02",
+          "ok": true
+        },
+        {
+          "item": "a2-20-kontrola.p05",
+          "ok": false,
+          "feedback_pl": "To zdanie służy do czekania na bliską osobę. Tu pytają o laptop."
+        },
+        {
+          "item": "a2-20-kontrola.p04",
+          "ok": false,
+          "feedback_pl": "Wyjście będzie na końcu. Teraz odpowiadasz o bagaż."
+        }
+      ]
+    },
+    {
+      "id": "a2-20-kontrola.d03",
+      "who": "staff",
+      "voice": "m",
+      "en": "Put it in a tray. Jacket off, please.",
+      "pl": "Proszę włożyć do tacki. Kurtkę proszę zdjąć.",
+      "textHash": "7164bae02ab2d864"
+    },
+    {
+      "id": "a2-20-kontrola.d04",
+      "who": "learner",
+      "expect": [
+        "a2-20-kontrola.p01"
+      ],
+      "hint_pl": "Zapytaj, czy masz zdjąć pasek.",
+      "options": [
+        {
+          "item": "a2-20-kontrola.p01",
+          "ok": true
+        },
+        {
+          "item": "a2-20-kontrola.p03",
+          "ok": false,
+          "feedback_pl": "Na pytanie o lot jeszcze za wcześnie. Teraz kontrola."
+        },
+        {
+          "item": "a2-20-kontrola.p06",
+          "ok": false,
+          "feedback_pl": "Prośba o pomoc jest dobra, ale tu możesz zapytać wprost o pasek."
+        }
+      ]
+    },
+    {
+      "id": "a2-20-kontrola.d05",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, belt too. Thank you.",
+      "pl": "Tak, pasek też. Dziękuję.",
+      "textHash": "846203e2d8076498"
+    },
+    {
+      "id": "a2-20-kontrola.d06",
+      "who": "learner",
+      "expect": [
+        "a2-20-kontrola.p03"
+      ],
+      "hint_pl": "Zapytaj, czy lot już zaprasza pasażerów.",
+      "options": [
+        {
+          "item": "a2-20-kontrola.p03",
+          "ok": true
+        },
+        {
+          "item": "a2-20-kontrola.p02",
+          "ok": false,
+          "feedback_pl": "Laptop jest już w tacce. Teraz zapytaj o lot."
+        },
+        {
+          "item": "a2-20-kontrola.p05",
+          "ok": false,
+          "feedback_pl": "Żona nie jest tu tematem. Zapytaj o swój lot."
+        }
+      ]
+    },
+    {
+      "id": "a2-20-kontrola.d07",
+      "who": "staff",
+      "voice": "m",
+      "en": "Yes, it is boarding now. Which gate?",
+      "pl": "Tak, już zaprasza. Które wyjście?",
+      "textHash": "278f087fda168823"
+    },
+    {
+      "id": "a2-20-kontrola.d08",
+      "who": "learner",
+      "expect": [
+        "a2-20-kontrola.p04"
+      ],
+      "hint_pl": "Powiedz, że szukasz wyjścia numer dwanaście.",
+      "options": [
+        {
+          "item": "a2-20-kontrola.p04",
+          "ok": true
+        },
+        {
+          "item": "a2-20-kontrola.p01",
+          "ok": false,
+          "feedback_pl": "Pasek masz już z głowy. Teraz wyjście."
+        },
+        {
+          "item": "a2-20-kontrola.p02",
+          "ok": false,
+          "feedback_pl": "Laptop nie ma nic do wyjścia. Powiedz, którego wyjścia szukasz."
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "phrases": [
+      "a2-20-kontrola.p01",
+      "a2-20-kontrola.p02",
+      "a2-20-kontrola.p03",
+      "a2-20-kontrola.p04",
+      "a2-20-kontrola.p05"
+    ],
+    "rescue": "a2-20-kontrola.p06",
+    "tip_pl": "Płyny w małych butelkach i laptopa przygotuj przed kolejką. Kontrola pójdzie szybciej."
+  },
+  "external": {}
+}
